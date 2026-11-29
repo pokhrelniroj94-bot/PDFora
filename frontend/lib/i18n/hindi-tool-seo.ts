@@ -122,6 +122,6 @@ export const hindiToolSeo: Record<string,{title:string;description:string}> = {
 "nepal-salary-tax-calculator":{title:"नेपाल वेतन और कर अनुमानक",description:"मासिक वेतन और आपकी दर्ज कर दर से अनुमानित कर तथा शुद्ध वेतन निकालें।"},
 "nepal-electricity-bill-calculator":{title:"नेपाल बिजली बिल अनुमानक",description:"बिजली यूनिट, दर्ज प्रति यूनिट दर और स्थिर शुल्क से बिल का अनुमान लगाएँ।"},
 "nepal-public-holidays-2083":{title:"नेपाल अवकाश योजना 2083",description:"अपने अवकाश और कार्यक्रम नोट करें। अप्रमाणित सरकारी छुट्टी तारीखें नहीं दिखाई जातीं।"},
-"nepali-unicode-typing":{title:"नेपाली Unicode टाइपिंग टूल",description:"Romanized नेपाली टेक्स्ट को देवनागरी Unicode में बदलें। परिणाम कॉपी करें।"},
+"nepali-unicode-typing":{title:"नेपाली Unicode टाइपिंग टूल",description:"अंग्रेज़ी कीबोर्ड पर Romanized या Traditional लेआउट से नेपाली टाइप करें और देवनागरी Unicode पाएँ। परिणाम कॉपी करें।"},
 "nepse-market-news":{title:"NEPSE बाजार समाचार फ़ीड",description:"उपलब्ध समाचार API से नेपाल शेयर बाजार की सुर्खियाँ लोड करें; स्रोत और समय देखें।"},
 };

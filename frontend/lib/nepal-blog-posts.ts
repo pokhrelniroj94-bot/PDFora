@@ -320,18 +320,18 @@ export const nepalBlogPosts: BlogPost[] = [
   {
     slug: "nepali-unicode-typing-online-guide",
     title: "How to Type Nepali Online Using an English Keyboard",
-    description: "Convert Romanized Nepali words into Devanagari Unicode text for messages, documents and online forms.",
+    description: "Type Nepali with an English keyboard using a keyboard layout, convert it to Devanagari Unicode and avoid the common spelling mistakes.",
     keyword: "Nepali Unicode typing online",
     updated: "2026-11-01",
     readTime: "4 min read",
-    intro: "You do not need a physical Nepali keyboard to write Nepali text. A Romanized typing tool lets you type Nepali sounds with English letters and convert the result into Devanagari Unicode.",
+    intro: "You do not need a physical Nepali keyboard to write Nepali text. A keyboard-layout tool lets you type Nepali with English keys and convert the result into Devanagari Unicode. It works by key mapping, so you need to learn the mapping rather than type words the way they sound.",
     sections: [
-      { heading: "Romanized typing is not translation", paragraphs: ["Typing namaste and converting it to नमस्ते changes the script based on pronunciation. It does not translate an English sentence into Nepali meaning.", "Different spellings can produce different results, so names, formal words and uncommon terms should be reviewed."] },
-      { heading: "How to type Nepali Unicode", paragraphs: [], bullets: ["Open the Nepali Unicode Typing tool.", "Type a Nepali word using Roman letters, such as namaste or dhanyabad.", "Convert the text and review the Devanagari output.", "Edit the output if a spelling needs correction.", "Copy the text or download it as a UTF-8 text file."] },
+      { heading: "A layout is not a phonetic converter or a translator", paragraphs: ["The tool has two layouts, Romanized and Traditional. Each one maps keys to Devanagari characters. With the Romanized layout, the input nms/te mero deS nepal ho gives नमस्ते मेरो देश नेपाल हो, where the capital S gives श and / adds the halant.", "It does not guess spelling from English-style pronunciation. Typing namaste as plain English letters produces नामासते, not नमस्ते, so learn the key mapping first. It also does not translate English sentences into Nepali.", "Names, formal words and conjuncts should always be reviewed."] },
+      { heading: "How to type Nepali Unicode", paragraphs: [], bullets: ["Open the Nepali Unicode Typing tool.", "Choose Romanized or Traditional layout and type using that layout, for example nms/te mero deS nepal ho.", "Convert the text and review the Devanagari output.", "Edit the output if a spelling needs correction.", "Copy the text or download it as a UTF-8 text file."] },
       { heading: "Unicode versus legacy Preeti fonts", paragraphs: ["Unicode Nepali is suitable for modern websites, email, messaging and documents. Old Preeti-font text uses a legacy character mapping and should be converted with a separate Preeti-to-Unicode tool rather than treated as ordinary Romanized Nepali."] }
     ],
     faqs: [
-      { question: "Does this tool translate English into Nepali?", answer: "No. It transliterates Romanized Nepali sounds into Devanagari script." },
+      { question: "Does this tool translate English into Nepali?", answer: "No. It maps keyboard keys to Devanagari characters according to the chosen layout; it is neither a translator nor a phonetic spelling guesser." },
       { question: "Can I paste the output into Word and Facebook?", answer: "Yes. The output is Unicode text and can be copied into applications that support Devanagari." },
       { question: "Can it convert old Preeti documents?", answer: "Use the separate Preeti ↔ Unicode converter for legacy Preeti-encoded text." }
     ],

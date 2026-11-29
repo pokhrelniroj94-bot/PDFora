@@ -212,7 +212,7 @@ const nepaliDescriptions: Record<string, string> = {
   "image-compressor": "तस्बिरलाई WebP मा कम्प्रेस गर्नुहोस्। फाइल ब्राउजरमै प्रशोधन हुन्छ र सर्भरमा अपलोड हुँदैन।",
   "image-format-converter": "PNG, JPEG र WebP बीच तस्बिर रूपान्तरण गर्नुहोस्; फाइल ब्राउजरमै प्रशोधन हुन्छ।",
   "preeti-unicode-converter": "पुरानो Preeti font encoding लाई नेपाली Unicode मा बदल्नुहोस्; reverse conversion अनुमानित हुन्छ।",
-  "nepali-unicode-typing": "अङ्ग्रेजी अक्षरमा नेपाली शब्द टाइप गरी देवनागरी Unicode मा बदल्नुहोस्.",
+  "nepali-unicode-typing": "अङ्ग्रेजी किबोर्डमा Romanized वा Traditional लेआउट प्रयोग गरी नेपाली टाइप गर्नुहोस् र देवनागरी Unicode पाउनुहोस्।",
   "email-signature-generator": "आफ्नो नाम, पद, कम्पनी र सम्पर्क विवरणसहित HTML इमेल हस्ताक्षर ब्राउजरमै तयार गर्नुहोस्।",
   "timezone-meeting-planner": "विभिन्न समय क्षेत्र र सहरमा बैठकको स्थानीय समय तुलना गर्नुहोस्।",
   "image-dpi-calculator": "प्रिन्ट आकारअनुसार तस्बिरको PPI र आवश्यक पिक्सेल आयाम गणना गर्नुहोस्।",

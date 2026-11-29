@@ -87,7 +87,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "image-compressor": { title: "Image Compressor – Reduce JPG, PNG & WebP File Size", description: "Compress JPEG, PNG and WebP images and review the balance between file size, dimensions and visual quality before download." },
     "image-format-converter": { title: "Image Converter – Convert PNG, JPG & WebP Online", description: "Convert images between PNG, JPEG and WebP formats. Check transparency, image quality and file size after conversion." },
     "nepse-market-news": { title: "Nepal Stock Market News – NEPSE & IPO Updates", description: "Browse recent Nepal stock market and IPO headlines with publication dates and links to the original publishers. Verify notices with official sources." },
-    "nepali-unicode-typing": { title: "Nepali Unicode Typing Tool – Type in Devanagari", description: "Convert Romanized Nepali typing into Unicode Devanagari text. Review spelling, conjuncts and punctuation before using the text in a document." },
+    "nepali-unicode-typing": { title: "Nepali Unicode Typing Tool – Type in Devanagari", description: "Type Nepali on an English keyboard using a Romanized or Traditional layout and get Unicode Devanagari text. Review spelling and conjuncts before use." },
     "currency-converter": { title: "Currency Converter – Convert NPR, USD, INR & More", description: "Convert currencies using the available public exchange-rate source. Check the rate timestamp and compare with bank fees and offered rates." },
     "meta-title-checker": { title: "SEO Title Checker – Meta Title & Google Preview | PDFora", description: "Check an SEO title tag, count characters, compare it with the page H1 and preview a Google search result. Google may rewrite title links." },
     "meta-description-checker": { title: "Meta Description Checker – SEO Snippet Preview | PDFora", description: "Check a meta description character count and preview its Google snippet. Write a clear summary; Google may choose different result text." },
@@ -319,9 +319,9 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
       { q: "Can holiday dates change?", a: "Government notices can be amended. Confirm the latest official announcement before making travel or work plans." }
     ],
     "nepali-unicode-typing": [
-      { q: "Can I type Nepali with an English keyboard?", a: "Yes. Enter Romanized Nepali and the tool converts it into Devanagari Unicode text." },
-      { q: "Does it translate English sentences into Nepali?", a: "No. It transliterates Romanized Nepali sounds; it is not a translation service." },
-      { q: "Why should I review the converted words?", a: "Romanized input can map to multiple Nepali spellings, especially for names and uncommon words. Review the result before using it." }
+      { q: "Can I type Nepali with an English keyboard?", a: "Yes. Choose a layout (Romanized or Traditional), type with its key mapping and the tool converts the input into Devanagari Unicode text. Example: nms/te mero deS nepal ho gives नमस्ते मेरो देश नेपाल हो." },
+      { q: "Does it translate English sentences into Nepali?", a: "No. It maps keyboard keys to Devanagari characters. It does not translate and it does not guess spellings from English-style pronunciation (for example, typing namaste does not give नमस्ते)." },
+      { q: "Why should I review the converted words?", a: "Typing mistakes, conjuncts, names and punctuation can come out wrong. Review the result before using it." }
     ],
     "bmi-calculator": [
       { q: "How is BMI calculated?", a: "BMI is weight in kilograms divided by height in metres squared. For example, 70 kg at 1.75 m gives a BMI of about 22.86." },

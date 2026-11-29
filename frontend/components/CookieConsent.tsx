@@ -6,6 +6,7 @@ import { GoogleAnalytics } from "@next/third-parties/google";
 import Script from "next/script";
 import { getSharedUiCopy, localeFromPathname } from "../lib/i18n/shared-ui";
 import { localizedOrFallbackPath } from "../lib/i18n/routing";
+import { useConsentRequired } from "../lib/consent-region";
 
 type Preferences = { necessary: true; analytics: boolean; advertising: boolean; savedAt: string };
 const STORAGE_KEY = "pdfora-cookie-preferences-v1";
@@ -15,6 +16,9 @@ export default function CookieConsent({ gaId }: { gaId?: string }) {
   const copy = getSharedUiCopy(localeFromPathname(pathname)).cookie;
   const [preferences, setPreferences] = useState<Preferences | null>(null);
   const [ready, setReady] = useState(false);
+  const consentRequired = useConsentRequired();
+  // Outside EU/EEA/UK/CH, run with default-on unless the visitor already saved a choice.
+  const defaultOn = consentRequired === false && !preferences;
   const [open, setOpen] = useState(false);
   const [analytics, setAnalytics] = useState(false);
   const [advertising, setAdvertising] = useState(false);
@@ -57,10 +61,10 @@ export default function CookieConsent({ gaId }: { gaId?: string }) {
   if (!ready) return null;
 
   return <>
-    {gaId && preferences?.analytics && <GoogleAnalytics gaId={gaId} />}
-    {preferences?.advertising && <Script src="https://bauval.org/14/38ed7250c45fe280d3bdcf13969b4498" strategy="afterInteractive" data-cfasync="false" /> }
+    {gaId && (preferences?.analytics || defaultOn) && <GoogleAnalytics gaId={gaId} />}
+    {(preferences?.advertising || defaultOn) && <Script src="https://bauval.org/14/38ed7250c45fe280d3bdcf13969b4498" strategy="afterInteractive" data-cfasync="false" /> }
 
-    {!preferences && !open && <section role="dialog" aria-label={copy.consentLabel} className="fixed inset-x-3 bottom-16 z-[70] mx-auto max-w-xl rounded-2xl border border-slate-200 bg-white p-4 shadow-2xl sm:inset-x-auto sm:right-4 sm:bottom-16">
+    {!preferences && !open && consentRequired === true && <section role="dialog" aria-label={copy.consentLabel} className="fixed inset-x-3 bottom-16 z-[70] mx-auto max-w-xl rounded-2xl border border-slate-200 bg-white p-4 shadow-2xl sm:inset-x-auto sm:right-4 sm:bottom-16">
       <h2 className="font-bold text-slate-900">{copy.privacyChoices}</h2>
       <p className="mt-1 text-sm leading-6 text-slate-600">{copy.consentDescription}</p>
       <div className="mt-3 flex flex-wrap gap-2">
@@ -88,6 +92,8 @@ export default function CookieConsent({ gaId }: { gaId?: string }) {
 
 export function CookieSettingsLink() {
   const pathname = usePathname() || "/";
+  const consentRequired = useConsentRequired();
+  if (consentRequired !== true) return null;
   const copy = getSharedUiCopy(localeFromPathname(pathname)).cookie;
   return <button type="button" onClick={() => window.dispatchEvent(new Event("pdfora:open-cookie-settings"))} className="hover:underline">{copy.settings}</button>;
 }

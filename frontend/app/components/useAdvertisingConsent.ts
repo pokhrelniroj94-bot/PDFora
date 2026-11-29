@@ -1,27 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
-
-const STORAGE_KEY = "pdfora-cookie-preferences-v1";
-
-/** Advertising code must remain unloaded until the user explicitly opts in. */
+/**
+ * Ad placements are enabled for every visitor without an app-managed consent
+ * cookie or localStorage preference. Ad providers remain responsible for
+ * honoring applicable regional privacy requirements on their own scripts.
+ */
 export function useAdvertisingConsent(): boolean {
-  const [allowed, setAllowed] = useState(false);
-
-  useEffect(() => {
-    const readConsent = () => {
-      try {
-        const saved = localStorage.getItem(STORAGE_KEY);
-        setAllowed(!!saved && JSON.parse(saved).advertising === true);
-      } catch {
-        setAllowed(false);
-      }
-    };
-
-    readConsent();
-    window.addEventListener("pdfora:consent-updated", readConsent);
-    return () => window.removeEventListener("pdfora:consent-updated", readConsent);
-  }, []);
-
-  return allowed;
+  return true;
 }

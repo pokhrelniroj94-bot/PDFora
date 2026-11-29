@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { headers } from "next/headers";
-import CookieConsent from "../components/CookieConsent";
 import "./globals.css";
 import ToolDirectory from "../components/ToolDirectory";
 import SiteFooter from "../components/SiteFooter";
@@ -37,7 +36,6 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
             { "@type": "Organization", "@id": `${PRODUCTION_ORIGIN}/#organization`, name: "PDFora", url: PRODUCTION_ORIGIN },
           ]
         }) }} />
-        <CookieConsent gaId={process.env.NEXT_PUBLIC_GA_ID} />
       </body>
     </html>
   );

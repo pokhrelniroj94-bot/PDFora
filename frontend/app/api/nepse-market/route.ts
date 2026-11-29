@@ -167,7 +167,8 @@ export async function GET(request: Request) {
       const index = Number(row[0]);
       const date = dates[index];
       const close = Number(row[1]);
-      if (!date || !Number.isFinite(close)) continue;
+      // Upstream sometimes publishes a provisional row with close = 0 (e.g. while the day's close is being processed). Skip it so the chart scale is not distorted; the latest index close is appended below from the live index snapshot.
+      if (!date || !Number.isFinite(close) || close <= 0) continue;
       if (isIndex) {
         points.push({ date, close, open: Number(row[2]), high: Number(row[3]), low: Number(row[4]), turnover: Number(row[5]), volume: Number(row[6]), trades: Number(row[7]) });
       } else {

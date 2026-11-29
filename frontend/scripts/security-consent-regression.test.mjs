@@ -8,6 +8,7 @@ const popunder = read("../app/components/BlogPopunder.tsx");
 const skyscraper = read("../app/components/AdsterraSkyscraper.tsx");
 const banner = read("../app/components/Adsterra160x600.tsx");
 const native = read("../app/components/AdsterraNative.tsx");
+const region = read("../app/api/consent-region/route.ts");
 const cookieConsent = read("../components/CookieConsent.tsx");
 
 const checks = [
@@ -21,13 +22,13 @@ const checks = [
   ["CSP uses an explicit script host list", /script-src 'self' 'unsafe-inline'[^"]*https:\/\/www\.googletagmanager\.com/.test(config)],
   ["CSP does not allow runtime CDN script hosts (Nepali typing is bundled locally)", !/script-src[^"]*(unpkg\.com|cdn\.jsdelivr\.net)/.test(config)],
   ["CSP no longer permits retired popunder host", !/https:\/\/abscloud\.org/.test(config)],
-  ["shared consent defaults to denied", /useState\(false\)/.test(consentHook)],
+  ["shared consent is denied until the region is known and where consent is required", /return required === false/.test(consentHook) && /required = !country \|\| CONSENT_REQUIRED\.has\(country\)/.test(region)],
   ["shared consent requires explicit advertising true", /advertising === true/.test(consentHook)],
   ["blog popunder is fully disabled", /return null/.test(popunder) && !/next\/script|abscloud\.org/.test(popunder)],
   ["skyscraper uses shared consent before loading", /useAdvertisingConsent/.test(skyscraper) && /!allowed/.test(skyscraper)],
   ["160x600 banner uses shared consent before loading", /useAdvertisingConsent/.test(banner) && /if \(!allowed\) return null/.test(banner)],
-  ["native ad requires advertising consent", /advertising === true/.test(native)],
-  ["global ad script is consent-gated", /preferences\?\.advertising/.test(cookieConsent)],
+  ["native ad uses shared consent hook", /useAdvertisingConsent/.test(native) && /if \(!allowed\) return null/.test(native)],
+  ["global ad script is consent-gated", /preferences\?\.advertising/.test(cookieConsent) && /consentRequired === true/.test(cookieConsent)],
   ["revoking ad consent reloads the document", /revokingAdvertising[\s\S]*window\.location\.reload\(\)/.test(cookieConsent)],
 ];
 

@@ -53,8 +53,8 @@ const indexCodeByName: Record<string, string> = {
 const indexSymbols = new Set(Object.values(indexCodeByName));
 function formatDate(value?: string | null) { if (!value) return "—"; const date = new Date(value); return Number.isNaN(date.getTime()) ? value : date.toLocaleString("en-NP", { dateStyle: "medium", timeStyle: "short" }); }
 
-function MarketChart({ points, symbol, style }: { points: Point[]; symbol: string; style: "line" | "candles" }) {
-  points = points.filter((p) => Number.isFinite(p.close) && p.close > 0);
+function MarketChart({ points: rawPoints, symbol, style }: { points: Point[]; symbol: string; style: "line" | "candles" }) {
+  const points = rawPoints.filter((p) => Number.isFinite(p.close) && p.close > 0);
   if (!points.length) return <div className="grid h-72 place-items-center rounded-xl bg-slate-50 text-sm text-slate-500">Historical chart data is not available for this symbol and period yet.</div>;
   const width = 1000, height = 300, left = 54, right = 18, top = 18, bottom = 28;
   const values = points.flatMap(p => [p.close, p.high ?? p.close, p.low ?? p.close]).filter(Number.isFinite);

@@ -1,17 +1,8 @@
 "use client";
 
-import { useEffect, useState } from "react";
 import Script from "next/script";
 
 export default function AdsterraNative() {
-  const [loaded, setLoaded] = useState(false);
-
-  useEffect(() => {
-    setLoaded(true);
-  }, []);
-
-  if (!loaded) return null;
-
   return (
     <section
       aria-label="Advertisement"

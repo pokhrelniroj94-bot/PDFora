@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T06:48:36.242Z",
-  "sourceCommit": "ab77042751660b960fb2e59788bc5cfaa4e296d4",
+  "generatedAt": "2026-11-29T09:24:24.615Z",
+  "sourceCommit": "0d93ed308a6fb34d459dc8a97380b43748098987",
   "methodology": {
     "pageSourceFiles": "Count of app/page.tsx source files; this is not a claim about all runtime URLs or indexable routes.",
     "routeCoverage": "Dynamic route handlers serve multiple slugs; localized route equivalents are reported as counts only, not percentages of page source files.",

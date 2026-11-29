@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T01:35:00.382Z",
-  "sourceCommit": "0821011f19919e79ea2c54f3fb236a1729a102b2",
+  "generatedAt": "2026-11-29T01:59:18.970Z",
+  "sourceCommit": "f4d8a0b7e485657a0a3d5bb01f4b6f3265f8d2b3",
   "methodology": {
     "sourceOfTruth": "legacy-tool-slugs.ts plus toolCatalog.ts, excluding the pdf-tools collection entry",
     "expectedUniqueTools": 175,

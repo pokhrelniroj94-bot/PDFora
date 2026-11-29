@@ -88,6 +88,16 @@ export default function PrivacyPage() {
               cookie controls and the provider&apos;s available privacy or
               advertising preferences.
             </p>
+            <p className="mt-2">
+              If you visit from the European Economic Area, the United
+              Kingdom or Switzerland, or if your location cannot be
+              determined, PDFora asks for your permission before loading
+              advertising or analytics cookies, and you can change your
+              choice later through the Cookie settings link in the footer.
+              In other regions, advertising and analytics are enabled by
+              default; you can block them using your browser&apos;s cookie
+              controls or content-blocking settings.
+            </p>
           </div>
 
           <div>

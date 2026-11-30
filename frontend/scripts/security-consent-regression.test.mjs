@@ -23,13 +23,13 @@ const checks = [
   ["CSP does not allow runtime CDN script hosts (Nepali typing is bundled locally)", !/script-src[^"]*(unpkg\.com|cdn\.jsdelivr\.net)/.test(config)],
   ["CSP no longer permits retired popunder host", !/https:\/\/abscloud\.org/.test(config)],
   ["shared consent is denied until the region is known and where consent is required", /return required === false/.test(consentHook) && /required = !country \|\| CONSENT_REQUIRED\.has\(country\)/.test(region)],
-  ["shared consent requires explicit advertising true", /advertising === true/.test(consentHook)],
+  ["ads are enabled only where opt-in consent is not required", /useConsentRequired\(\) === false/.test(consentHook)],
   ["blog popunder is fully disabled", /return null/.test(popunder) && !/next\/script|abscloud\.org/.test(popunder)],
   ["skyscraper uses shared consent before loading", /useAdvertisingConsent/.test(skyscraper) && /!allowed/.test(skyscraper)],
   ["160x600 banner uses shared consent before loading", /useAdvertisingConsent/.test(banner) && /if \(!allowed\) return null/.test(banner)],
   ["native ad uses shared consent hook", /useAdvertisingConsent/.test(native) && /if \(!allowed\) return null/.test(native)],
-  ["global ad script is consent-gated", /preferences\?\.advertising/.test(cookieConsent) && /consentRequired === true/.test(cookieConsent)],
-  ["revoking ad consent reloads the document", /revokingAdvertising[\s\S]*window\.location\.reload\(\)/.test(cookieConsent)],
+  ["global ad script loads only outside consent-required or unknown regions", /consentRequired !== false/.test(cookieConsent) && /bauval\.org\/14\//.test(cookieConsent)],
+  ["cookie popup and saved-preference gate are removed", !/CookieSettingsLink|preferences\?\.advertising|revokingAdvertising/.test(cookieConsent)],
 ];
 
 for (const [name, passed] of checks) {

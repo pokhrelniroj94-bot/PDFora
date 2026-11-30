@@ -54,7 +54,7 @@ const tools: Record<string, { name: string; intent: string; detail: string }> = 
 
 export function getToolMetadata(slug: string): Metadata {
   const tool = tools[slug];
-  const baseUrl = "https://pd-fora.vercel.app";
+  const baseUrl = "https://pdora.tech";
   if (slug === "ocr-pdf") {
     return {
       title: "OCR PDF – Coming Soon",

@@ -678,9 +678,9 @@ async function runTool(tool, index) {
     } else {
       if (!initial.heading) throw new Error("Catalog tool page is missing its main heading.");
       if (tool.slug === "qr-code-generator") {
-        const qrInputSet = await setFieldByLabel(page, "Text or URL", "https://pd-fora.vercel.app/qr-e2e-check")
-          || await setFieldByLabel(page, "पाठ या URL", "https://pd-fora.vercel.app/qr-e2e-check")
-          || await setFieldByLabel(page, "पाठ वा URL", "https://pd-fora.vercel.app/qr-e2e-check");
+        const qrInputSet = await setFieldByLabel(page, "Text or URL", "https://pdora.tech/qr-e2e-check")
+          || await setFieldByLabel(page, "पाठ या URL", "https://pdora.tech/qr-e2e-check")
+          || await setFieldByLabel(page, "पाठ वा URL", "https://pdora.tech/qr-e2e-check");
         if (!qrInputSet) throw new Error("QR Generator URL input was not found by its visible label.");
         const generateButton = await page.evaluate(`(() => [...document.querySelectorAll("button")].find((button) => /generate qr code|qr कोड बनाएँ|qr code बनाउनुहोस्/i.test(button.innerText) && !button.disabled)?.innerText || "")()`);
         if (!generateButton) throw new Error("QR Generator has no enabled generate action.");

@@ -103,9 +103,8 @@ assert.ok(pdfWorker.includes('case "deletePages":'), "Delete Pages browser proce
 const consent = read("../components/CookieConsent.tsx");
 const nativeAds = read("../app/components/AdsterraNative.tsx");
 const rootLayout = read("../app/layout.tsx");
-assert.ok(consent.includes('(preferences?.advertising || defaultOn) && <Script src="https://bauval.org/14/38ed7250c45fe280d3bdcf13969b4498"') && consent.includes("consentRequired === false && !preferences"), "Global advertising script must load only after advertising consent, or by default only where consent is not required");
-assert.ok(consent.includes('new CustomEvent("pdfora:consent-updated"'), "Consent changes must notify advertising placements immediately");
-assert.ok(consent.includes("if (revokingAdvertising) window.location.reload()"), "Revoking advertising consent must reload without previously injected ad scripts");
+assert.ok(consent.includes("if (consentRequired !== false) return null;") && consent.includes('src="https://bauval.org/14/38ed7250c45fe280d3bdcf13969b4498"'), "Global advertising script must load only where opt-in consent is not required");
+assert.ok(!consent.includes("CookieSettingsLink") && !consent.includes("revokingAdvertising"), "Cookie popup and settings UI must remain removed");
 assert.ok(nativeAds.includes('useAdvertisingConsent') && nativeAds.includes('if (!allowed) return null;'), "Native ad placements must remain absent until the shared advertising consent hook allows them");
 assert.ok(!rootLayout.includes("bauval.org/14/38ed7250c45fe280d3bdcf13969b4498"), "Root layout must not load advertising scripts unconditionally");
 assert.ok(!rootLayout.includes('import AdsterraNative from "./components/AdsterraNative"') && !rootLayout.includes("<AdsterraNative />"), "Ads must use page-specific placements rather than a global root slot");

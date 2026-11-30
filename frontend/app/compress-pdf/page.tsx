@@ -25,8 +25,8 @@ export default function Page() {
 
             <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
               Compress PDF files online and reduce their file size for easier
-              sharing, uploading and storage. The current PDFora compression workflow
-              uses the PDFora processing service; the PDF is not compressed
+              sharing, uploading and storage. The current PDora compression workflow
+              uses the PDora processing service; the PDF is not compressed
               locally in your browser. Review the privacy notice before upload.
             </p>
           </div>
@@ -38,7 +38,7 @@ export default function Page() {
               title="Compress PDF"
               description="Reduce PDF file size for easier sharing, uploading and storage."
               multiple={false}
-              downloadName="PDFora-Compressed.pdf"
+              downloadName="PDora-Compressed.pdf"
             />
           </div>
         </div>
@@ -88,7 +88,7 @@ export default function Page() {
               </h2>
 
               <p className="mt-2 text-sm leading-6 text-slate-600">
-                Use PDFora from modern desktop, tablet and mobile browsers.
+                Use PDora from modern desktop, tablet and mobile browsers.
               </p>
             </div>
           </div>
@@ -129,7 +129,7 @@ export default function Page() {
               </h3>
 
               <p className="mt-2 text-sm leading-6 text-slate-600">
-                Start the PDF compression process with the PDFora tool.
+                Start the PDF compression process with the PDora tool.
               </p>
             </div>
 
@@ -152,18 +152,18 @@ export default function Page() {
       <section className="bg-white px-4 py-14 sm:px-6">
         <div className="mx-auto max-w-4xl">
           <h2 className="text-2xl font-black">
-            Compress PDF files online with PDFora
+            Compress PDF files online with PDora
           </h2>
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
-            PDFora provides an online PDF compressor for reducing the size of
+            PDora provides an online PDF compressor for reducing the size of
             PDF documents. Smaller PDF files can be easier to upload, share
             through email or messaging services, and store on your devices.
           </p>
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
             The current Compress PDF workflow sends the selected document to
-            PDFora&apos;s processing service. Review the privacy notice before
+            PDora&apos;s processing service. Review the privacy notice before
             uploading, then download and inspect the compressed result.
           </p>
 
@@ -183,11 +183,11 @@ export default function Page() {
           </p>
 
           <h2 className="mt-10 text-2xl font-black">
-            Is PDFora Compress PDF free?
+            Is PDora Compress PDF free?
           </h2>
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
-            PDFora currently provides its available PDF tools without requiring
+            PDora currently provides its available PDF tools without requiring
             a subscription. You can use the Compress PDF tool to process your
             document and download the resulting PDF.
           </p>

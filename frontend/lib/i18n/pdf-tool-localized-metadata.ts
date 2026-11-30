@@ -22,7 +22,7 @@ export function buildPdfToolLocalizedMetadata({ locale, slug, title, description
     title, description,
     alternates: { canonical, ...(bothComplete ? { languages: { en: enUrl, ne: neUrl, "x-default": enUrl } } : {}) },
     robots: currentComplete ? { index: true, follow: true } : { index: false, follow: false },
-    openGraph: { type: "website", siteName: "PDFora", url: canonical, title, description, locale: locale === "ne" ? "ne_NP" : "en_US" },
+    openGraph: { type: "website", siteName: "PDora", url: canonical, title, description, locale: locale === "ne" ? "ne_NP" : "en_US" },
     twitter: { card: "summary", title, description },
   };
 }

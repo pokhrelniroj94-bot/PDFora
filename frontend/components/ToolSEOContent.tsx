@@ -59,7 +59,7 @@ export default function ToolSEOContent({ slug, locale = "en" }: { slug: string; 
     { q: localizedFaqs[locale]?.[1]?.replace("{name}", toolName) || `How do I ${toolName.toLowerCase()} online?`, a: localizedGuide.steps.join(" ") },
     { q: localizedFaqs[locale]?.[2]?.replace("{name}", toolName) || `What should I check after using ${toolName.toLowerCase()}?`, a: localizedGuide.caution },
     { q: localizedFaqs[locale]?.[3]?.replace("{name}", toolName) || `What should I do after ${toolName.toLowerCase()}?`, a: locale === "hi" ? `आपके काम के अनुसार संबंधित टूल इस्तेमाल कर सकते हैं: ${guide.related.map((item) => hindiToolNames[item] || item).join(", ")}। मूल PDF सुरक्षित रखें और नतीजा साझा करने से पहले जाँच लें।` : locale === "ne" ? `तपाईंको कामअनुसार सम्बन्धित टुलहरू प्रयोग गर्न सक्नुहुन्छ: ${guide.related.map((item) => nepaliToolNames[item] || item).join(", ")}। मूल PDF सुरक्षित राख्नुहोस् र नतिजा साझा गर्नुअघि जाँच्नुहोस्।` : `Depending on your document workflow, related tasks include ${guide.related.map((item) => item.replace(/-/g, " ")).join(", ")}. Keep the original PDF and inspect each processed file before sharing it.` }
-  ];  const pageUrl = `https://pd-fora.vercel.app${locale === "en" ? "" : `/${locale}`}/${slug}`;
+  ];  const pageUrl = `https://pdora.tech${locale === "en" ? "" : `/${locale}`}/${slug}`;
   const softwareSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
@@ -74,8 +74,8 @@ export default function ToolSEOContent({ slug, locale = "en" }: { slug: string; 
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: locale === "ne" ? "गृहपृष्ठ" : locale === "hi" ? "मुखपृष्ठ" : "Home", item: "https://pd-fora.vercel.app" },
-      { "@type": "ListItem", position: 2, name: locale === "ne" ? "सबै PDF टुल" : locale === "hi" ? "सभी PDF टूल" : "PDF Tools", item: "https://pd-fora.vercel.app/tools" },
+      { "@type": "ListItem", position: 1, name: locale === "ne" ? "गृहपृष्ठ" : locale === "hi" ? "मुखपृष्ठ" : "Home", item: "https://pdora.tech" },
+      { "@type": "ListItem", position: 2, name: locale === "ne" ? "सबै PDF टुल" : locale === "hi" ? "सभी PDF टूल" : "PDF Tools", item: "https://pdora.tech/tools" },
       { "@type": "ListItem", position: 3, name: toolName, item: pageUrl }
     ]
   };

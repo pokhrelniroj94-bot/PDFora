@@ -7,12 +7,12 @@ const localizedAlternates = hreflangMap("/market");
 export const metadata: Metadata = {
   title: "NEPSE Market Dashboard, Stock Prices & Charts | PDFora",
   description: "Explore periodic NEPSE market snapshots, index and stock price charts, top gainers and losers, turnover, sector indices and historical daily data.",
-  alternates: { canonical: "https://pd-fora.vercel.app/market", ...(localizedAlternates ? { languages: localizedAlternates } : {}) },
+  alternates: { canonical: "https://pdora.tech/market", ...(localizedAlternates ? { languages: localizedAlternates } : {}) },
   openGraph: {
     type: "website",
     title: "NEPSE Market Dashboard & Stock Charts | PDFora",
     description: "NEPSE index, listed company prices, market movers, sector indices and historical charts.",
-    url: "https://pd-fora.vercel.app/market",
+    url: "https://pdora.tech/market",
     siteName: "PDFora",
   },
 };

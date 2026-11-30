@@ -10,12 +10,12 @@ type Props = { params: Promise<{ locale: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
-  if (locale === "hi") return buildLocaleMetadata({ locale, path: "/blog", title: "हिंदी गाइड और ट्यूटोरियल | PDFora", description: "प्रतिशत, औसत, विक्रम संवत् तारीख, Preeti Unicode और ऑनलाइन उपयोगिताओं के लिए स्पष्ट हिंदी गाइड और उदाहरण।" });
+  if (locale === "hi") return buildLocaleMetadata({ locale, path: "/blog", title: "हिंदी गाइड और ट्यूटोरियल | PDora", description: "प्रतिशत, औसत, विक्रम संवत् तारीख, Preeti Unicode और ऑनलाइन उपयोगिताओं के लिए स्पष्ट हिंदी गाइड और उदाहरण।" });
   if (locale !== "ne") return { title: "Page not found", robots: { index: false, follow: true } };
   return buildLocaleMetadata({
     locale,
     path: "/blog",
-    title: "नेपाली PDF तथा नेपाल उपयोगी मार्गदर्शिका | PDFora",
+    title: "नेपाली PDF तथा नेपाल उपयोगी मार्गदर्शिका | PDora",
     description: "PDF काम, नेपाली मिति, VAT र जग्गा क्षेत्रफलजस्ता विषयमा स्पष्ट नेपाली मार्गदर्शिका र उपयोगी उदाहरण।",
   });
 }
@@ -27,7 +27,7 @@ export default async function NepaliBlogIndex({ params }: Props) {
   return (
     <main lang="ne" className="pdfora-blog-page min-h-screen bg-slate-50 px-4 py-10 sm:px-6">
       <div className="mx-auto max-w-5xl">
-        <p className="text-xs font-black uppercase tracking-[0.2em] text-teal-700">PDFora नेपाली मार्गदर्शिका</p>
+        <p className="text-xs font-black uppercase tracking-[0.2em] text-teal-700">PDora नेपाली मार्गदर्शिका</p>
         <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">उपयोगी नेपाली लेख र ट्युटोरियल</h1>
         <p className="mt-5 max-w-2xl text-base leading-8 text-slate-600">नेपाली मिति, VAT र जग्गा क्षेत्रफलजस्ता दैनिक काममा उपयोगी स्पष्ट चरण, सूत्र र सावधानी।</p>
         <div className="mt-10 grid gap-5 md:grid-cols-2">

@@ -118,6 +118,8 @@ app.add_middleware(
         "http://127.0.0.1:3001",
 
         # Production
+        "https://pdora.tech",
+        # Legacy domain, kept while it redirects to pdora.tech.
         "https://pd-fora.vercel.app",
         "https://niroj.com.np",
         "https://www.niroj.com.np",
@@ -547,7 +549,7 @@ def _nrb_fetch_records(from_date: str, to_date: str) -> list[dict]:
         url,
         headers={
             "Accept": "application/json",
-            "User-Agent": "PDForaForex/1.0 (+https://pd-fora.vercel.app)",
+            "User-Agent": "PDForaForex/1.0 (+https://pdora.tech)",
             "Referer": "https://www.nrb.org.np/forex/",
         },
     )

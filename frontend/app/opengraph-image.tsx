@@ -14,7 +14,7 @@ export default function Image() {
       <div style={{ marginTop: 42, fontSize: 48, fontWeight: 750, lineHeight: 1.15, maxWidth: 980 }}>Free online PDF tools and useful Nepal utilities</div>
       <div style={{ marginTop: 28, fontSize: 27, color: "#475569" }}>Merge · Split · Compress · Convert · Calculate</div>
       <div style={{ marginTop: 55, width: 150, height: 10, borderRadius: 10, background: "#f97316" }} />
-      <div style={{ position: "absolute", right: 80, bottom: 58, fontSize: 22, color: "#64748b" }}>pd-fora.vercel.app</div>
+      <div style={{ position: "absolute", right: 80, bottom: 58, fontSize: 22, color: "#64748b" }}>pdora.tech</div>
     </div>,
     size
   );

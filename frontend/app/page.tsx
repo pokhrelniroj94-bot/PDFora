@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import HomePageClient from "../components/HomePageClient";
+import { hreflangMap } from "../lib/i18n/routing";
 
-const site = "https://pd-fora.vercel.app";
+const site = "https://pdora.tech";
 
 export const metadata: Metadata = {
   title: "Free Online PDF, Finance & Text Tools | PDFora",
@@ -9,11 +10,7 @@ export const metadata: Metadata = {
     "Explore free online PDF, finance, math, text, developer, image, SEO and Nepal tools. Merge PDFs, calculate, format text and more with PDFora.",
   alternates: {
     canonical: site,
-    languages: {
-      en: site,
-      ne: `${site}/ne`,
-      "x-default": site,
-    },
+    languages: hreflangMap("/"),
   },
   openGraph: {
     type: "website",
@@ -37,9 +34,9 @@ export default function HomePage() {
   const applicationSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "@id": "https://pd-fora.vercel.app/#application",
+    "@id": "https://pdora.tech/#application",
     name: "PDFora",
-    url: "https://pd-fora.vercel.app/",
+    url: "https://pdora.tech/",
     applicationCategory: "UtilitiesApplication",
     operatingSystem: "Any",
     description: "Free online tools for PDF documents, finance, math, text, code, images, SEO and Nepal utilities.",

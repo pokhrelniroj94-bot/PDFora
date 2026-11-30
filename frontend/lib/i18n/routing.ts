@@ -152,6 +152,8 @@ export interface AlternateOptions {
  */
 export function hreflangMap(path: string, options: AlternateOptions = {}): Record<string, string> | undefined {
   if (isNepaliOnlyPageIndexable(normalizePath(path))) return undefined;
+  // The original Hindi guides have no indexable English article, so they have no language alternates.
+  if (hindiBlogGuideSlugs.some((slug) => normalizePath(path) === `/blog/${slug}`)) return undefined;
   const isAvailable = options.isAvailable ?? ((l: Locale, p: string) => hasIndexableLocalizedPage(p, l));
   const map: Record<string, string> = {};
   for (const locale of locales) {

@@ -5,7 +5,7 @@ import NepseRuleBasedAnalysis from "../../components/NepseRuleBasedAnalysis";
 export const metadata: Metadata = {
   title: "AI-Free NEPSE Stock Analyzer & Quant Lab | PDFora",
   description: "Analyze NEPSE shares with formula-based RSI, MACD, EMA, Bollinger Bands, support and resistance, fundamental ratios, portfolio P/L and historical strategy backtests. No AI.",
-  alternates: { canonical: "https://pd-fora.vercel.app/nepse-lab" },
+  alternates: { canonical: "https://pdora.tech/nepse-lab" },
 };
 
 export default function NepseLabPage() {

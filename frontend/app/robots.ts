@@ -10,6 +10,5 @@ export default function robots(): MetadataRoute.Robots {
       disallow: ["/api/"],
     },
     sitemap: `${PRODUCTION_ORIGIN}/sitemap.xml`,
-    host: PRODUCTION_ORIGIN,
   };
 }

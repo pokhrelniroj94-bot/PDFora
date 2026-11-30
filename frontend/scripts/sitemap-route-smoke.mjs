@@ -1,6 +1,6 @@
 const baseUrl = process.env.E2E_BASE_URL || "http://127.0.0.1:3000";
 const origin = new URL(baseUrl).origin;
-const canonicalOrigin = process.env.PDFORA_EXPECT_CANONICAL_ORIGIN || "https://pd-fora.vercel.app";
+const canonicalOrigin = process.env.PDFORA_EXPECT_CANONICAL_ORIGIN || "https://pdora.tech";
 const sitemapUrl = new URL("/sitemap.xml", origin);
 const robotsUrl = new URL("/robots.txt", origin);
 const concurrency = 8;

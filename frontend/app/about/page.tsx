@@ -5,8 +5,8 @@ const localizedAlternates = hreflangMap("/about");
 
 export const metadata: Metadata = {
   title: "About",
-  alternates: { canonical: "https://pd-fora.vercel.app/about", ...(localizedAlternates ? { languages: localizedAlternates } : {}) },
-  openGraph: { type: "website", url: "https://pd-fora.vercel.app/about", siteName: "PDFora", title: "About PDFora", description: "Learn about PDFora, an online platform for PDF processing and practical digital tools." },
+  alternates: { canonical: "https://pdora.tech/about", ...(localizedAlternates ? { languages: localizedAlternates } : {}) },
+  openGraph: { type: "website", url: "https://pdora.tech/about", siteName: "PDFora", title: "About PDFora", description: "Learn about PDFora, an online platform for PDF processing and practical digital tools." },
   description:
     "Learn about PDFora, an online platform for PDF processing and practical digital tools.",
 };

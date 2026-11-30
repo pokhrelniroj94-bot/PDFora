@@ -11,7 +11,7 @@ import { legacyToolSlugSet } from "../../../lib/legacy-tool-slugs";
 import { hreflangMap } from "../../../lib/i18n/routing";
 import { isLocalizedToolIndexable } from "../../../lib/tools/localized-verification";
 
-const site = "https://pd-fora.vercel.app";
+const site = "https://pdora.tech";
 
 function fitMetaDescription(value: string, max = 155): string {
   const clean = value.replace(/\s+/g, " ").trim();

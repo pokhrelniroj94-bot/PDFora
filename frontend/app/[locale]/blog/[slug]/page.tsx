@@ -67,7 +67,9 @@ function getPost(locale: Locale, slug: string) {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale: rawLocale, slug } = await params;
   if (!isLocale(rawLocale)) return { title: "Article not found", robots: { index: false, follow: true } };
-  if (rawLocale === "hi") { const guide = getHindiGuide(slug); return guide ? buildLocaleMetadata({ locale: "hi", path: `/blog/${slug}`, title: guide.title, description: guide.description }) : { title: "लेख उपलब्ध नहीं है", robots: { index: false, follow: true } }; }
+  // Dedicated Hindi guides first; other Hindi slugs (the QR guide) use the shared localized posts below.
+  const hindiGuide = rawLocale === "hi" ? getHindiGuide(slug) : null;
+  if (hindiGuide) return buildLocaleMetadata({ locale: "hi", path: `/blog/${slug}`, title: hindiGuide.title, description: hindiGuide.description });
   const post = getPost(rawLocale, slug);
   if (!post) return { title: "Article not found", robots: { index: false, follow: true } };
   const searchTitle = rawLocale === "ne" ? nepaliSearchTitles[post.slug] ?? post.title : post.title;
@@ -83,7 +85,7 @@ export default async function LocalizedBlogArticle({ params }: Props) {
   const { locale: rawLocale, slug } = await params;
   if (!isLocale(rawLocale)) notFound();
   const locale = rawLocale;
-  if (locale === "hi" && isRoutable(locale)) { const article = <HindiBlogArticle slug={slug} />; if (article) return article; notFound(); }
+  if (locale === "hi" && isRoutable(locale) && getHindiGuide(slug)) return <HindiBlogArticle slug={slug} />;
   const post = getPost(locale, slug);
   const independentlyPublishedQrGuide = locale !== "en" && slug === "qr-code-generator-guide" && Boolean(post);
   if ((!isRoutable(locale) && !independentlyPublishedQrGuide) || !post) notFound();

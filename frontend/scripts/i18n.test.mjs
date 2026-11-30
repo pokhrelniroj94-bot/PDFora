@@ -719,7 +719,7 @@ test("Hindi blog guide registry is published with reciprocal hreflang and blocks
       assert.equal(routing.hasLocalizedPage("/blog/" + slug, "hi"), true, "Hindi preview registry is missing: " + slug);
     }
     assert.equal(routing.hasLocalizedPage("/blog/not-a-real-hindi-guide", "hi"), false);
-    assert.equal(routing.hreflangMap("/blog/percentage-calculator-guide")?.hi, "https://pdora.tech/hi/blog/percentage-calculator-guide", "published Hindi guide appears in hreflang");
+    assert.equal(routing.hreflangMap("/blog/percentage-calculator-guide"), undefined, "Hindi-only guide must not point hreflang at a missing English article");
     assert.equal(routing.hreflangMap("/blog/qr-code-generator-guide")?.hi, "https://pdora.tech/hi/blog/qr-code-generator-guide");
   } finally {
     if (originalPreview === undefined) delete process.env.PDFORA_I18N_PREVIEW;

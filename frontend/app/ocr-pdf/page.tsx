@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "OCR PDF Online",
   description: "PDF text recognition is not currently available on PDFora.",
-  alternates: { canonical: "https://pd-fora.vercel.app/ocr-pdf" },
+  alternates: { canonical: "https://pdora.tech/ocr-pdf" },
   robots: { index: false, follow: true },
 };
 

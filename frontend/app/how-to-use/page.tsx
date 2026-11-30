@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-const canonicalUrl = "https://pd-fora.vercel.app/how-to-use";
+const canonicalUrl = "https://pdora.tech/how-to-use";
 const videoUrl = "https://www.youtube.com/shorts/vFnTvA0TkpA";
 const videoThumbnail = "https://i.ytimg.com/vi/vFnTvA0TkpA/hqdefault.jpg";
 

@@ -12,11 +12,11 @@ const localizedAlternates = hreflangMap("/blog");
 export const metadata: Metadata = {
   title: "Practical PDF & Nepal Guides – Tutorials and How-to Articles",
   description: "Step-by-step guides for PDF tasks, Nepal calculators, exchange rates, tax estimates, electricity bills, Nepali typing, BS dates and online tools.",
-  alternates: { canonical: "https://pd-fora.vercel.app/blog", ...(localizedAlternates ? { languages: localizedAlternates } : {}) },
+  alternates: { canonical: "https://pdora.tech/blog", ...(localizedAlternates ? { languages: localizedAlternates } : {}) },
   openGraph: {
     title: "Practical PDF & Nepal Guides – Tutorials and How-to Articles | PDFora",
     description: "Learn PDF workflows and practical Nepal tools through clear tutorials, worked examples, FAQs and official reference links.",
-    url: "https://pd-fora.vercel.app/blog",
+    url: "https://pdora.tech/blog",
     siteName: "PDFora",
     type: "website",
   },

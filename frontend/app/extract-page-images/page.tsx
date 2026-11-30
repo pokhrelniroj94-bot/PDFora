@@ -4,7 +4,7 @@ import PDForaTool from "../../components/Niroj77Tool";
 export const metadata: Metadata = {
   title: "Render PDF Pages to PNG | PDFora",
   description: "Render every PDF page as a high-quality PNG image and download all pages in one ZIP archive.",
-  alternates: { canonical: "https://pd-fora.vercel.app/extract-page-images" },
+  alternates: { canonical: "https://pdora.tech/extract-page-images" },
 };
 
 export default function Page() {

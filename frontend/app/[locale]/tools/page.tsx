@@ -18,11 +18,11 @@ type Props = { params: Promise<{ locale: string }> };
 const nepaliMetadata: Metadata = {
   title: "नेपाली अनलाइन टुलहरूको सूची | PDFora",
   description: "PDF, नेपाली मिति, लेखन, गणना, वित्त, नेपालका उपयोगिता र करियरसम्बन्धी नेपाली इन्टरफेस भएका उपकरणहरू एउटै सूचीमा खोज्नुहोस्।",
-  alternates: { canonical: "https://pd-fora.vercel.app/ne/tools", languages: hreflangMap("/tools") },
+  alternates: { canonical: "https://pdora.tech/ne/tools", languages: hreflangMap("/tools") },
   robots: { index: true, follow: true },
   openGraph: {
     type: "website",
-    url: "https://pd-fora.vercel.app/ne/tools",
+    url: "https://pdora.tech/ne/tools",
     siteName: "PDFora",
     title: "नेपाली अनलाइन टुलहरूको सूची | PDFora",
     description: "PDF, नेपाली मिति, लेखन, गणना, वित्त, नेपालका उपयोगिता र करियरसम्बन्धी नेपाली इन्टरफेस भएका उपकरणहरू एउटै सूचीमा खोज्नुहोस्।",

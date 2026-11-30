@@ -8,7 +8,7 @@ import { notFound } from "next/navigation";
 import { blogPosts, getBlogPost, isGeneratedGuide } from "../../../lib/blog-posts";
 import { hreflangMap } from "../../../lib/i18n/routing";
 
-const baseUrl = "https://pd-fora.vercel.app";
+const baseUrl = "https://pdora.tech";
 
 const conversionFocusedGuideSlugs = new Set([
   "reading-time-calculator-guide",

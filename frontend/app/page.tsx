@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import HomePageClient from "../components/HomePageClient";
 
-const site = "https://pd-fora.vercel.app";
+const site = "https://pdora.tech";
 
 export const metadata: Metadata = {
   title: "Free Online PDF, Finance & Text Tools | PDFora",
@@ -37,9 +37,9 @@ export default function HomePage() {
   const applicationSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "@id": "https://pd-fora.vercel.app/#application",
+    "@id": "https://pdora.tech/#application",
     name: "PDFora",
-    url: "https://pd-fora.vercel.app/",
+    url: "https://pdora.tech/",
     applicationCategory: "UtilitiesApplication",
     operatingSystem: "Any",
     description: "Free online tools for PDF documents, finance, math, text, code, images, SEO and Nepal utilities.",

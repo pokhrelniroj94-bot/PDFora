@@ -8,7 +8,7 @@ import { buildLocaleMetadata } from "../../../../lib/i18n/metadata";
 import BlogToolCTA from "../../../../components/BlogToolCTA";
 import { HindiBlogArticle, getHindiGuide, hindiGuides } from "../../../../components/HindiBlogPages";
 
-const baseUrl = "https://pd-fora.vercel.app";
+const baseUrl = "https://pdora.tech";
 
 function toNepaliToolHref(href: string): string {
   if (/^\/(ne|hi|bn|ur|ar|es|fr|de|pt|zh|ja)\//.test(href)) return href;

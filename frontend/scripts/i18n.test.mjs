@@ -29,14 +29,14 @@ test("every curated Nepali blog article is a localized indexable route with reci
     const localizedPath = "/blog/" + post.slug;
     assert.equal(routing.hasLocalizedPage(localizedPath, "ne"), true, "Missing localized route: " + localizedPath);
     assert.equal(routing.hasIndexableLocalizedPage(localizedPath, "ne"), true, "Curated Nepali article should be indexable: " + localizedPath);
-    assert.equal(routing.hreflangMap(localizedPath)?.ne, "https://pd-fora.vercel.app/ne" + localizedPath, "Article must advertise its Nepali hreflang: " + localizedPath);
+    assert.equal(routing.hreflangMap(localizedPath)?.ne, "https://pdora.tech/ne" + localizedPath, "Article must advertise its Nepali hreflang: " + localizedPath);
   }
 });
 
 test("Nepali tools directory is indexable and publishes reciprocal hreflang", () => {
   assert.equal(routing.hasIndexableLocalizedPage("/tools", "ne"), true);
-  assert.equal(routing.hreflangMap("/tools")?.ne, "https://pd-fora.vercel.app/ne/tools");
-  assert.equal(routing.hreflangMap("/tools")?.en, "https://pd-fora.vercel.app/tools");
+  assert.equal(routing.hreflangMap("/tools")?.ne, "https://pdora.tech/ne/tools");
+  assert.equal(routing.hreflangMap("/tools")?.en, "https://pdora.tech/tools");
   const nepaliPage = fs.readFileSync(path.join(frontendRoot, "app", "[locale]", "tools", "page.tsx"), "utf8");
   const englishPage = fs.readFileSync(path.join(frontendRoot, "app", "tools", "page.tsx"), "utf8");
   assert.match(nepaliPage, /languages: hreflangMap\("\/tools"\)/);
@@ -393,22 +393,22 @@ test("routing: stripLocale", () => {
 });
 
 test("routing: absolute URLs keep existing canonical conventions", () => {
-  assert.equal(routing.absoluteUrl("/", "en"), "https://pd-fora.vercel.app");
-  assert.equal(routing.absoluteUrl("/", "ne"), "https://pd-fora.vercel.app/ne");
-  assert.equal(routing.absoluteUrl("/tools/x", "de"), "https://pd-fora.vercel.app/de/tools/x");
+  assert.equal(routing.absoluteUrl("/", "en"), "https://pdora.tech");
+  assert.equal(routing.absoluteUrl("/", "ne"), "https://pdora.tech/ne");
+  assert.equal(routing.absoluteUrl("/tools/x", "de"), "https://pdora.tech/de/tools/x");
 });
 
 test("hreflang: only explicitly approved English/Nepali equivalents are advertised", () => {
   const homeMap = routing.hreflangMap("/");
-  assert.equal(homeMap?.ne, "https://pd-fora.vercel.app/ne");
-  assert.equal(homeMap?.en, "https://pd-fora.vercel.app");
+  assert.equal(homeMap?.ne, "https://pdora.tech/ne");
+  assert.equal(homeMap?.en, "https://pdora.tech");
   assert.equal(homeMap?.["x-default"], homeMap?.en);
   const avail = new Set(["ne", "ar"]);
   const map = routing.hreflangMap("/tools/x", { isAvailable: (l) => avail.has(l) });
   assert.deepEqual(Object.keys(map).sort(), ["ar", "en", "ne", "x-default"]);
   assert.equal(map["x-default"], map.en);
-  for (const url of Object.values(map)) assert.match(url, /^https:\/\/pd-fora\.vercel\.app/);
-  assert.equal(map.ar, "https://pd-fora.vercel.app/ar/tools/x");
+  for (const url of Object.values(map)) assert.match(url, /^https:\/\/pdora\.tech/);
+  assert.equal(map.ar, "https://pdora.tech/ar/tools/x");
   assert.equal(routing.hreflangMap("/x", { isAvailable: () => false }), undefined);
 });
 
@@ -452,8 +452,8 @@ test("metadata: approved English catalog tools emit reciprocal Nepali hreflang",
     description: "Estimate monthly loan payments.",
   });
   assert.deepEqual(english.robots, { index: true, follow: true });
-  assert.equal(english.alternates.languages?.en, "https://pd-fora.vercel.app/tools/loan-emi-calculator");
-  assert.equal(english.alternates.languages?.ne, "https://pd-fora.vercel.app/ne/tools/loan-emi-calculator");
+  assert.equal(english.alternates.languages?.en, "https://pdora.tech/tools/loan-emi-calculator");
+  assert.equal(english.alternates.languages?.ne, "https://pdora.tech/ne/tools/loan-emi-calculator");
 });
 
 test("metadata: all reviewed Nepali PDF routes are indexable with reciprocal hreflang", () => {
@@ -466,8 +466,8 @@ test("metadata: all reviewed Nepali PDF routes are indexable with reciprocal hre
       description: "नेपाली PDF उपकरण प्रयोग गर्ने स्पष्ट निर्देशन।",
     });
     assert.deepEqual(approved.robots, { index: true, follow: true }, `${slug} is approved`);
-    assert.equal(approved.alternates.languages?.ne, `https://pd-fora.vercel.app/ne/${slug}`);
-    assert.equal(approved.alternates.languages?.en, `https://pd-fora.vercel.app/${slug}`);
+    assert.equal(approved.alternates.languages?.ne, `https://pdora.tech/ne/${slug}`);
+    assert.equal(approved.alternates.languages?.en, `https://pdora.tech/${slug}`);
   }
 
   for (const slug of ["ocr-pdf", "not-a-nepali-pdf-tool"]) {
@@ -479,13 +479,13 @@ test("metadata: all reviewed Nepali PDF routes are indexable with reciprocal hre
     });
     assert.deepEqual(pending.robots, { index: false, follow: true }, `${slug} stays crawlable but noindex`);
     assert.equal(pending.alternates.languages, undefined, `${slug} must not advertise hreflang before approval`);
-    assert.equal(pending.alternates.canonical, `https://pd-fora.vercel.app/ne/${slug}`);
+    assert.equal(pending.alternates.canonical, `https://pdora.tech/ne/${slug}`);
   }
 });
 
 test("metadata: unpublished locales are noindex with no hreflang; canonical is self-referencing", () => {
   const m = metadata.buildLocaleMetadata({ locale: "ar", path: "/", title: "T", description: "D" });
-  assert.equal(m.alternates.canonical, "https://pd-fora.vercel.app/ar");
+  assert.equal(m.alternates.canonical, "https://pdora.tech/ar");
   assert.equal(m.alternates.languages, undefined);
   assert.deepEqual(m.robots, { index: false, follow: false });
   assert.equal(m.openGraph.locale, "ar");
@@ -618,12 +618,12 @@ test("PDF SEO metadata is unique, canonical and within search description length
     assert.ok(typeof metadata.description === "string" && metadata.description.length >= 80 && metadata.description.length <= 155, guide.slug + " description must be useful and within 160 characters");
     assert.ok(!descriptions.has(metadata.description), guide.slug + " description must be unique");
     descriptions.add(metadata.description);
-    assert.equal(metadata.alternates.canonical, `https://pd-fora.vercel.app/${guide.slug}`, guide.slug + " canonical");
+    assert.equal(metadata.alternates.canonical, `https://pdora.tech/${guide.slug}`, guide.slug + " canonical");
     assert.equal(metadata.robots.index, true, guide.slug + " is indexable in English");
     const approvedNepaliPdfSlugs = new Set(Object.keys(nepaliRoutes.nepaliPdfRoutes));
     if (approvedNepaliPdfSlugs.has(guide.slug)) {
-      assert.equal(metadata.alternates.languages?.en, `https://pd-fora.vercel.app/${guide.slug}`, guide.slug + " English hreflang");
-      assert.equal(metadata.alternates.languages?.ne, `https://pd-fora.vercel.app/ne/${guide.slug}`, guide.slug + " reciprocal Nepali hreflang");
+      assert.equal(metadata.alternates.languages?.en, `https://pdora.tech/${guide.slug}`, guide.slug + " English hreflang");
+      assert.equal(metadata.alternates.languages?.ne, `https://pdora.tech/ne/${guide.slug}`, guide.slug + " reciprocal Nepali hreflang");
       assert.equal(metadata.alternates.languages?.["x-default"], metadata.alternates.languages?.en, guide.slug + " x-default hreflang");
     } else {
       assert.equal(metadata.alternates.languages, undefined, guide.slug + " must not advertise an unapproved Nepali equivalent");
@@ -656,20 +656,20 @@ import { buildPdfToolLocalizedMetadata } from "../lib/i18n/pdf-tool-localized-me
 
 test("localized PDF metadata: self canonicals, reciprocal hreflang and indexing gate", () => {
   const pendingEn = buildPdfToolLocalizedMetadata({ locale: "en", slug: "merge-pdf", title: "Merge PDF Online", description: "Combine PDF files online.", translations: { en: true, ne: false } });
-  assert.equal(pendingEn.alternates.canonical, "https://pd-fora.vercel.app/merge-pdf");
+  assert.equal(pendingEn.alternates.canonical, "https://pdora.tech/merge-pdf");
   assert.deepEqual(pendingEn.robots, { index: true, follow: true });
   assert.equal(pendingEn.alternates.languages, undefined, "do not advertise an incomplete translation");
 
   const pendingNe = buildPdfToolLocalizedMetadata({ locale: "ne", slug: "merge-pdf", title: "पीडीएफ जोड्नुहोस्", description: "धेरै पीडीएफ फाइललाई एउटै फाइलमा जोड्नुहोस्।", translations: { en: true, ne: false } });
-  assert.equal(pendingNe.alternates.canonical, "https://pd-fora.vercel.app/ne/merge-pdf");
+  assert.equal(pendingNe.alternates.canonical, "https://pdora.tech/ne/merge-pdf");
   assert.deepEqual(pendingNe.robots, { index: false, follow: false });
 
   const published = buildPdfToolLocalizedMetadata({ locale: "ne", slug: "merge-pdf", title: "पीडीएफ जोड्नुहोस्", description: "धेरै पीडीएफ फाइललाई एउटै फाइलमा जोड्नुहोस्।", translations: { en: true, ne: true } });
-  assert.equal(published.alternates.canonical, "https://pd-fora.vercel.app/ne/merge-pdf");
+  assert.equal(published.alternates.canonical, "https://pdora.tech/ne/merge-pdf");
   assert.deepEqual(published.alternates.languages, {
-    en: "https://pd-fora.vercel.app/merge-pdf",
-    ne: "https://pd-fora.vercel.app/ne/merge-pdf",
-    "x-default": "https://pd-fora.vercel.app/merge-pdf",
+    en: "https://pdora.tech/merge-pdf",
+    ne: "https://pdora.tech/ne/merge-pdf",
+    "x-default": "https://pdora.tech/merge-pdf",
   });
   assert.deepEqual(published.robots, { index: true, follow: true });
   assert.throws(() => buildPdfToolLocalizedMetadata({ locale: "en", slug: "../bad", title: "x", description: "y", translations: { en: true, ne: true } }));
@@ -719,8 +719,8 @@ test("Hindi blog guide registry is published with reciprocal hreflang and blocks
       assert.equal(routing.hasLocalizedPage("/blog/" + slug, "hi"), true, "Hindi preview registry is missing: " + slug);
     }
     assert.equal(routing.hasLocalizedPage("/blog/not-a-real-hindi-guide", "hi"), false);
-    assert.equal(routing.hreflangMap("/blog/percentage-calculator-guide")?.hi, "https://pd-fora.vercel.app/hi/blog/percentage-calculator-guide", "published Hindi guide appears in hreflang");
-    assert.equal(routing.hreflangMap("/blog/qr-code-generator-guide")?.hi, "https://pd-fora.vercel.app/hi/blog/qr-code-generator-guide");
+    assert.equal(routing.hreflangMap("/blog/percentage-calculator-guide")?.hi, "https://pdora.tech/hi/blog/percentage-calculator-guide", "published Hindi guide appears in hreflang");
+    assert.equal(routing.hreflangMap("/blog/qr-code-generator-guide")?.hi, "https://pdora.tech/hi/blog/qr-code-generator-guide");
   } finally {
     if (originalPreview === undefined) delete process.env.PDFORA_I18N_PREVIEW;
     else process.env.PDFORA_I18N_PREVIEW = originalPreview;

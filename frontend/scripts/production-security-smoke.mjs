@@ -1,4 +1,4 @@
-const base = process.env.PDFORA_PRODUCTION_URL || "https://pd-fora.vercel.app";
+const base = process.env.PDFORA_PRODUCTION_URL || "https://pdora.tech";
 const failures = [];
 const checks = [];
 async function get(path) {
@@ -38,7 +38,7 @@ check("HTML does not grant credentialed wildcard CORS",
 
 const robotsText = await robots.text();
 check("robots disallows API crawling", /Disallow:\s*\/api\//i.test(robotsText), robotsText.slice(0, 300));
-check("robots declares sitemap", /Sitemap:\s*https:\/\/pd-fora\.vercel\.app\/sitemap\.xml/i.test(robotsText), robotsText.slice(0, 500));
+check("robots declares sitemap", /Sitemap:\s*https:\/\/pdora\.tech\/sitemap\.xml/i.test(robotsText), robotsText.slice(0, 500));
 const sitemapText = await sitemap.text();
 const sitemapUrls = [...sitemapText.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
 check("sitemap is valid non-empty XML", sitemapText.includes("<urlset") && sitemapUrls.length > 0, "URLs=" + sitemapUrls.length);

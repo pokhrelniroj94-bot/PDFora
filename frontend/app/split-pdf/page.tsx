@@ -40,7 +40,7 @@ export default function Page() {
               multiple={false}
               formField="pages"
               formPlaceholder="Page ranges (e.g. 1-3,4-6)"
-              downloadName="PDFora-Split.pdf"
+              downloadName="PDora-Split.pdf"
             />
           </div>
         </div>
@@ -90,7 +90,7 @@ export default function Page() {
               </h2>
 
               <p className="mt-2 text-sm leading-6 text-slate-600">
-                Use PDFora from your phone, tablet or desktop browser without
+                Use PDora from your phone, tablet or desktop browser without
                 installing software.
               </p>
             </div>
@@ -155,7 +155,7 @@ export default function Page() {
       <section className="bg-white px-4 py-14 sm:px-6">
         <div className="mx-auto max-w-4xl">
           <h2 className="text-2xl font-black">
-            Split PDF files online with PDFora
+            Split PDF files online with PDora
           </h2>
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
@@ -167,7 +167,7 @@ export default function Page() {
           </p>
 
           <h2 className="mt-10 text-2xl font-black">
-            Is PDFora Split PDF free?
+            Is PDora Split PDF free?
           </h2>
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
@@ -245,7 +245,7 @@ export default function Page() {
               </h3>
 
               <p className="mt-2 text-sm leading-6 text-slate-600">
-                PDFora currently provides its available PDF tools without
+                PDora currently provides its available PDF tools without
                 requiring a subscription.
               </p>
             </div>
@@ -256,7 +256,7 @@ export default function Page() {
               </h3>
 
               <p className="mt-2 text-sm leading-6 text-slate-600">
-                Yes. PDFora is designed to work with modern mobile, tablet and
+                Yes. PDora is designed to work with modern mobile, tablet and
                 desktop browsers.
               </p>
             </div>
@@ -293,7 +293,7 @@ export default function Page() {
           </h2>
 
           <p className="mx-auto mt-3 max-w-xl text-sm leading-6 text-slate-400">
-            Use PDFora to quickly extract the pages you need from your PDF
+            Use PDora to quickly extract the pages you need from your PDF
             documents.
           </p>
 
@@ -305,7 +305,7 @@ export default function Page() {
           </a>
         </div>
       </section>
-      <section className="mx-auto max-w-4xl px-4 pb-10 sm:px-6"><h2 className="text-xl font-black">PDF splitting reference</h2><p className="mt-2 text-sm leading-6 text-slate-600">Adobe’s <a className="font-semibold text-blue-700 underline" href="https://helpx.adobe.com/acrobat/desktop/edit-documents/organize-pages/split-pdfs.html" target="_blank" rel="noopener noreferrer">PDF splitting guide</a> describes splitting by page count, file size or top-level bookmarks in Acrobat. PDFora’s available options may differ, so use the controls shown above and verify the downloaded files.</p></section>
+      <section className="mx-auto max-w-4xl px-4 pb-10 sm:px-6"><h2 className="text-xl font-black">PDF splitting reference</h2><p className="mt-2 text-sm leading-6 text-slate-600">Adobe’s <a className="font-semibold text-blue-700 underline" href="https://helpx.adobe.com/acrobat/desktop/edit-documents/organize-pages/split-pdfs.html" target="_blank" rel="noopener noreferrer">PDF splitting guide</a> describes splitting by page count, file size or top-level bookmarks in Acrobat. PDora’s available options may differ, so use the controls shown above and verify the downloaded files.</p></section>
     </main>
   );
 }

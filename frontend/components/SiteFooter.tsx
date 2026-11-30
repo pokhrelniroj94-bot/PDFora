@@ -1,9 +1,10 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { CookieSettingsLink } from "./CookieConsent";
 import { getSharedUiCopy, localeFromPathname } from "../lib/i18n/shared-ui";
 import { localizedOrFallbackPath } from "../lib/i18n/routing";
+
+const SMARTLINK_URL = "https://araplhn.org/4/baf6c2eee57bbbb207023764af5a9212";
 
 export default function SiteFooter() {
   const pathname = usePathname() || "/";
@@ -23,9 +24,12 @@ export default function SiteFooter() {
         <a href={localizedOrFallbackPath("/about", locale)} className="hover:underline">{copy.about}</a>
         <span aria-hidden="true">·</span>
         <a href={localizedOrFallbackPath("/contact", locale)} className="hover:underline">{copy.contact}</a>
-        <span aria-hidden="true">·</span>
-        <CookieSettingsLink />
       </nav>
+      <p className="mt-3 text-xs text-slate-500">
+        <a href={SMARTLINK_URL} target="_blank" rel="sponsored nofollow noopener noreferrer" className="hover:underline">
+          Sponsored link
+        </a>
+      </p>
     </footer>
   );
 }

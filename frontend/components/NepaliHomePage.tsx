@@ -11,9 +11,9 @@ const pdfTools = Object.keys(nepaliPdfRoutes).map((slug) => ({
 }));
 
 const faqs = [
-  ["PDFora निःशुल्क हो?", "हाल उपलब्ध PDF टुलहरू सदस्यता बिना प्रयोग गर्न सकिन्छ।"],
-  ["फाइलहरू कहाँ प्रक्रिया हुन्छन्?", "PDF प्रक्रिया गर्न फाइलहरू अस्थायी रूपमा PDFora को सुरक्षित ब्याकएन्डमा पठाइन्छन्।"],
-  ["के मोबाइलबाट प्रयोग गर्न सकिन्छ?", "हो। PDFora मोबाइल, ट्याब्लेट र डेस्कटप ब्राउजरमा चल्ने गरी बनाइएको छ।"],
+  ["PDora निःशुल्क हो?", "हाल उपलब्ध PDF टुलहरू सदस्यता बिना प्रयोग गर्न सकिन्छ।"],
+  ["फाइलहरू कहाँ प्रक्रिया हुन्छन्?", "PDF प्रक्रिया गर्न फाइलहरू अस्थायी रूपमा PDora को सुरक्षित ब्याकएन्डमा पठाइन्छन्।"],
+  ["के मोबाइलबाट प्रयोग गर्न सकिन्छ?", "हो। PDora मोबाइल, ट्याब्लेट र डेस्कटप ब्राउजरमा चल्ने गरी बनाइएको छ।"],
 ] as const;
 
 export default function NepaliHomePage() {
@@ -84,7 +84,7 @@ export default function NepaliHomePage() {
           <div className="mt-6 flex flex-wrap gap-3">
             <Link href={fallback("/tools")} className="rounded-xl border border-teal-200 px-4 py-2.5 font-bold text-teal-800">सबै टुलहरू</Link>
             <Link href={fallback("/blog")} className="rounded-xl border border-slate-300 px-4 py-2.5 font-bold text-slate-700">गाइड तथा लेखहरू</Link>
-            <Link href={fallback("/about")} className="rounded-xl border border-slate-300 px-4 py-2.5 font-bold text-slate-700">PDFora बारेमा</Link>
+            <Link href={fallback("/about")} className="rounded-xl border border-slate-300 px-4 py-2.5 font-bold text-slate-700">PDora बारेमा</Link>
           </div>
         </div>
       </section>

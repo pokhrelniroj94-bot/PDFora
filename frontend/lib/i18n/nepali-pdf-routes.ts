@@ -21,7 +21,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     endpoint: "/api/merge",
     title: "Merge PDF",
     description: "Combine multiple PDF files into one PDF document.",
-    downloadName: "PDFora-Merged.pdf",
+    downloadName: "PDora-Merged.pdf",
     multiple: true,
     component: "pdfora",
   },
@@ -30,7 +30,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     endpoint: "/api/split",
     title: "Split PDF",
     description: "Split a PDF or extract selected pages into a new PDF document.",
-    downloadName: "PDFora-Split.pdf",
+    downloadName: "PDora-Split.pdf",
     component: "niroj",
   },
   "compress-pdf": {
@@ -38,7 +38,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     endpoint: "/api/compress",
     title: "Compress PDF",
     description: "Reduce PDF file size for easier sharing, uploading and storage.",
-    downloadName: "PDFora-Compressed.pdf",
+    downloadName: "PDora-Compressed.pdf",
     component: "niroj",
   },
   "rotate-pdf": {
@@ -46,7 +46,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     endpoint: "/api/rotate",
     title: "Rotate PDF Online",
     description: "Rotate PDF pages online by 90, 180, or 270 degrees.",
-    downloadName: "PDFora-Rotated.pdf",
+    downloadName: "PDora-Rotated.pdf",
     queryField: "degrees",
     queryDefault: "90",
     component: "niroj",
@@ -56,7 +56,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     endpoint: "/api/pdf-to-word",
     title: "PDF to Word",
     description: "Convert your PDF into an editable Word document.",
-    downloadName: "PDFora-Converted.docx",
+    downloadName: "PDora-Converted.docx",
     component: "niroj",
   },
   "pdf-to-jpg": {
@@ -64,7 +64,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     endpoint: "/api/pdf-to-jpg",
     title: "PDF to JPG",
     description: "Convert PDF pages into JPG images for easy sharing and viewing.",
-    downloadName: "PDFora-JPG.zip",
+    downloadName: "PDora-JPG.zip",
     component: "niroj",
   },
   "images-to-pdf": {
@@ -72,7 +72,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/images-to-pdf",
     "title": "Images to PDF",
     "description": "Convert JPG, PNG and WebP images into a single PDF document.",
-    "downloadName": "PDFora-Images.pdf",
+    "downloadName": "PDora-Images.pdf",
     "component": "niroj",
     "accept": "image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp"
   },
@@ -81,7 +81,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/pdf-to-excel",
     "title": "PDF to Excel",
     "description": "Extract available PDF table data into an editable Excel workbook.",
-    "downloadName": "PDFora-Converted.xlsx",
+    "downloadName": "PDora-Converted.xlsx",
     "component": "niroj",
     "accept": "application/pdf,.pdf",
     "fieldName": "file"
@@ -91,7 +91,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/delete-pages",
     "title": "Delete PDF Pages",
     "description": "Remove unwanted pages from a PDF document.",
-    "downloadName": "PDFora-Deleted-Pages.pdf",
+    "downloadName": "PDora-Deleted-Pages.pdf",
     "component": "niroj",
     "accept": "application/pdf,.pdf",
     "formField": "pages",
@@ -102,7 +102,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/extract-pages",
     "title": "Extract PDF Pages",
     "description": "Extract selected pages and create a new PDF file.",
-    "downloadName": "PDFora-Extracted-Pages.pdf",
+    "downloadName": "PDora-Extracted-Pages.pdf",
     "component": "niroj",
     "accept": "application/pdf,.pdf",
     "formField": "pages",
@@ -113,7 +113,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/watermark",
     "title": "Watermark PDF",
     "description": "Add a custom text watermark to a PDF document.",
-    "downloadName": "PDFora-Watermarked.pdf",
+    "downloadName": "PDora-Watermarked.pdf",
     "component": "niroj",
     "accept": "application/pdf,.pdf",
     "formField": "text",
@@ -124,7 +124,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/reorder",
     "title": "Reorder PDF Pages",
     "description": "Rearrange PDF pages by entering their new order, such as 3,1,2.",
-    "downloadName": "PDFora-reorder-pdf.pdf",
+    "downloadName": "PDora-reorder-pdf.pdf",
     "component": "niroj",
     "formField": "order",
     "formPlaceholder": "Page order (example: 3,1,2)"
@@ -134,7 +134,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/page-numbers",
     "title": "Add Page Numbers",
     "description": "Add page numbers to every page of your PDF.",
-    "downloadName": "PDFora-add-page-numbers.pdf",
+    "downloadName": "PDora-add-page-numbers.pdf",
     "component": "niroj",
     "extraFields": [
       {
@@ -164,7 +164,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/crop",
     "title": "Crop PDF",
     "description": "Crop page margins from your PDF. Enter margin in points (36 points = half an inch).",
-    "downloadName": "PDFora-crop-pdf.pdf",
+    "downloadName": "PDora-crop-pdf.pdf",
     "component": "niroj",
     "formField": "margin",
     "formPlaceholder": "Margin in points (default 36)",
@@ -181,7 +181,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/header-footer",
     "title": "Add Header or Footer",
     "description": "Add a text header to each page of your PDF.",
-    "downloadName": "PDFora-header-footer.pdf",
+    "downloadName": "PDora-header-footer.pdf",
     "component": "niroj",
     "formField": "header",
     "formPlaceholder": "Header text",
@@ -202,7 +202,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/protect",
     "title": "Protect PDF",
     "description": "Encrypt your PDF with a password. Use at least 6 characters.",
-    "downloadName": "PDFora-protect-pdf.pdf",
+    "downloadName": "PDora-protect-pdf.pdf",
     "component": "niroj",
     "formField": "password",
     "formPlaceholder": "Password (minimum 6 characters)"
@@ -212,7 +212,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/unlock",
     "title": "Unlock PDF",
     "description": "Remove PDF password protection when you know the correct password.",
-    "downloadName": "PDFora-unlock-pdf.pdf",
+    "downloadName": "PDora-unlock-pdf.pdf",
     "component": "niroj",
     "formField": "password",
     "formPlaceholder": "Existing PDF password"
@@ -222,7 +222,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/sign",
     "title": "Sign PDF",
     "description": "Add a visible typed signature to the final page. This is not a certificate-based digital signature.",
-    "downloadName": "PDFora-sign-pdf.pdf",
+    "downloadName": "PDora-sign-pdf.pdf",
     "component": "niroj",
     "formField": "signature_text",
     "formPlaceholder": "Name to display as signature"
@@ -232,7 +232,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/pdf-to-png",
     "title": "PDF to PNG",
     "description": "Convert each PDF page into a high-resolution PNG image. Download all pages as a ZIP file.",
-    "downloadName": "PDFora-PNG.zip",
+    "downloadName": "PDora-PNG.zip",
     "component": "niroj"
   },
   "pdf-to-webp": {
@@ -240,7 +240,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/pdf-to-webp",
     "title": "PDF to WebP",
     "description": "Convert PDF pages into WebP images and download them together as a ZIP file.",
-    "downloadName": "PDFora-WebP.zip",
+    "downloadName": "PDora-WebP.zip",
     "component": "niroj",
     "extraFields": [
       {
@@ -255,7 +255,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/pdf-to-text",
     "title": "PDF to Text",
     "description": "Extract selectable text from each PDF page into a downloadable TXT file. Scanned pages require OCR.",
-    "downloadName": "PDFora-Extracted-Text.txt",
+    "downloadName": "PDora-Extracted-Text.txt",
     "component": "niroj"
   },
   "grayscale-pdf": {
@@ -263,7 +263,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/grayscale",
     "title": "Grayscale PDF",
     "description": "Convert PDF pages to grayscale. Pages are rasterized, so selectable text may not be preserved.",
-    "downloadName": "PDFora-grayscale-pdf.pdf",
+    "downloadName": "PDora-grayscale-pdf.pdf",
     "component": "niroj"
   },
   "flatten-pdf": {
@@ -271,7 +271,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/flatten",
     "title": "Flatten PDF",
     "description": "Attempt to apply form widgets and remove annotations. Results can vary by PDF type.",
-    "downloadName": "PDFora-flatten-pdf.pdf",
+    "downloadName": "PDora-flatten-pdf.pdf",
     "component": "niroj"
   },
   "edit-pdf-metadata": {
@@ -279,7 +279,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/metadata",
     "title": "Edit PDF Metadata",
     "description": "Update document title, author, subject and keywords.",
-    "downloadName": "PDFora-edit-pdf-metadata.pdf",
+    "downloadName": "PDora-edit-pdf-metadata.pdf",
     "component": "niroj",
     "extraFields": [
       {
@@ -305,7 +305,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/repair",
     "title": "Repair PDF",
     "description": "Attempt to rewrite a damaged PDF. Repair is best-effort and cannot recover every corrupted file.",
-    "downloadName": "PDFora-repair-pdf.pdf",
+    "downloadName": "PDora-repair-pdf.pdf",
     "component": "niroj"
   },
   "pdf-to-html": {
@@ -313,7 +313,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/pdf-to-html",
     "title": "PDF to HTML",
     "description": "Extract selectable PDF text into a simple HTML document. Scanned pages require OCR.",
-    "downloadName": "PDFora-PDF-to-HTML.html",
+    "downloadName": "PDora-PDF-to-HTML.html",
     "component": "niroj"
   },
   "extract-images": {
@@ -321,7 +321,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/extract-images",
     "title": "Extract Images from PDF",
     "description": "Extract embedded images from a PDF into a ZIP archive.",
-    "downloadName": "PDFora-Extracted-Images.zip",
+    "downloadName": "PDora-Extracted-Images.zip",
     "component": "niroj"
   },
   "remove-blank-pages": {
@@ -329,7 +329,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/remove-blank-pages",
     "title": "Remove Blank PDF Pages",
     "description": "Detect and remove pages that contain no selectable text, images or vector drawings.",
-    "downloadName": "PDFora-Without-Blank-Pages.pdf",
+    "downloadName": "PDora-Without-Blank-Pages.pdf",
     "component": "niroj"
   },
   "compare-pdf": {
@@ -337,7 +337,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/compare",
     "title": "Compare PDF",
     "description": "Compare selectable text from two PDF files and download a difference report.",
-    "downloadName": "PDFora-PDF-Comparison.txt",
+    "downloadName": "PDora-PDF-Comparison.txt",
     "component": "niroj",
     "multiple": true,
     "accept": "application/pdf,.pdf",
@@ -348,7 +348,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/add-blank-pages",
     "title": "Add Blank Pages",
     "description": "Add one or more blank pages to the end of your PDF. The new pages use the dimensions of the last page in your document.",
-    "downloadName": "PDFora-Blank-Pages-Added.pdf",
+    "downloadName": "PDora-Blank-Pages-Added.pdf",
     "component": "niroj",
     "extraFields": [
       {
@@ -364,7 +364,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/rotate-selected-pages",
     "title": "Rotate Selected Pages",
     "description": "Rotate only the pages you choose. Enter page numbers separated by commas, such as 1,3,5, or enter all to rotate every page.",
-    "downloadName": "PDFora-Rotated-Selected-Pages.pdf",
+    "downloadName": "PDora-Rotated-Selected-Pages.pdf",
     "component": "niroj",
     "extraFields": [
       {
@@ -386,7 +386,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/add-background",
     "title": "Add PDF Background",
     "description": "Add a subtle text background such as DRAFT to every page of a PDF.",
-    "downloadName": "PDFora-Background.pdf",
+    "downloadName": "PDora-Background.pdf",
     "component": "niroj",
     "extraFields": [
       {
@@ -408,7 +408,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/add-bookmarks",
     "title": "Add Bookmarks to PDF",
     "description": "Add a clickable table of contents to a PDF. Enter one page number and bookmark title per line in page:title format.",
-    "downloadName": "PDFora-Bookmarks-Added.pdf",
+    "downloadName": "PDora-Bookmarks-Added.pdf",
     "component": "niroj",
     "extraFields": [
       {
@@ -425,7 +425,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/bates-numbering",
     "title": "Bates Numbering PDF",
     "description": "Add sequential Bates numbers to every page of a PDF, with a custom prefix, starting number and digit length.",
-    "downloadName": "PDFora-Bates-Numbered.pdf",
+    "downloadName": "PDora-Bates-Numbered.pdf",
     "component": "niroj",
     "extraFields": [
       {
@@ -453,7 +453,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/extract-bookmarks",
     "title": "Extract PDF Bookmarks",
     "description": "Extract the table of contents and bookmarks from a PDF into a downloadable text file, including bookmark titles and page numbers.",
-    "downloadName": "PDFora-Bookmarks.txt",
+    "downloadName": "PDora-Bookmarks.txt",
     "component": "niroj"
   },
   "extract-fonts": {
@@ -461,7 +461,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/extract-fonts",
     "title": "Extract Fonts from PDF",
     "description": "Extract embedded font files from a PDF when the document contains extractable embedded fonts.",
-    "downloadName": "PDFora-Fonts.zip",
+    "downloadName": "PDora-Fonts.zip",
     "component": "niroj"
   },
   "extract-page-images": {
@@ -469,7 +469,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/extract-page-images",
     "title": "Render PDF Pages to PNG",
     "description": "Render every PDF page as a PNG image and download all pages together in a ZIP archive.",
-    "downloadName": "PDFora-Page-Images.zip",
+    "downloadName": "PDora-Page-Images.zip",
     "component": "niroj"
   },
   "page-counter": {
@@ -477,7 +477,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/page-counter",
     "title": "PDF Page Counter",
     "description": "Count the pages in a PDF and download a simple report with the page count and file size.",
-    "downloadName": "PDFora-Page-Count.txt",
+    "downloadName": "PDora-Page-Count.txt",
     "component": "niroj"
   },
   "pdf-information": {
@@ -485,7 +485,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/pdf-info",
     "title": "PDF Information",
     "description": "View PDF details including page count, file size, page dimensions, document metadata and encryption status.",
-    "downloadName": "PDFora-Information.txt",
+    "downloadName": "PDora-Information.txt",
     "component": "niroj"
   },
   "pdf-to-bmp": {
@@ -493,7 +493,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/pdf-to-bmp",
     "title": "PDF to BMP",
     "description": "Convert each PDF page into a BMP image and download all pages in a ZIP archive.",
-    "downloadName": "PDFora-BMP-Pages.zip",
+    "downloadName": "PDora-BMP-Pages.zip",
     "component": "niroj"
   },
   "pdf-to-csv": {
@@ -501,7 +501,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/pdf-to-csv",
     "title": "PDF to CSV",
     "description": "Extract detected tables from a PDF into CSV format for spreadsheet workflows. Best for PDFs with selectable, clearly structured tables.",
-    "downloadName": "PDFora-Tables.csv",
+    "downloadName": "PDora-Tables.csv",
     "component": "niroj"
   },
   "pdf-to-json": {
@@ -509,7 +509,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/pdf-to-json",
     "title": "PDF to JSON",
     "description": "Extract text blocks, page numbers, page dimensions and text positions from a PDF into structured JSON data.",
-    "downloadName": "PDFora-Text.json",
+    "downloadName": "PDora-Text.json",
     "component": "niroj"
   },
   "pdf-to-markdown": {
@@ -517,7 +517,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/pdf-to-markdown",
     "title": "PDF to Markdown",
     "description": "Extract selectable text from PDF pages into a Markdown document with page headings.",
-    "downloadName": "PDFora-Text.md",
+    "downloadName": "PDora-Text.md",
     "component": "niroj"
   },
   "pdf-to-tiff": {
@@ -525,7 +525,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/pdf-to-tiff",
     "title": "PDF to TIFF",
     "description": "Convert every page of a PDF into a TIFF image. Download all converted page images together in a ZIP archive.",
-    "downloadName": "PDFora-TIFF-Pages.zip",
+    "downloadName": "PDora-TIFF-Pages.zip",
     "component": "niroj"
   },
   "remove-annotations": {
@@ -533,7 +533,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/remove-annotations",
     "title": "Remove PDF Annotations",
     "description": "Remove comments, highlights, sticky notes and other PDF annotations while keeping the page content.",
-    "downloadName": "PDFora-Annotations-Removed.pdf",
+    "downloadName": "PDora-Annotations-Removed.pdf",
     "component": "niroj"
   },
   "remove-attachments": {
@@ -541,7 +541,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/remove-attachments",
     "title": "Remove PDF Attachments",
     "description": "Remove embedded file attachments from a PDF document while keeping its pages.",
-    "downloadName": "PDFora-Attachments-Removed.pdf",
+    "downloadName": "PDora-Attachments-Removed.pdf",
     "component": "niroj"
   },
   "remove-pdf-links": {
@@ -549,7 +549,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/remove-links",
     "title": "Remove PDF Links",
     "description": "Remove clickable hyperlinks from PDF pages while keeping the visible page content intact.",
-    "downloadName": "PDFora-Links-Removed.pdf",
+    "downloadName": "PDora-Links-Removed.pdf",
     "component": "niroj"
   },
   "remove-pdf-metadata": {
@@ -557,7 +557,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/remove-metadata",
     "title": "Remove PDF Metadata",
     "description": "Remove document properties such as title, author, subject, creator and keywords from a PDF file to help protect document privacy.",
-    "downloadName": "PDFora-Metadata-Removed.pdf",
+    "downloadName": "PDora-Metadata-Removed.pdf",
     "component": "niroj"
   },
   "split-by-bookmarks": {
@@ -565,7 +565,7 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "endpoint": "/api/split-by-bookmarks",
     "title": "Split PDF by Bookmarks",
     "description": "Split a bookmarked PDF into separate PDF files using its existing bookmark destinations. Download the sections in a ZIP archive.",
-    "downloadName": "PDFora-Bookmark-Sections.zip",
+    "downloadName": "PDora-Bookmark-Sections.zip",
     "component": "niroj"
   },
 };

@@ -35,7 +35,7 @@ export default function Page() {
               description="Remove unwanted pages from a PDF document."
               multiple={false}
               accept="application/pdf,.pdf"
-              downloadName="PDFora-Deleted-Pages.pdf"
+              downloadName="PDora-Deleted-Pages.pdf"
               formField="pages"
               formPlaceholder="Enter pages or ranges, e.g. 2,4,6-8"
             />
@@ -135,7 +135,7 @@ export default function Page() {
       <section className="bg-white px-4 py-14 sm:px-6">
         <div className="mx-auto max-w-4xl">
           <h2 className="text-2xl font-black">
-            Delete pages from PDF online for free with PDFora
+            Delete pages from PDF online for free with PDora
           </h2>
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
@@ -147,7 +147,7 @@ export default function Page() {
           </p>
 
           <h2 className="mt-10 text-2xl font-black">
-            Is PDFora Delete Pages free?
+            Is PDora Delete Pages free?
           </h2>
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
@@ -209,7 +209,7 @@ export default function Page() {
                 How can I remove pages from a PDF online?
               </summary>
               <p className="mt-3 text-sm leading-6 text-slate-600">
-                Select your PDF, enter the page numbers you want to remove, and click the delete button. This supported page-removal operation runs locally in your browser; the selected PDF is not uploaded to PDFora&apos;s processing server. A new PDF is created for download.
+                Select your PDF, enter the page numbers you want to remove, and click the delete button. This supported page-removal operation runs locally in your browser; the selected PDF is not uploaded to PDora&apos;s processing server. A new PDF is created for download.
               </p>
             </details>
 
@@ -224,10 +224,10 @@ export default function Page() {
 
             <details className="rounded-2xl border border-slate-200 bg-slate-50 p-5">
               <summary className="cursor-pointer font-black">
-                Is PDFora free to use and do I need to install software?
+                Is PDora free to use and do I need to install software?
               </summary>
               <p className="mt-3 text-sm leading-6 text-slate-600">
-                Yes. PDFora provides this PDF page removal tool online without requiring a subscription or software installation. You can use it from a modern desktop, tablet, or mobile browser.
+                Yes. PDora provides this PDF page removal tool online without requiring a subscription or software installation. You can use it from a modern desktop, tablet, or mobile browser.
               </p>
             </details>
           </div>

@@ -24,7 +24,7 @@ export default function Page() {
 
             <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
               Extract selected pages from a PDF by entering individual page numbers or
-              ranges such as 1,3,5-8. PDFora creates a separate PDF containing
+              ranges such as 1,3,5-8. PDora creates a separate PDF containing
               the pages you choose; review the page order before sharing.
             </p>
           </div>
@@ -37,7 +37,7 @@ export default function Page() {
               description="Extract selected pages and create a new PDF file."
               multiple={false}
               accept="application/pdf,.pdf"
-              downloadName="PDFora-Extracted-Pages.pdf"
+              downloadName="PDora-Extracted-Pages.pdf"
               formField="pages"
               formPlaceholder="Enter page numbers or range, e.g. 1,3,5-8"
             />
@@ -80,7 +80,7 @@ export default function Page() {
                 Mobile Friendly
               </h2>
               <p className="mt-2 text-sm leading-6 text-slate-600">
-                Use PDFora from phones, tablets and desktop browsers.
+                Use PDora from phones, tablets and desktop browsers.
               </p>
             </div>
           </div>
@@ -136,7 +136,7 @@ export default function Page() {
       <section className="bg-white px-4 py-14 sm:px-6">
         <div className="mx-auto max-w-4xl">
           <h2 className="text-2xl font-black">
-            Extract pages from PDF online with PDFora
+            Extract pages from PDF online with PDora
           </h2>
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
@@ -156,11 +156,11 @@ export default function Page() {
           </p>
 
           <h2 className="mt-10 text-2xl font-black">
-            Is PDFora Extract Pages free?
+            Is PDora Extract Pages free?
           </h2>
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
-            PDFora currently provides its available PDF tools without
+            PDora currently provides its available PDF tools without
             requiring a subscription.
           </p>
         </div>
@@ -238,7 +238,7 @@ export default function Page() {
                 Do I need to install software?
               </summary>
               <p className="mt-3 text-sm leading-6 text-slate-600">
-                No. PDFora works through a modern web browser.
+                No. PDora works through a modern web browser.
               </p>
             </details>
           </div>

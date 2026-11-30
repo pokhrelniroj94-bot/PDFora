@@ -91,10 +91,10 @@ const nepaliEligible = buildLocaleMetadata({
   description: "धेरै PDF फाइललाई एउटै फाइलमा जोड्नुहोस्।",
 });
 assert.deepEqual(nepaliEligible.robots, { index: true, follow: true });
-assert.equal(nepaliEligible.alternates?.canonical, "https://pd-fora.vercel.app/ne/merge-pdf", "approved localized pages need a self-referencing canonical");
-assert.equal(nepaliEligible.alternates?.languages?.en, "https://pd-fora.vercel.app/merge-pdf", "approved translations need reciprocal English hreflang");
-assert.equal(nepaliEligible.alternates?.languages?.ne, "https://pd-fora.vercel.app/ne/merge-pdf", "approved translations need reciprocal Nepali hreflang");
-assert.equal(nepaliEligible.alternates?.languages?.["x-default"], "https://pd-fora.vercel.app/merge-pdf");
+assert.equal(nepaliEligible.alternates?.canonical, "https://pdora.tech/ne/merge-pdf", "approved localized pages need a self-referencing canonical");
+assert.equal(nepaliEligible.alternates?.languages?.en, "https://pdora.tech/merge-pdf", "approved translations need reciprocal English hreflang");
+assert.equal(nepaliEligible.alternates?.languages?.ne, "https://pdora.tech/ne/merge-pdf", "approved translations need reciprocal Nepali hreflang");
+assert.equal(nepaliEligible.alternates?.languages?.["x-default"], "https://pdora.tech/merge-pdf");
 
 const unapprovedCatalogNepali = buildLocaleMetadata({
   locale: "ne",
@@ -103,8 +103,8 @@ const unapprovedCatalogNepali = buildLocaleMetadata({
   description: "दिइएका संख्याको औसत निकाल्नुहोस्।",
 });
 assert.deepEqual(unapprovedCatalogNepali.robots, { index: true, follow: true });
-assert.equal(unapprovedCatalogNepali.alternates?.languages?.ne, "https://pd-fora.vercel.app/ne/tools/average-calculator");
-assert.equal(unapprovedCatalogNepali.alternates?.languages?.en, "https://pd-fora.vercel.app/tools/average-calculator");
+assert.equal(unapprovedCatalogNepali.alternates?.languages?.ne, "https://pdora.tech/ne/tools/average-calculator");
+assert.equal(unapprovedCatalogNepali.alternates?.languages?.en, "https://pdora.tech/tools/average-calculator");
 
 const unverifiedNepali = buildLocaleMetadata({
   locale: "ne",
@@ -139,7 +139,7 @@ assert.ok(qrLibraryLicense.includes("MIT License") && qrLibraryLicense.includes(
 
 const qrHreflang = routing.hreflangMap("/tools/qr-code-generator");
 for (const locale of config.locales) {
-  const expected = locale === "en" ? "https://pd-fora.vercel.app/tools/qr-code-generator" : `https://pd-fora.vercel.app/${locale}/tools/qr-code-generator`;
+  const expected = locale === "en" ? "https://pdora.tech/tools/qr-code-generator" : `https://pdora.tech/${locale}/tools/qr-code-generator`;
   assert.equal(qrHreflang?.[config.localeInfo[locale].hreflang], expected, `${locale} QR page needs reciprocal hreflang`);
 }
 assert.equal(qrHreflang?.["x-default"], qrHreflang?.en, "QR x-default must point to the English canonical page");

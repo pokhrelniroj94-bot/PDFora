@@ -14,7 +14,7 @@ function fitDescription(value: string, max = 155): string {
 
 /** Pure metadata builder shared by the route helper and unit tests. */
 export function buildPdfToolMetadata(guide: ToolGuide | undefined, slug: string): Metadata {
-  if (!guide) return { title: "PDF Tool | PDFora", robots: { index: false, follow: true } };
+  if (!guide) return { title: "PDF Tool | PDora", robots: { index: false, follow: true } };
 
   const url = `${SITE}/${slug}`;
   const overrides: Record<string,{title:string;description:string}> = {
@@ -26,13 +26,13 @@ export function buildPdfToolMetadata(guide: ToolGuide | undefined, slug: string)
     "pdf-to-excel": { title: "PDF to Excel Converter Online Free – Extract Tables", description: "Convert selectable PDF tables to an editable Excel XLSX workbook online. Review columns, dates, decimals and totals; scanned pages may need OCR." }
   };
   const title = overrides[slug]?.title ?? `${guide.name} Online`;
-  const brandedTitle = `${title} | PDFora`;
+  const brandedTitle = `${title} | PDora`;
   const description = fitDescription(overrides[slug]?.description ?? guide.purpose);
   const keywords = [
     guide.name,
     guide.keyword,
     `${guide.name.toLowerCase()} online`,
-    "PDFora PDF tool"
+    "PDora PDF tool"
   ];
 
   const languages = hreflangMap(`/${slug}`);
@@ -43,7 +43,7 @@ export function buildPdfToolMetadata(guide: ToolGuide | undefined, slug: string)
     keywords,
     alternates: { canonical: url, ...(languages ? { languages } : {}) },
     robots: { index: true, follow: true },
-    openGraph: { type: "website", title: brandedTitle, description, url, siteName: "PDFora" },
+    openGraph: { type: "website", title: brandedTitle, description, url, siteName: "PDora" },
     twitter: { card: "summary", title: brandedTitle, description }
   };
 }

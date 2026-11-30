@@ -22,7 +22,7 @@ const checks = [
   ["CSP uses an explicit script host list", /script-src 'self' 'unsafe-inline'[^"]*https:\/\/www\.googletagmanager\.com/.test(config)],
   ["CSP does not allow runtime CDN script hosts (Nepali typing is bundled locally)", !/script-src[^"]*(unpkg\.com|cdn\.jsdelivr\.net)/.test(config)],
   ["CSP no longer permits retired popunder host", !/https:\/\/abscloud\.org/.test(config)],
-  ["shared consent is denied until the region is known and where consent is required", /return required === false/.test(consentHook) && /required = !country \|\| CONSENT_REQUIRED\.has\(country\)/.test(region)],
+  ["unknown regions default to consent-required and regulated regions require opt-in", /json\.required !== false/.test(read("../lib/consent-region.ts")) && /required = !country \|\| CONSENT_REQUIRED\.has\(country\)/.test(region)],
   ["ads are enabled only where opt-in consent is not required", /useConsentRequired\(\) === false/.test(consentHook)],
   ["blog popunder is fully disabled", /return null/.test(popunder) && !/next\/script|abscloud\.org/.test(popunder)],
   ["skyscraper uses shared consent before loading", /useAdvertisingConsent/.test(skyscraper) && /!allowed/.test(skyscraper)],

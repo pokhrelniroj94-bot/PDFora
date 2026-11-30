@@ -77,7 +77,7 @@ import os
 
 
 app = FastAPI(
-    title="PDFora API",
+    title="PDora API",
     version="3.0.0"
 )
 

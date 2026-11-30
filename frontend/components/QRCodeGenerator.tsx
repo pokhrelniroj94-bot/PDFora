@@ -124,7 +124,7 @@ function QRCodeGenerator({defaultLocale="en"}:{defaultLocale?:Locale}){
   }catch(e){setError(e instanceof Error?e.message:t.error);}
   finally{setBusy(false);}
  };
- const download=(format:"png"|"svg")=>{const content=format==="png"?png:svg;if(!content)return;const url=format==="png"?content:URL.createObjectURL(new Blob([content],{type:"image/svg+xml"}));const a=document.createElement("a");a.href=url;a.download="pdfora-qr-code."+format;document.body.appendChild(a);a.click();a.remove();if(format==="svg")URL.revokeObjectURL(url);};
+ const download=(format:"png"|"svg")=>{const content=format==="png"?png:svg;if(!content)return;const url=format==="png"?content:URL.createObjectURL(new Blob([content],{type:"image/svg+xml"}));const a=document.createElement("a");a.href=url;a.download="pdora-qr-code."+format;document.body.appendChild(a);a.click();a.remove();if(format==="svg")URL.revokeObjectURL(url);};
 
  return <div className="grid gap-5 lg:grid-cols-2" lang={locale} dir={rtl?"rtl":"ltr"}>
   <section className={panel+" space-y-4"}>

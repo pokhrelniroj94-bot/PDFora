@@ -549,7 +549,7 @@ def _nrb_fetch_records(from_date: str, to_date: str) -> list[dict]:
         url,
         headers={
             "Accept": "application/json",
-            "User-Agent": "PDForaForex/1.0 (+https://pdora.tech)",
+            "User-Agent": "PDoraForex/1.0 (+https://pdora.tech)",
             "Referer": "https://www.nrb.org.np/forex/",
         },
     )
@@ -1664,7 +1664,7 @@ async def pdf_to_excel(
                 "application/vnd.openxmlformats-officedocument."
                 "spreadsheetml.sheet"
             ),
-            filename="pdfora-converted.xlsx",
+            filename="pdora-converted.xlsx",
             background=BackgroundTask(cleanup_job, job)
         )
 

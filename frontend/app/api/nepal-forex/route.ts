@@ -101,7 +101,7 @@ async function fetchDirectFromNrb(requestedDate: string) {
   const response = await fetch(target, {
     headers: {
       Accept: "application/json",
-      "User-Agent": "Mozilla/5.0 PDForaForex/1.1",
+      "User-Agent": "Mozilla/5.0 PDoraForex/1.1",
       Referer: "https://www.nrb.org.np/forex/",
     },
     cache: "no-store",
@@ -113,7 +113,7 @@ async function fetchDirectFromNrb(requestedDate: string) {
 
 async function fetchFromOfficialPage(requestedDate: string) {
   const response = await fetch("https://www.nrb.org.np/forex/", {
-    headers: { Accept: "text/html", "User-Agent": "Mozilla/5.0 PDForaForex/1.2" },
+    headers: { Accept: "text/html", "User-Agent": "Mozilla/5.0 PDoraForex/1.2" },
     cache: "no-store",
     signal: AbortSignal.timeout(12_000),
   });

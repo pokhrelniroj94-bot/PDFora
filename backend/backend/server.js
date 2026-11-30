@@ -108,14 +108,14 @@ function parsePages(value) {
 
 app.get("/", (req, res) => {
   res.json({
-    message: "PDFora Backend is running successfully!",
+    message: "PDora Backend is running successfully!",
   });
 });
 
 app.get("/api/health", (req, res) => {
   res.json({
     status: "ok",
-    message: "PDFora API is healthy",
+    message: "PDora API is healthy",
   });
 });
 
@@ -157,7 +157,7 @@ app.post(
       sendPDF(
         res,
         result,
-        "PDFora-Merged.pdf"
+        "PDora-Merged.pdf"
       );
     } catch (error) {
       console.error("Merge error:", error);
@@ -232,7 +232,7 @@ app.post(
       sendPDF(
         res,
         result,
-        "PDFora-Deleted-Pages.pdf"
+        "PDora-Deleted-Pages.pdf"
       );
     } catch (error) {
       console.error("Delete error:", error);
@@ -306,7 +306,7 @@ app.post(
       sendPDF(
         res,
         result,
-        "PDFora-Extracted.pdf"
+        "PDora-Extracted.pdf"
       );
     } catch (error) {
       console.error("Extract error:", error);
@@ -370,7 +370,7 @@ app.post(
       sendPDF(
         res,
         result,
-        "PDFora-Rotated.pdf"
+        "PDora-Rotated.pdf"
       );
     } catch (error) {
       console.error("Rotate error:", error);
@@ -436,7 +436,7 @@ app.post(
       sendPDF(
         res,
         result,
-        "PDFora-Watermarked.pdf"
+        "PDora-Watermarked.pdf"
       );
     } catch (error) {
       console.error("Watermark error:", error);
@@ -539,7 +539,7 @@ app.post(
       sendPDF(
         res,
         result,
-        "PDFora-Split.pdf"
+        "PDora-Split.pdf"
       );
     } catch (error) {
       console.error("Split error:", error);
@@ -639,7 +639,7 @@ app.post(
       sendPDF(
         res,
         result,
-        "PDFora-Images.pdf"
+        "PDora-Images.pdf"
       );
     } catch (error) {
       console.error(
@@ -692,7 +692,7 @@ app.post(
 
       res.setHeader(
         "Content-Disposition",
-        'attachment; filename="PDFora-Compressed.pdf"'
+        'attachment; filename="PDora-Compressed.pdf"'
       );
 
       res.setHeader(
@@ -768,6 +768,6 @@ app.use(
 
 app.listen(PORT, () => {
   console.log(
-    `PDFora Backend running on http://127.0.0.1:${PORT}`
+    `PDora Backend running on http://127.0.0.1:${PORT}`
   );
 });

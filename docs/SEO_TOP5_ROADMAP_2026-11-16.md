@@ -1,12 +1,12 @@
-# PDFora Top-5 Organic Search Roadmap
+# PDora Top-5 Organic Search Roadmap
 **Prepared:** 16 November 2026  
-**Property:** https://pd-fora.vercel.app/  
+**Current canonical property:** https://pdora.tech  
 **Repository:** pokhrelniroj94-bot/PDFora  
 **Purpose:** Build a measurable, Google Search Central-aligned route toward top-five organic positions for the most valuable query clusters. This is an optimization target, not a ranking guarantee.
 
 ## Executive assessment
 
-PDFora has a broad catalogue, but broad coverage alone will not put every URL in the top five. The current opportunity is to grow a smaller number of strong page clusters, then expand only where search demand and product quality justify it.
+PDora has a broad catalogue, but broad coverage alone will not put every URL in the top five. The current opportunity is to grow a smaller number of strong page clusters, then expand only where search demand and product quality justify it.
 
 The first priority is not another batch of generic articles. It is:
 1. Protect the high-intent pages already appearing around positions 5–10.

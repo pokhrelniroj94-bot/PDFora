@@ -44,7 +44,7 @@ assert.ok(nepalTools.includes('weight.trim()!==""&&Number.isFinite(n)'), "Tola/g
 assert.ok(nepalTools.includes('shares,buyPrice,sellPrice,brokerRate,sebonRate,dpCharge,cgtRate].every(x=>x.trim()!=="")'), "NEPSE share calculator must require every charge and price input");
 
 const sharedPdfGuide = read("../components/ToolSEOContent.tsx");
-assert.ok(sharedPdfGuide.includes("Depending on the tool and selected options") && sharedPdfGuide.includes("PDFora's processing service"), "Shared PDF guidance must explain both local and service processing");
+assert.ok(sharedPdfGuide.includes("Depending on the tool and selected options") && sharedPdfGuide.includes("PDora's processing service"), "Shared PDF guidance must explain both local and service processing");
 assert.ok(sharedPdfGuide.includes("Read the processing notice shown above") && sharedPdfGuide.includes("Avoid submitting the same request repeatedly"), "Shared PDF guidance must keep accurate processing and troubleshooting advice");
 assert.doesNotMatch(sharedPdfGuide, /\{labels\[(?:5|6|7|8|9|10)\]\}/, "Shared PDF guide must not render generic boilerplate sections on every tool page");
 assert.ok(sharedPdfGuide.includes("app that supports its output format") && sharedPdfGuide.includes("spreadsheets or text exports"), "Shared PDF guide must check the actual output format, not assume every tool downloads a PDF");
@@ -70,28 +70,28 @@ assert.ok(mergeLimitCopy.includes('endpoint === "/api/merge"') && mergeLimitCopy
 assert.ok(mergeLimitCopy.includes("Merging PDFs locally in your browser") && mergeLimitCopy.includes("No files were uploaded to the server"), "Merge PDF must disclose its actual browser-only processing path");
 const toolGuideSource = read("../lib/tool-guides.ts");
 assert.ok(toolGuideSource.includes("The processing method depends on the operation and supported options"), "Generic PDF guides must distinguish browser access from processing location");
-assert.ok(!toolGuideSource.includes("PDFora provides this workflow in a browser"), "Generic PDF guides must not imply that every operation processes locally");
+assert.ok(!toolGuideSource.includes("PDora provides this workflow in a browser"), "Generic PDF guides must not imply that every operation processes locally");
 
 const deletePagesPage = read("../app/delete-pages/page.tsx");
-assert.ok(deletePagesPage.includes("runs locally in your browser") && deletePagesPage.includes("not uploaded to PDFora&apos;s processing server"), "Delete Pages must disclose its local browser processing method");
+assert.ok(deletePagesPage.includes("runs locally in your browser") && deletePagesPage.includes("not uploaded to PDora&apos;s processing server"), "Delete Pages must disclose its local browser processing method");
 
 const pdfToJpgPage = read("../app/pdf-to-jpg/page.tsx");
 assert.ok(pdfToJpgPage.includes("processing service"), "PDF to JPG must disclose that the selected PDF uses the processing service");
 assert.doesNotMatch(pdfToJpgPage, /browser-based workflow|directly from your browser on desktop/i, "PDF to JPG must not claim local browser processing while it uses the server endpoint");
 
 const compressPage = read("../app/compress-pdf/page.tsx");
-assert.ok(compressPage.includes("PDFora processing service") && compressPage.includes("not compressed") && compressPage.includes("locally in your browser"), "Compress PDF must disclose server processing");
+assert.ok(compressPage.includes("PDora processing service") && compressPage.includes("not compressed") && compressPage.includes("locally in your browser"), "Compress PDF must disclose server processing");
 assert.ok(niroj.includes('endpoint === "/api/images-to-pdf" ?') && niroj.includes("Combined image upload limit: 50 MB total"), "Images to PDF must display its combined upload limit");
 assert.ok(niroj.includes('imageUpload ? "Choose image files" : "Choose PDF files"'), "Image upload input must have an image-specific accessible label");
 assert.ok(niroj.includes('(endpoint === "/api/images-to-pdf" || browserOnly)') && niroj.includes("The combined size of all selected images must not exceed 50 MB."), "Images to PDF must enforce the 50 MB combined limit for both browser and service paths");
 
 const imagesToPdfPage = read("../app/images-to-pdf/page.tsx");
-assert.ok(imagesToPdfPage.includes("JPG, JPEG and PNG files are processed in your") && imagesToPdfPage.includes("WebP files may use the PDFora processing service"), "Images to PDF must distinguish browser-supported formats from WebP service fallback");
+assert.ok(imagesToPdfPage.includes("JPG, JPEG and PNG files are processed in your") && imagesToPdfPage.includes("WebP files may use the PDora processing service"), "Images to PDF must distinguish browser-supported formats from WebP service fallback");
 const watermarkPage = read("../app/watermark/page.tsx");
 assert.ok(watermarkPage.includes("compatible ASCII watermark text") && watermarkPage.includes("Nepali characters") && watermarkPage.includes("may not render correctly"), "Watermark must disclose ASCII browser processing and the limitations of service fallback text");
 const signPage = read("../app/sign-pdf/page.tsx");
 assert.ok(signPage.includes("basic English/ASCII characters") && signPage.includes("not a certificate-based digital signature"), "Typed signature must disclose its character and signature-type limitations");
-assert.ok(niroj.includes("Processing depends on image format") && niroj.includes("WebP files use the PDFora processing service"), "Images to PDF must explain its format-dependent processing before file selection");
+assert.ok(niroj.includes("Processing depends on image format") && niroj.includes("WebP files use the PDora processing service"), "Images to PDF must explain its format-dependent processing before file selection");
 assert.ok(niroj.includes('file.type ? file.type === "image/jpeg" || file.type === "image/png"'), "Images to PDF must not treat a WebP MIME file with a JPG filename as a local JPEG");
 assert.ok(niroj.includes("Processing depends on watermark text") && niroj.includes("Local typed-signature processing"), "Conditional text-based PDF tools must not show a blanket server-processing claim before input");
 assert.ok(niroj.includes(String.raw`endpoint === "/api/sign" && !/^[\x20-\x7E]+$/.test(value.trim())`) && niroj.includes("the PDF will not be uploaded"), "Unsupported typed-signature characters must be rejected before any file upload");

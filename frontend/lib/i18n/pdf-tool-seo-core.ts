@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import type { ToolGuide } from "../tool-guides";
 import { hreflangMap } from "./routing";
 
-const SITE = "https://pd-fora.vercel.app";
+const SITE = "https://pdora.tech";
 
 function fitDescription(value: string, max = 155): string {
   const clean = value.replace(/\s+/g, " ").trim();

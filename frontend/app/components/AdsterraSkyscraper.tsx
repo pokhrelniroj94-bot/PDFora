@@ -15,6 +15,7 @@ declare global {
   }
 }
 
+/** Responsive 300x250 Adsterra banner for editorial blog pages. */
 export default function AdsterraSkyscraper() {
   const allowed = useAdvertisingConsent();
   const slotRef = useRef<HTMLDivElement>(null);
@@ -24,15 +25,15 @@ export default function AdsterraSkyscraper() {
     if (!allowed || !slot || slot.dataset.loaded === "true") return;
 
     window.atOptions = {
-      key: "df82e8fddbed0dbc2cf5e53b28bc3d77",
+      key: "b5621ae74e6ef5fce838d2720e042d9d",
       format: "iframe",
-      height: 600,
-      width: 160,
+      height: 250,
+      width: 300,
       params: {},
     };
 
     const script = document.createElement("script");
-    script.src = "https://bauval.org/22/df82e8fddbed0dbc2cf5e53b28bc3d77";
+    script.src = "https://bauval.org/22/b5621ae74e6ef5fce838d2720e042d9d";
     script.async = true;
     script.dataset.cfasync = "false";
     slot.dataset.loaded = "true";
@@ -40,19 +41,24 @@ export default function AdsterraSkyscraper() {
 
     return () => {
       script.remove();
+      if (slot.dataset.loaded === "true") delete slot.dataset.loaded;
     };
   }, [allowed]);
 
   if (!allowed) return null;
+
   return (
     <aside
       aria-label="Advertisement"
-      className="pointer-events-auto relative mx-auto mb-8 block w-[160px] min-[1360px]:fixed min-[1360px]:right-[max(0px,calc((100vw-1360px)/2))] min-[1360px]:top-28 min-[1360px]:z-20 min-[1360px]:mx-0 min-[1360px]:mb-0"
+      className="pointer-events-auto mx-auto mb-8 block w-full max-w-[300px]"
     >
       <p className="mb-2 text-center text-[10px] font-semibold uppercase tracking-widest text-slate-400">
         Advertisement
       </p>
-      <div ref={slotRef} className="h-[600px] w-[160px] overflow-hidden bg-white" />
+      <div
+        ref={slotRef}
+        className="mx-auto h-[250px] w-[300px] max-w-full overflow-hidden bg-white"
+      />
     </aside>
   );
 }

@@ -30,9 +30,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const seoOverrides: Record<string, { title: string; description: string }> = {
     ...toolSeoOverrides,
     "qr-code-generator": { title: "Free QR Code Generator – Wi-Fi, URL, vCard & More", description: "Create custom QR codes for URLs, text, Wi-Fi, email, phone, SMS, WhatsApp, contacts and events. Customize colour, size and error correction; download PNG or SVG." },
-    "markup-calculator": { title: "Markup Calculator – Selling Price & Markup % | PDFora", description: "Calculate selling price, markup amount and markup percentage from product cost. Check each input before using the result in a quote." },
-    "hourly-to-salary-calculator": { title: "Hourly to Salary Calculator – Annual & Monthly Pay | PDFora", description: "Convert an hourly wage into estimated weekly, monthly and annual pay. Adjust hours and working weeks to match your schedule." },
-    "email-signature-generator": { title: "Free Email Signature Generator – HTML Signature | PDFora", description: "Create a professional HTML email signature with contact details, brand colour and a live preview. Copy or download it without uploading personal details." },
+    "markup-calculator": { title: "Markup Calculator – Selling Price & Markup % | PDora", description: "Calculate selling price, markup amount and markup percentage from product cost. Check each input before using the result in a quote." },
+    "hourly-to-salary-calculator": { title: "Hourly to Salary Calculator – Annual & Monthly Pay | PDora", description: "Convert an hourly wage into estimated weekly, monthly and annual pay. Adjust hours and working weeks to match your schedule." },
+    "email-signature-generator": { title: "Free Email Signature Generator – HTML Signature | PDora", description: "Create a professional HTML email signature with contact details, brand colour and a live preview. Copy or download it without uploading personal details." },
     "timezone-meeting-planner": { title: "Time Zone Meeting Planner – World Clock Converter", description: "Convert a meeting date and time across New York, London, Kathmandu, Tokyo and other time zones. Compare local times with daylight-saving support." },
     "image-dpi-calculator": { title: "Image DPI & PPI Calculator – Print Resolution", description: "Calculate image PPI from pixel dimensions and print size. Find the pixel dimensions needed for 72, 150, 300 or 600 PPI printing." },
     "video-bitrate-calculator": { title: "Video Bitrate Calculator – File Size & Audio Bitrate", description: "Estimate video bitrate from duration, target file size, audio bitrate and overhead. Plan export settings for video encoders." },
@@ -51,7 +51,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "loksewa-photo-resizer": { title: "Loksewa Photo Resizer – Compress to 50KB, 100KB or 200KB", description: "Resize and compress a photo for Nepal online forms with 50KB, 100KB or 200KB targets. Check official photo rules before uploading." },
     "preeti-unicode-converter": { title: "Preeti to Unicode Converter – Nepali Text", description: "Convert legacy Preeti-encoded Nepali text to Unicode Devanagari and convert Unicode Nepali text back to Preeti." },
     "nepal-salary-tax-calculator": { title: "Nepal Salary Tax Calculator FY 2083/84", description: "Estimate Nepal resident individual income tax for FY 2083/84 using progressive tax bands. Review annual and monthly tax estimates." },
-    "nepal-electricity-bill-calculator": { title: "Official ERC Electricity Bill Calculator – Nepal", description: "Use the Electricity Regulatory Commission’s live calculator and current 2083 tariff directive. PDFora does not estimate bills from outdated fixed rates." },
+    "nepal-electricity-bill-calculator": { title: "Official ERC Electricity Bill Calculator – Nepal", description: "Use the Electricity Regulatory Commission’s live calculator and current 2083 tariff directive. PDora does not estimate bills from outdated fixed rates." },
     "nepse-dividend-calculator": { title: "NEPSE Dividend Calculator – Cash Dividend & Bonus", description: "Estimate NEPSE cash dividend after editable withholding tax and calculate bonus shares from your eligible share quantity." },
     "nepal-public-holidays-2083": { title: "Nepal Public Holidays 2083 – BS and AD Calendar", description: "Browse Nepal public holidays for 2083 BS with Gregorian dates and notes for national, regional and community-specific holidays." },
     "nepal-forex-rates": { title: "Nepal Rastra Bank Forex Rates – NPR Exchange Rates", description: "View Nepal Rastra Bank currency buying and selling rates and estimate NPR conversions using the published currency units." },
@@ -61,7 +61,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "profit-margin-calculator": { title: "Profit Margin Calculator – Gross Profit & Margin %", description: "Calculate gross profit and profit margin from product cost and selling price. Understand margin percentage before other expenses." },
     "break-even-calculator": { title: "Break-Even Calculator – Units and Revenue", description: "Calculate break-even sales quantity and revenue using fixed costs, selling price and variable cost per unit." },
     "percentage-change-calculator": { title: "Percentage Change Calculator – Increase or Decrease", description: "Enter original and new values to calculate a percentage increase or decrease. See the change, formula and worked result instantly." },
-    "tip-calculator": { title: "Free Tip Calculator – 15%, 18%, 20% & Bill Split | PDFora", description: "Calculate a tip, final bill total and per-person share. Compare 15%, 18% and 20%, set a custom rate and check for service charges." },
+    "tip-calculator": { title: "Free Tip Calculator – 15%, 18%, 20% & Bill Split | PDora", description: "Calculate a tip, final bill total and per-person share. Compare 15%, 18% and 20%, set a custom rate and check for service charges." },
     "age-calculator": { title: "Age Calculator – Exact Years, Months and Days", description: "Calculate age in completed years, months and days from a date of birth and a selected reference date." },
     "fraction-calculator": { title: "Fraction Calculator – Add, Subtract, Multiply & Divide", description: "Add, subtract, multiply or divide two fractions. View the simplified fraction and decimal result." },
 
@@ -89,12 +89,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "nepse-market-news": { title: "Nepal Stock Market News – NEPSE & IPO Updates", description: "Browse recent Nepal stock market and IPO headlines with publication dates and links to the original publishers. Verify notices with official sources." },
     "nepali-unicode-typing": { title: "Nepali Unicode Typing Tool – Type in Devanagari", description: "Type Nepali on an English keyboard using a Romanized or Traditional layout and get Unicode Devanagari text. Review spelling and conjuncts before use." },
     "currency-converter": { title: "Currency Converter – Convert NPR, USD, INR & More", description: "Convert currencies using the available public exchange-rate source. Check the rate timestamp and compare with bank fees and offered rates." },
-    "meta-title-checker": { title: "SEO Title Checker – Meta Title & Google Preview | PDFora", description: "Check an SEO title tag, count characters, compare it with the page H1 and preview a Google search result. Google may rewrite title links." },
-    "meta-description-checker": { title: "Meta Description Checker – SEO Snippet Preview | PDFora", description: "Check a meta description character count and preview its Google snippet. Write a clear summary; Google may choose different result text." },
+    "meta-title-checker": { title: "SEO Title Checker – Meta Title & Google Preview | PDora", description: "Check an SEO title tag, count characters, compare it with the page H1 and preview a Google search result. Google may rewrite title links." },
+    "meta-description-checker": { title: "Meta Description Checker – SEO Snippet Preview | PDora", description: "Check a meta description character count and preview its Google snippet. Write a clear summary; Google may choose different result text." },
   };
   const seo = seoOverrides[slug];
   const title = seo?.title ?? `Free ${tool.name} Online`;
-  const socialTitle = seo?.title ?? `${tool.name} Online | PDFora`;
+  const socialTitle = seo?.title ?? `${tool.name} Online | PDora`;
   const categoryDescription: Record<string, string> = {
     PDF: "Check page order, layout, text, forms and signatures in the exported document before sharing it.",
     Finance: "Review the rate, period, fees and tax assumptions before relying on a financial estimate.",
@@ -115,7 +115,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title, description, keywords,
     alternates: { canonical, ...(languages ? { languages } : {}) },
     robots: { index: slug !== "ocr-pdf", follow: true },
-    openGraph: { type: "website", title: socialTitle, description, url: canonical, siteName: "PDFora", images: [{ url: `/tools/${tool.slug}/opengraph-image`, width: 1200, height: 630, alt: `${tool.name} on PDFora` }] },
+    openGraph: { type: "website", title: socialTitle, description, url: canonical, siteName: "PDora", images: [{ url: `/tools/${tool.slug}/opengraph-image`, width: 1200, height: 630, alt: `${tool.name} on PDora` }] },
     twitter: { card: "summary_large_image", title: socialTitle, description, images: [`/tools/${tool.slug}/opengraph-image`] },
   };
 }
@@ -308,7 +308,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
       { q: "Is the result my final payroll tax?", a: "No. Allowances, deductions, rebates, employment category and personal circumstances can change the liability. Confirm with IRD or payroll." }
     ],
     "nepal-electricity-bill-calculator": [
-      { q: "Does PDFora calculate the bill?", a: "No. It opens the Electricity Regulatory Commission's live calculator and does not estimate a bill from fixed tariff assumptions." },
+      { q: "Does PDora calculate the bill?", a: "No. It opens the Electricity Regulatory Commission's live calculator and does not estimate a bill from fixed tariff assumptions." },
       { q: "Which details should I prepare?", a: "Use the consumer category, connection or fuse capacity and kWh consumption shown on your latest NEA bill." },
       { q: "Will the ERC result always equal my NEA bill?", a: "Not necessarily. The billing period, meter reading, arrears, account adjustments or tariff changes can affect the issued bill." },
       { q: "Where can I verify the current rates?", a: "Check the ERC calculator and its 2083 tariff directive, then compare your account details with NEA's consumer tariff information." }

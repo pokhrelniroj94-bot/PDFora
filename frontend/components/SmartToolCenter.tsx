@@ -99,9 +99,9 @@ export function SmartToolCenter() {
     <main className="min-h-screen bg-slate-50 text-slate-950">
       <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 shadow-sm backdrop-blur-xl">
         <div className="mx-auto flex min-h-16 max-w-7xl items-center justify-between gap-2 px-3 sm:px-6 lg:px-8">
-          <Link href="/" className="flex min-w-0 items-center gap-2.5 rounded-lg" aria-label="PDFora home">
+          <Link href="/" className="flex min-w-0 items-center gap-2.5 rounded-lg" aria-label="PDora home">
             <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-teal-600 to-cyan-700 text-base font-black text-white shadow-sm">P</span>
-            <span className="truncate text-lg font-black tracking-tight text-slate-950">PDFora</span>
+            <span className="truncate text-lg font-black tracking-tight text-slate-950">PDora</span>
           </Link>
           <nav aria-label="Main navigation" className="flex shrink-0 items-center gap-1.5 sm:gap-2">
             <Link href="/ne" lang="ne" className="inline-flex min-h-9 items-center justify-center rounded-lg border border-blue-200 bg-blue-50 px-2.5 text-[11px] font-extrabold text-blue-800 transition hover:border-blue-400 hover:bg-blue-100 sm:px-3 sm:text-xs">नेपाली</Link>
@@ -113,7 +113,7 @@ export function SmartToolCenter() {
       <section className="pdfora-enter relative overflow-hidden bg-[#082321] px-4 py-12 text-white sm:px-6 sm:py-16">
         <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-32 h-96 w-96 rounded-full bg-teal-400/20 blur-3xl" />
         <div className="relative mx-auto max-w-7xl">
-          <p className="text-xs font-black uppercase tracking-[.2em] text-teal-200">PDFora · Smart Tool Center</p>
+          <p className="text-xs font-black uppercase tracking-[.2em] text-teal-200">PDora · Smart Tool Center</p>
           <h1 className="mt-3 max-w-3xl text-3xl font-black tracking-tight sm:text-5xl">What would you like to do?</h1>
           <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-300 sm:text-base">Search by tool name or simply describe your task. Find PDF, image, finance, Nepal and everyday utility tools in one place.</p>
           <form className="mt-7 flex max-w-3xl flex-col gap-2 rounded-2xl bg-white p-2 shadow-2xl shadow-black/20 sm:flex-row" onSubmit={(event) => { event.preventDefault(); document.getElementById("tool-results")?.scrollIntoView({ behavior: "smooth" }); }}>

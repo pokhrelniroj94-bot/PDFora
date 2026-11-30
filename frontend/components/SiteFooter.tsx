@@ -1,7 +1,6 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { CookieSettingsLink } from "./CookieConsent";
 import { getSharedUiCopy, localeFromPathname } from "../lib/i18n/shared-ui";
 import { localizedOrFallbackPath } from "../lib/i18n/routing";
 
@@ -23,8 +22,6 @@ export default function SiteFooter() {
         <a href={localizedOrFallbackPath("/about", locale)} className="hover:underline">{copy.about}</a>
         <span aria-hidden="true">·</span>
         <a href={localizedOrFallbackPath("/contact", locale)} className="hover:underline">{copy.contact}</a>
-        <span aria-hidden="true">·</span>
-        <CookieSettingsLink />
       </nav>
     </footer>
   );

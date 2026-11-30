@@ -6,8 +6,8 @@ const localizedAlternates = hreflangMap("/contact");
 export const metadata: Metadata = {
   title: "Contact PDFora | Support, Feedback and Privacy Questions",
   description: "Find ways to report PDFora tool issues, share feedback and review privacy information. Do not submit confidential files or personal data through public channels.",
-  alternates: { canonical: "https://pd-fora.vercel.app/contact", ...(localizedAlternates ? { languages: localizedAlternates } : {}) },
-  openGraph: { type: "website", url: "https://pd-fora.vercel.app/contact", siteName: "PDFora", title: "Contact PDFora", description: "Report non-sensitive tool issues, share feedback and review PDFora privacy information." },
+  alternates: { canonical: "https://pdora.tech/contact", ...(localizedAlternates ? { languages: localizedAlternates } : {}) },
+  openGraph: { type: "website", url: "https://pdora.tech/contact", siteName: "PDFora", title: "Contact PDFora", description: "Report non-sensitive tool issues, share feedback and review PDFora privacy information." },
 };
 
 export default function ContactPage() {

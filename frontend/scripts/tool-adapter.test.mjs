@@ -133,16 +133,16 @@ test("metadata: default-deny indexing, self-referencing canonical, no hreflang, 
       const expectIndex = (isPublished(l) || entry.slug === "qr-code-generator") && isLocalizedToolIndexable(l, entry.slug);
       assert.deepEqual(m.robots, expectIndex ? { index: true, follow: true } : { index: false, follow: isPublished(l) }, `${l}/${entry.slug}`);
       assert.equal(m.alternates.canonical, absoluteUrl(`/tools/${entry.slug}`, l), "canonical must be the localized URL itself");
-      assert.ok(m.alternates.canonical.startsWith("https://pd-fora.vercel.app/"));
+      assert.ok(m.alternates.canonical.startsWith("https://pdora.tech/"));
       assert.notEqual(m.alternates.canonical, absoluteUrl(`/tools/${entry.slug}`, "en"), "must not canonicalize to English");
       assert.notEqual(m.alternates.canonical, absoluteUrl("/", l), "must not canonicalize to the homepage");
       if (entry.slug === "qr-code-generator" && expectIndex) {
-        assert.equal(m.alternates.languages?.[l], `https://pd-fora.vercel.app/${l}/tools/qr-code-generator`);
-        assert.equal(m.alternates.languages?.en, "https://pd-fora.vercel.app/tools/qr-code-generator");
-        assert.equal(m.alternates.languages?.["x-default"], "https://pd-fora.vercel.app/tools/qr-code-generator");
+        assert.equal(m.alternates.languages?.[l], `https://pdora.tech/${l}/tools/qr-code-generator`);
+        assert.equal(m.alternates.languages?.en, "https://pdora.tech/tools/qr-code-generator");
+        assert.equal(m.alternates.languages?.["x-default"], "https://pdora.tech/tools/qr-code-generator");
       } else if ((l === "ne" || l === "hi") && expectIndex) {
-        assert.equal(m.alternates.languages?.[l], `https://pd-fora.vercel.app/${l}/tools/${entry.slug}`);
-        assert.equal(m.alternates.languages?.en, `https://pd-fora.vercel.app/tools/${entry.slug}`);
+        assert.equal(m.alternates.languages?.[l], `https://pdora.tech/${l}/tools/${entry.slug}`);
+        assert.equal(m.alternates.languages?.en, `https://pdora.tech/tools/${entry.slug}`);
       } else {
         assert.equal(m.alternates.languages, undefined, "unpublished locales must not emit hreflang");
       }
@@ -155,8 +155,8 @@ test("metadata: default-deny indexing, self-referencing canonical, no hreflang, 
   assert.ok(nepaliCatalogTool);
   const nepaliMetadata = buildLocalizedToolMetadata("ne", nepaliCatalogTool);
   assert.deepEqual(nepaliMetadata.robots, { index: true, follow: true });
-  assert.equal(nepaliMetadata.alternates.languages?.ne, "https://pd-fora.vercel.app/ne/tools/loan-emi-calculator");
-  assert.equal(nepaliMetadata.alternates.languages?.en, "https://pd-fora.vercel.app/tools/loan-emi-calculator");
+  assert.equal(nepaliMetadata.alternates.languages?.ne, "https://pdora.tech/ne/tools/loan-emi-calculator");
+  assert.equal(nepaliMetadata.alternates.languages?.en, "https://pdora.tech/tools/loan-emi-calculator");
 });
 
 test("verification registry: only published locales and adaptable tools may ever be listed", () => {

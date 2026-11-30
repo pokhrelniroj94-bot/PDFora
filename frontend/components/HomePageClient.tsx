@@ -190,7 +190,7 @@ export default function HomePageClient() {
           >
             <BrandMark size={38} />
             <span className="whitespace-nowrap text-[20px] font-black tracking-tight sm:text-[22px]">
-              <span className="text-slate-950">PDF</span><span className="text-teal-700">ora</span>
+              <span className="text-slate-950">PD</span><span className="text-teal-700">ora</span>
             </span>
           </Link>
 
@@ -414,7 +414,7 @@ export default function HomePageClient() {
 
 
 
-      {/* WHY PDFORA */}
+      {/* WHY PDORA */}
       <section className="border-y border-slate-200 bg-white px-4 py-14 sm:px-6">
         <div className="mx-auto max-w-6xl">
           <div className="text-center">
@@ -613,7 +613,7 @@ export default function HomePageClient() {
                 aria-label="PDora home"
               >
                 <BrandMark size={38} />
-                <span className="text-xl font-black"><span className="text-white">PDF</span><span className="text-teal-300">ora</span></span>
+                <span className="text-xl font-black"><span className="text-white">PD</span><span className="text-teal-300">ora</span></span>
               </Link>
 
               <p className="mt-4 max-w-sm text-sm leading-6 text-slate-400">

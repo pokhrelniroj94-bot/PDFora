@@ -5,7 +5,7 @@ import { hreflangMap } from "../../lib/i18n/routing";
 export const metadata: Metadata = {
   title: "All Free Online Tools | PDFora",
   description: "Find free PDF, image, finance, Nepal, text and developer tools in one searchable directory.",
-  alternates: { canonical: "https://pd-fora.vercel.app/tools", languages: hreflangMap("/tools") },
+  alternates: { canonical: "https://pdora.tech/tools", languages: hreflangMap("/tools") },
   keywords: [
     "free online tools", "PDF tools", "PDF converter", "image converter",
     "Nepal online tools", "Nepali date converter", "salary tax calculator Nepal",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     type: "website",
     title: "Smart Tool Center – Find the Right Tool | PDFora",
     description: "Search and discover PDF, image, finance, Nepal, text and developer tools by the task you want to complete.",
-    url: "https://pd-fora.vercel.app/tools",
+    url: "https://pdora.tech/tools",
     siteName: "PDFora",
   },
   twitter: {

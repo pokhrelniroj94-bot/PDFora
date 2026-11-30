@@ -4,10 +4,10 @@ import { hreflangMap } from "../../lib/i18n/routing";
 const localizedAlternates = hreflangMap("/privacy");
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | PDFora Data and File Handling",
-  description: "Understand how PDFora handles uploaded files, technical information, cookies, advertising partners, technical services and file processing.",
+  title: "Privacy Policy | PDora Data and File Handling",
+  description: "Understand how PDora handles uploaded files, technical information, cookies, advertising partners, technical services and file processing.",
   alternates: { canonical: "https://pdora.tech/privacy", ...(localizedAlternates ? { languages: localizedAlternates } : {}) },
-  openGraph: { type: "website", url: "https://pdora.tech/privacy", siteName: "PDFora", title: "PDFora Privacy Policy", description: "Understand how PDFora handles uploaded files, technical information, cookies, advertising partners, technical services and file processing." },
+  openGraph: { type: "website", url: "https://pdora.tech/privacy", siteName: "PDora", title: "PDora Privacy Policy", description: "Understand how PDora handles uploaded files, technical information, cookies, advertising partners, technical services and file processing." },
 };
 
 export default function PrivacyPage() {
@@ -24,7 +24,7 @@ export default function PrivacyPage() {
           <div>
             <h2 className="mb-2 text-2xl font-semibold">1. Introduction</h2>
             <p>
-              Welcome to PDFora. We provide online PDF tools for converting,
+              Welcome to PDora. We provide online PDF tools for converting,
               merging, compressing, editing, and processing PDF and related
               files. This Privacy Policy explains how information is handled
               when you use our website.
@@ -36,11 +36,11 @@ export default function PrivacyPage() {
               2. Files You Upload
             </h2>
             <p>
-              PDFora uses different processing methods depending on the tool and the
+              PDora uses different processing methods depending on the tool and the
               selected format or options. Tools explicitly marked as browser-based process
-              files on your device and do not send those files to PDFora&apos;s processing server
+              files on your device and do not send those files to PDora&apos;s processing server
               for that operation. Other tools, or unsupported options within a tool, may send
-              selected files to PDFora&apos;s processing service. Always read the processing and
+              selected files to PDora&apos;s processing service. Always read the processing and
               privacy notice shown on the individual tool before choosing a file.
             </p>
             <p className="mt-2">
@@ -51,7 +51,7 @@ export default function PrivacyPage() {
               folders older than six hours. This is best-effort cleanup, not a guarantee that
               every interrupted file is erased at an exact time. Browser-processed files
               remain in browser memory during the operation; downloaded results remain on
-              your device. PDFora does not intentionally maintain a permanent user file
+              your device. PDora does not intentionally maintain a permanent user file
               library or account-based file history.
             </p>
           </div>
@@ -73,7 +73,7 @@ export default function PrivacyPage() {
               4. Cookies and Advertising
             </h2>
             <p>
-              PDFora currently displays advertisements from third-party
+              PDora currently displays advertisements from third-party
               advertising partners on pages where ad units are enabled,
               including Adsterra. These providers may use cookies or similar
               technologies to deliver ads, measure performance, limit
@@ -91,7 +91,7 @@ export default function PrivacyPage() {
             <p className="mt-2">
               If you visit from the European Economic Area, the United
               Kingdom or Switzerland, or if your location cannot be
-              determined, PDFora asks for your permission before loading
+              determined, PDora asks for your permission before loading
               advertising or analytics cookies, and you can change your
               choice later through the Cookie settings link in the footer.
               In other regions, advertising and analytics are enabled by
@@ -105,7 +105,7 @@ export default function PrivacyPage() {
               5. Third-Party Services
             </h2>
             <p>
-              PDFora may use third-party infrastructure, hosting, analytics,
+              PDora may use third-party infrastructure, hosting, analytics,
               security, or advertising services to operate and improve the
               website. These providers may process technical information as
               necessary to provide their services.
@@ -118,7 +118,7 @@ export default function PrivacyPage() {
             </h2>
             <p>
               We take reasonable measures to protect information processed
-              through PDFora. However, no internet transmission or online
+              through PDora. However, no internet transmission or online
               storage system can be guaranteed to be completely secure.
             </p>
           </div>
@@ -128,7 +128,7 @@ export default function PrivacyPage() {
               7. Children&apos;s Privacy
             </h2>
             <p>
-              PDFora is not intentionally designed to collect personal
+              PDora is not intentionally designed to collect personal
               information from children. If you believe a child has provided
               personal information to us, please contact us so appropriate
               action can be considered.
@@ -149,11 +149,11 @@ export default function PrivacyPage() {
           <div>
             <h2 className="mb-2 text-2xl font-semibold">9. Contact</h2>
             <p>
-              For non-sensitive questions about this Privacy Policy or PDFora&apos;s
+              For non-sensitive questions about this Privacy Policy or PDora&apos;s
               privacy practices, visit our <a className="underline" href="/contact">Contact page</a>
               and use the public issue tracker. Do not post personal information,
               passwords, uploaded files or confidential details in public issues.
-              PDFora does not currently publish a private support email or a
+              PDora does not currently publish a private support email or a
               dedicated private privacy-request channel.
             </p>
           </div>

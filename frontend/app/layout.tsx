@@ -10,7 +10,7 @@ import { PRODUCTION_ORIGIN, isVercelPreview } from "../lib/seo";
 
 export const metadata: Metadata = {
   metadataBase: new URL(PRODUCTION_ORIGIN),
-  icons: { icon: "/icon.svg", shortcut: "/icon.svg", apple: "/icon.svg" },
+  icons: { icon: [{ url: "/pdora-logo", type: "image/png", sizes: "512x512" }], shortcut: "/pdora-logo", apple: "/pdora-logo" },
   title: { default: "Free Online PDF Tools & Nepal Utilities | PDora", template: "%s" },
   description: "Use free online PDF tools to merge, split, compress and convert documents, plus practical calculators and utilities for Nepal.",
   openGraph: { type: "website", siteName: "PDora", title: "Free Online PDF Tools & Nepal Utilities | PDora", description: "Merge, split, compress and convert PDF files online. Explore practical calculators and useful Nepal utilities with PDora.", images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "PDora free online tools" }] },
@@ -34,7 +34,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
           "@context": "https://schema.org",
           "@graph": [
             { "@type": "WebSite", "@id": `${PRODUCTION_ORIGIN}/#website`, name: "PDora", url: PRODUCTION_ORIGIN, inLanguage: htmlLang, publisher: { "@id": `${PRODUCTION_ORIGIN}/#organization` } },
-            { "@type": "Organization", "@id": `${PRODUCTION_ORIGIN}/#organization`, name: "PDora", url: PRODUCTION_ORIGIN },
+            { "@type": "Organization", "@id": `${PRODUCTION_ORIGIN}/#organization`, name: "PDora", url: PRODUCTION_ORIGIN, logo: { "@type": "ImageObject", url: `${PRODUCTION_ORIGIN}/pdora-logo`, width: 512, height: 512 } },
           ]
         }) }} />
         <CookieConsent gaId={process.env.NEXT_PUBLIC_GA_ID} />

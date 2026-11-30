@@ -12,6 +12,8 @@ const PORT = process.env.PORT || 5000;
 // Keep browser origins explicit; configure FRONTEND_ORIGINS as a comma-separated
 // exact-origin allowlist when deploying it.
 const DEFAULT_ORIGINS = [
+  "https://pdora.tech",
+  "https://www.pdora.tech",
   "https://pd-fora.vercel.app",
   "https://niroj.com.np",
   "https://www.niroj.com.np",

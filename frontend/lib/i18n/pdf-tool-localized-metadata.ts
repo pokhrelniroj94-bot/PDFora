@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-const SITE_URL = "https://pd-fora.vercel.app";
+const SITE_URL = "https://pdora.tech";
 export type PdfToolLocale = "en" | "ne";
 export interface PdfToolTranslationStatus { en: boolean; ne: boolean; }
 export interface PdfToolLocalizedMetadataInput { locale: PdfToolLocale; slug: string; title: string; description: string; translations: PdfToolTranslationStatus; }

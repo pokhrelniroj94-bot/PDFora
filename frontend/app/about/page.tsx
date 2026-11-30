@@ -6,16 +6,16 @@ const localizedAlternates = hreflangMap("/about");
 export const metadata: Metadata = {
   title: "About",
   alternates: { canonical: "https://pdora.tech/about", ...(localizedAlternates ? { languages: localizedAlternates } : {}) },
-  openGraph: { type: "website", url: "https://pdora.tech/about", siteName: "PDFora", title: "About PDFora", description: "Learn about PDFora, an online platform for PDF processing and practical digital tools." },
+  openGraph: { type: "website", url: "https://pdora.tech/about", siteName: "PDora", title: "About PDora", description: "Learn about PDora, an online platform for PDF processing and practical digital tools." },
   description:
-    "Learn about PDFora, an online platform for PDF processing and practical digital tools.",
+    "Learn about PDora, an online platform for PDF processing and practical digital tools.",
 };
 
 export default function AboutPage() {
   return (
     <main className="min-h-screen bg-white px-6 py-12 text-gray-900">
       <div className="mx-auto max-w-4xl">
-        <h1 className="mb-4 text-4xl font-bold">About PDFora</h1>
+        <h1 className="mb-4 text-4xl font-bold">About PDora</h1>
 
         <p className="mb-8 text-gray-600">
           Simple, fast, and accessible online document tools.
@@ -23,9 +23,9 @@ export default function AboutPage() {
 
         <section className="space-y-6 leading-7">
           <div>
-            <h2 className="mb-2 text-2xl font-semibold">What is PDFora?</h2>
+            <h2 className="mb-2 text-2xl font-semibold">What is PDora?</h2>
             <p>
-              PDFora is a free online platform designed to make everyday
+              PDora is a free online platform designed to make everyday
               document and PDF tasks easier. Our tools help users convert,
               merge, compress, edit, and process files directly from their
               browser.
@@ -43,7 +43,7 @@ export default function AboutPage() {
           <div>
             <h2 className="mb-2 text-2xl font-semibold">Our Tools</h2>
             <p>
-              PDFora currently provides tools for PDF conversion, PDF merging,
+              PDora currently provides tools for PDF conversion, PDF merging,
               compression, image conversion, editing, protection, watermarking,
               and other document-processing tasks.
             </p>
@@ -53,7 +53,7 @@ export default function AboutPage() {
             <h2 className="mb-2 text-2xl font-semibold">Privacy</h2>
             <p>
               We understand that documents can contain sensitive information.
-              PDFora is designed to process uploaded files temporarily rather
+              PDora is designed to process uploaded files temporarily rather
               than maintain a permanent personal file library.
             </p>
             <p className="mt-2">
@@ -64,7 +64,7 @@ export default function AboutPage() {
           <div>
             <h2 className="mb-2 text-2xl font-semibold">Contact Us</h2>
             <p>
-              If you have questions, suggestions, or feedback about PDFora,
+              If you have questions, suggestions, or feedback about PDora,
               please contact our team through the contact information provided
               on our website.
             </p>

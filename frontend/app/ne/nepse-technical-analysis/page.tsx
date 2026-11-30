@@ -4,7 +4,7 @@ import { redirect } from "next/navigation";
 export const metadata: Metadata = {
   title: "NEPSE बजार ड्यासबोर्ड | PDFora",
   description: "नेपालको शेयर बजारको उपलब्ध मूल्य, सूचकाङ्क र समाचार हेर्न NEPSE बजार ड्यासबोर्ड खोल्नुहोस्।",
-  alternates: { canonical: "https://pd-fora.vercel.app/ne/nepse-technical-analysis" },
+  alternates: { canonical: "https://pdora.tech/ne/nepse-technical-analysis" },
   robots: { index: false, follow: true },
 };
 

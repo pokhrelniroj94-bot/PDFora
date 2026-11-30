@@ -185,7 +185,7 @@ assert.match(robotsSource, /disallow:\s*\["\/api\/"\]/, "API endpoints should st
 assert.match(layoutSource, /inLanguage:\s*htmlLang/, "Structured data must reflect the server-rendered page language");
 assert.match(layoutSource, /title:\s*\{\s*default:[^,]+,\s*template:\s*"%s"\s*\}/, "Page titles must not append a second PDFora brand suffix");
 assert.ok((read("app/tools/page.tsx").match(/description:\s*"([^"]+)"/)?.[1]?.length ?? 999) <= 160, "Tool directory meta description must stay within 160 characters");
-assert.ok(layoutSource.includes('publisher: { "@id": \`${PRODUCTION_ORIGIN}/#organization\` }') || layoutSource.includes('publisher: { "@id": "https://pd-fora.vercel.app/#organization" }'), "WebSite structured data should reference the canonical publisher entity");
+assert.ok(layoutSource.includes('publisher: { "@id": \`${PRODUCTION_ORIGIN}/#organization\` }') || layoutSource.includes('publisher: { "@id": "https://pdora.tech/#organization" }'), "WebSite structured data should reference the canonical publisher entity");
 assert.doesNotMatch(layoutSource, /SoftwareApplication/, "SoftwareApplication schema must not be injected into unrelated blog, legal and utility pages");
 assert.match(homepageSource, /"@type":\s*"SoftwareApplication"/, "SoftwareApplication schema should appear on the homepage that describes the application");
 assert.doesNotMatch(robotsSource, /disallow:[^\]]*noindex|disallow:[^\]]*\/ne\//, "Do not block crawlers from reading noindex directives on localized pages");
@@ -265,8 +265,8 @@ for (const [relativePath, localeFreePath] of reciprocalEnglishPages) {
   assert.match(source, /hreflangMap\(/, `${relativePath} must publish alternates for its reviewed Nepali equivalent`);
   assert.match(source, /languages:\s*localizedAlternates/, `${relativePath} must emit the shared hreflang map`);
   const alternates = hreflangMap(localeFreePath);
-  assert.equal(alternates?.ne, `https://pd-fora.vercel.app/ne${localeFreePath}`);
-  assert.equal(alternates?.en, `https://pd-fora.vercel.app${localeFreePath}`);
+  assert.equal(alternates?.ne, `https://pdora.tech/ne${localeFreePath}`);
+  assert.equal(alternates?.en, `https://pdora.tech${localeFreePath}`);
 }
 
 const englishBlogSlugs = new Set([...englishNepalBlogSource.matchAll(/slug:\s*"([^"]+)"/g), ...englishEditorialBlogSource.matchAll(/slug:\s*"([^"]+)"/g)].map((match) => match[1]));
@@ -274,8 +274,8 @@ const nepaliBlogSlugs = [...nepaliLocalizedBlogSource.matchAll(/slug:\s*"([^"]+)
 for (const slug of nepaliBlogSlugs) {
   assert.ok(englishBlogSlugs.has(slug), `Nepali blog ${slug} must have a real English equivalent before publishing hreflang`);
   const alternates = hreflangMap(`/blog/${slug}`);
-  assert.equal(alternates?.ne, `https://pd-fora.vercel.app/ne/blog/${slug}`);
-  assert.equal(alternates?.en, `https://pd-fora.vercel.app/blog/${slug}`);
+  assert.equal(alternates?.ne, `https://pdora.tech/ne/blog/${slug}`);
+  assert.equal(alternates?.en, `https://pdora.tech/blog/${slug}`);
 }
 
 assert.match(englishToolPageSource, /isLocalizedToolIndexable\("ne", slug\)/, "English tool pages must gate Nepali hreflang on explicit indexing approval");
@@ -283,9 +283,9 @@ assert.match(englishToolPageSource, /languages\s*\?\s*\{\s*languages\s*\}/, "App
 for (const slug of approvedNepali) {
   const localeFreePath = pdfRoutes.includes(slug) ? `/${slug}` : `/tools/${slug}`;
   const alternates = hreflangMap(localeFreePath);
-  assert.equal(alternates?.en, `https://pd-fora.vercel.app${localeFreePath}`);
-  assert.equal(alternates?.ne, `https://pd-fora.vercel.app/ne${localeFreePath}`);
-  assert.equal(alternates?.["x-default"], `https://pd-fora.vercel.app${localeFreePath}`);
+  assert.equal(alternates?.en, `https://pdora.tech${localeFreePath}`);
+  assert.equal(alternates?.ne, `https://pdora.tech/ne${localeFreePath}`);
+  assert.equal(alternates?.["x-default"], `https://pdora.tech${localeFreePath}`);
 }
 for (const slug of toolRoutes) {
   assert.equal(modules["localized-verification"].isLocalizedToolIndexable("ne", slug), true, `${slug} has a dedicated Nepali workspace`);
@@ -293,8 +293,8 @@ for (const slug of toolRoutes) {
   assert.equal(request.status, "ok", `Expected registered Nepali route: ${slug}`);
   const metadata = modules["localized-metadata"].buildLocalizedToolMetadata("ne", request.implementation.entry);
   assert.deepEqual(metadata.robots, { index: true, follow: true }, `${slug} should be indexable after localization`);
-  assert.equal(metadata.alternates?.languages?.ne, `https://pd-fora.vercel.app/ne/tools/${slug}`);
-  assert.equal(metadata.alternates?.languages?.en, `https://pd-fora.vercel.app/tools/${slug}`);
+  assert.equal(metadata.alternates?.languages?.ne, `https://pdora.tech/ne/tools/${slug}`);
+  assert.equal(metadata.alternates?.languages?.en, `https://pdora.tech/tools/${slug}`);
 }
 
 for (const slug of approvedNepali) {
@@ -306,9 +306,9 @@ for (const slug of approvedNepali) {
     description: `Reviewed localized test page for ${slug}`,
   });
   assert.deepEqual(metadata.robots, { index: true, follow: true }, `${slug} must match the explicit approval gate`);
-  assert.equal(metadata.alternates?.canonical, `https://pd-fora.vercel.app/ne${pathName}`);
-  assert.equal(metadata.alternates?.languages?.ne, `https://pd-fora.vercel.app/ne${pathName}`);
-  assert.equal(metadata.alternates?.languages?.en, `https://pd-fora.vercel.app${pathName}`);
+  assert.equal(metadata.alternates?.canonical, `https://pdora.tech/ne${pathName}`);
+  assert.equal(metadata.alternates?.languages?.ne, `https://pdora.tech/ne${pathName}`);
+  assert.equal(metadata.alternates?.languages?.en, `https://pdora.tech${pathName}`);
 }
 
 // All 49 localized PDF routes are resolvable and included in the indexability registry.

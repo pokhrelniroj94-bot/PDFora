@@ -11,7 +11,7 @@ Recommended Render environment variables:
 - `RATE_LIMIT_REDIS_URL` — optional Redis-compatible connection URL for shared rate limits across multiple backend instances. Without it, rate limits are process-local and do not coordinate between instances.
 - `PDFORA_RATE_LIMIT_PER_ROUTE` and `PDFORA_RATE_LIMIT_PER_HOUR` — optional numeric overrides for the default per-route and per-IP request limits. `PDFORA_RATE_LIMIT_ROUTE` remains accepted as a backwards-compatible alias.
 
-CORS currently uses a fixed allowlist in `backend/main.py`. If the frontend domain changes, update that list and test browser uploads before deploying.
+CORS currently uses a fixed allowlist in `backend/main.py`. If the frontend domain changes, update that list and test browser uploads before deploying. The production frontend is `https://pdora.tech`; `https://pd-fora.vercel.app` and the project's Vercel preview origins remain allowed. `https://www.pdora.tech` is not listed: add it only if the `www` host serves the frontend itself instead of redirecting.
 
 ## Legacy Express service
 

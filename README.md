@@ -1,6 +1,6 @@
 # PDFora — Free Online PDF Tools & Utilities
 
-**Try PDFora:** https://pd-fora.vercel.app/
+**Try PDFora:** https://pdora.tech/
 
 PDFora is a free web-based toolkit for common PDF tasks and everyday utilities. Open a tool in your browser, add your input, and use the result without installing desktop software.
 
@@ -15,18 +15,18 @@ The current directory includes **49 PDF tool routes and **120 catalog tools**, w
 
 ## Useful links
 
-- [Open PDFora](https://pd-fora.vercel.app/)
-- [Browse all tools](https://pd-fora.vercel.app/tools)
-- [Merge PDF](https://pd-fora.vercel.app/merge-pdf)
-- [Rotate PDF](https://pd-fora.vercel.app/rotate-pdf)
-- [PDF to Excel](https://pd-fora.vercel.app/pdf-to-excel)
-- [Privacy policy](https://pd-fora.vercel.app/privacy)
-- [Terms of use](https://pd-fora.vercel.app/terms)
-- [About PDFora](https://pd-fora.vercel.app/about)
+- [Open PDFora](https://pdora.tech/)
+- [Browse all tools](https://pdora.tech/tools)
+- [Merge PDF](https://pdora.tech/merge-pdf)
+- [Rotate PDF](https://pdora.tech/rotate-pdf)
+- [PDF to Excel](https://pdora.tech/pdf-to-excel)
+- [Privacy policy](https://pdora.tech/privacy)
+- [Terms of use](https://pdora.tech/terms)
+- [About PDFora](https://pdora.tech/about)
 
 ## Privacy note
 
-Some document workflows send files to the PDFora processing service to complete the requested operation. Review the [Privacy Policy](https://pd-fora.vercel.app/privacy) before uploading sensitive or confidential documents.
+Some document workflows send files to the PDFora processing service to complete the requested operation. Review the [Privacy Policy](https://pdora.tech/privacy) before uploading sensitive or confidential documents.
 
 ## Project
 

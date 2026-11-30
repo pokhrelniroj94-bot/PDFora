@@ -333,4 +333,11 @@ for (const directory of ["app", "components", "lib"]) {
     assert.ok(!read(path.join(directory, entry)).includes("pd-fora.vercel.app"), `${directory}/${entry} must not reference the old production domain`);
   }
 }
+assert.deepEqual(hreflangMap("/"), {
+  en: "https://pdora.tech",
+  ne: "https://pdora.tech/ne",
+  hi: "https://pdora.tech/hi",
+  "x-default": "https://pdora.tech",
+}, "Homepage language alternates must cover English, Nepali and Hindi");
+assert.match(read("app/page.tsx"), /languages:\s*hreflangMap\("\/"\)/, "English homepage must use the shared hreflang map");
 console.log("Domain migration checks passed: https://pdora.tech is canonical.");

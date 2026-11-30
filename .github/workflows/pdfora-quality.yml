@@ -79,6 +79,11 @@ jobs:
           E2E_BASE_URL: http://127.0.0.1:3000
           PDFORA_EXPECT_CANONICAL_ORIGIN: https://pdora.tech
         run: node scripts/sitemap-route-smoke.mjs
+      - name: Check rendered canonical and hreflang tags for every sitemap URL
+        env:
+          E2E_BASE_URL: http://127.0.0.1:3000
+          PDFORA_EXPECT_CANONICAL_ORIGIN: https://pdora.tech
+        run: node scripts/seo-render-check.mjs
       - name: Warm the Render PDF backend before browser processing tests
         run: |
           for attempt in {1..45}; do

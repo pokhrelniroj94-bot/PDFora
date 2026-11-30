@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import HomePageClient from "../components/HomePageClient";
+import { hreflangMap } from "../lib/i18n/routing";
 
 const site = "https://pdora.tech";
 
@@ -9,11 +10,7 @@ export const metadata: Metadata = {
     "Explore free online PDF, finance, math, text, developer, image, SEO and Nepal tools. Merge PDFs, calculate, format text and more with PDFora.",
   alternates: {
     canonical: site,
-    languages: {
-      en: site,
-      ne: `${site}/ne`,
-      "x-default": site,
-    },
+    languages: hreflangMap("/"),
   },
   openGraph: {
     type: "website",

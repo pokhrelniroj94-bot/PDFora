@@ -465,6 +465,36 @@ def test_current_and_future_project_vercel_preview_origins_are_allowed_by_cors()
     assert hostile.headers.get("access-control-allow-origin") != hostile_origin
 
 
+def _cors_preflight(origin: str):
+    return TestClient(app).options(
+        "/api/merge",
+        headers={
+            "Origin": origin,
+            "Access-Control-Request-Method": "POST",
+            "Access-Control-Request-Headers": "content-type",
+        },
+    )
+
+
+@pytest.mark.parametrize("origin", ["https://pdora.tech", "https://pd-fora.vercel.app"])
+def test_current_and_legacy_production_origins_are_allowed_by_cors(origin):
+    response = _cors_preflight(origin)
+
+    assert response.status_code == 200
+    assert response.headers.get("access-control-allow-origin") == origin
+
+
+@pytest.mark.parametrize(
+    "origin",
+    ["http://pdora.tech", "https://pdora.tech.attacker.test", "https://evil-pdora.tech"],
+)
+def test_pdora_lookalike_origins_are_rejected_by_cors(origin):
+    response = _cors_preflight(origin)
+
+    assert response.status_code == 400
+    assert "access-control-allow-origin" not in response.headers
+
+
 def test_backend_security_headers_are_present():
     response = TestClient(app).get("/health")
     assert response.status_code == 200

@@ -54,15 +54,15 @@ Never infer file limits, privacy guarantees, encryption, batch support, OCR, spe
 
 For the target architecture, each tool must have two real, rendered routes:
 
-- English: `https://pd-fora.vercel.app/en/{slug}`
-- Nepali: `https://pd-fora.vercel.app/ne/{slug}`
+- English: `https://pdora.tech/en/{slug}`
+- Nepali: `https://pdora.tech/ne/{slug}`
 
 When both translations are complete and reviewed, both pages must emit the same reciprocal alternate set:
 
 ```html
-<link rel="alternate" hreflang="en" href="https://pd-fora.vercel.app/en/{slug}" />
-<link rel="alternate" hreflang="ne" href="https://pd-fora.vercel.app/ne/{slug}" />
-<link rel="alternate" hreflang="x-default" href="https://pd-fora.vercel.app/en/{slug}" />
+<link rel="alternate" hreflang="en" href="https://pdora.tech/en/{slug}" />
+<link rel="alternate" hreflang="ne" href="https://pdora.tech/ne/{slug}" />
+<link rel="alternate" hreflang="x-default" href="https://pdora.tech/en/{slug}" />
 ```
 
 Each page must have its own self-referencing canonical:

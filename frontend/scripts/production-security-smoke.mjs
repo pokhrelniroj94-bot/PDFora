@@ -1,4 +1,4 @@
-const base = process.env.PDFORA_PRODUCTION_URL || "https://pd-fora.vercel.app";
+const base = process.env.PDFORA_PRODUCTION_URL || "https://pdora.tech";
 const failures = [];
 const checks = [];
 async function get(path) {

@@ -17,7 +17,7 @@ export default function ContactPage() {
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
           <a href="/" className="flex items-center gap-2" aria-label="PDora home">
             <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-slate-950 text-sm font-black text-white">P</div>
-            <span className="text-xl font-black tracking-tight">PDF<span className="text-violet-600">ora</span></span>
+            <span className="text-xl font-black tracking-tight">PD<span className="text-violet-600">ora</span></span>
           </a>
           <a href="/" className="rounded-xl bg-slate-950 px-4 py-2.5 text-xs font-bold text-white hover:bg-slate-800">Back to Home</a>
         </div>

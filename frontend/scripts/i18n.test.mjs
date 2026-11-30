@@ -206,7 +206,7 @@ test("Nepali PDF tool back navigation stays in the active locale", () => {
 
 test("Nepali homepage renders reviewed content and honest fallback links", () => {
   const source = fs.readFileSync(path.join(frontendRoot, "components", "NepaliHomePage.tsx"), "utf8");
-  for (const phrase of ["नेपालीमा उपलब्ध PDF टुलहरू", "सोधिने प्रश्नहरू", "सबै टुलहरू", "PDFora बारेमा"]) {
+  for (const phrase of ["नेपालीमा उपलब्ध PDF टुलहरू", "सोधिने प्रश्नहरू", "सबै टुलहरू", "PDora बारेमा"]) {
     assert.ok(source.includes(phrase), `Nepali homepage must include reviewed copy: ${phrase}`);
   }
   assert.ok(source.includes('const fallback = (path: string) => localizedOrFallbackPath(path, "ne")'));
@@ -345,7 +345,7 @@ test("QR guide has dedicated localized editorial content in ten additional langu
 test("Nepali legal and static routes contain complete localized copy", () => {
   const source = fs.readFileSync(path.join(frontendRoot, "components", "NepaliStaticPage.tsx"), "utf8");
   const routeSource = fs.readFileSync(path.join(frontendRoot, "app", "[locale]", "[slug]", "page.tsx"), "utf8");
-  for (const phrase of ["गोपनीयता नीति", "सेवा प्रयोगका सर्तहरू", "PDFora बारेमा", "PDFora लाई सम्पर्क गर्नुहोस्", "अन्तिम अद्यावधिक"]) {
+  for (const phrase of ["गोपनीयता नीति", "सेवा प्रयोगका सर्तहरू", "PDora बारेमा", "PDFora लाई सम्पर्क गर्नुहोस्", "अन्तिम अद्यावधिक"]) {
     assert.ok(source.includes(phrase), `Nepali static content must include: ${phrase}`);
   }
   for (const slug of ["privacy", "terms", "about", "contact"]) assert.ok(routeSource.includes(`"${slug}"`), `${slug} must have a localized route`);

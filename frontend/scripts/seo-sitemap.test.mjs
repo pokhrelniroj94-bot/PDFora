@@ -182,6 +182,9 @@ assert.ok(nextConfigSource.includes("destination: " + String.fromCharCode(96) + 
 assert.ok(!read("app/[locale]/tools/page.tsx").includes("nepali-janma-kundali") && !read("app/[locale]/tools/page.tsx").includes("nepali-guna-milan"), "Do not internally link to unpublished astrology routes that return 404");
 
 assert.match(robotsSource, /disallow:\s*\["\/api\/"\]/, "API endpoints should stay excluded from crawling");
+assert.match(read("lib/i18n/config.ts"), /SITE_URL\s*=\s*"https:\/\/pdora\.tech"/, "Production SEO origin must use the verified pdora.tech domain");
+assert.match(robotsSource, /sitemap:\s*`\$\{PRODUCTION_ORIGIN\}\/sitemap\.xml`/, "robots.txt must advertise the sitemap on the production domain");
+assert.match(sitemapSource, /url:\s*baseUrl/, "The XML sitemap homepage must use the shared production origin");
 assert.match(layoutSource, /inLanguage:\s*htmlLang/, "Structured data must reflect the server-rendered page language");
 assert.match(layoutSource, /title:\s*\{\s*default:[^,]+,\s*template:\s*"%s"\s*\}/, "Page titles must not append a second PDFora brand suffix");
 assert.ok((read("app/tools/page.tsx").match(/description:\s*"([^"]+)"/)?.[1]?.length ?? 999) <= 160, "Tool directory meta description must stay within 160 characters");

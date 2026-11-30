@@ -29,7 +29,7 @@ export default function Page() {
             multiple
             showSeoContent={false}
             showInlineGuide={false}
-            downloadName="PDFora-Merged.pdf"
+            downloadName="PDora-Merged.pdf"
           />
         </div>
 

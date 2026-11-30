@@ -45,7 +45,7 @@ test("Hindi PDF tool names, field copy and routing cover all 49 PDF tools", asyn
     assert.equal(routing.hasLocalizedPage(`/${slug}`, "hi"), true, `${slug}: Hindi route registered`);
     // Hindi is published: every PDF tool with a dedicated Hindi workspace is indexable and in reciprocal hreflang.
     assert.equal(routing.hasIndexableLocalizedPage(`/${slug}`, "hi"), true, `${slug}: indexable`);
-    assert.equal(routing.hreflangMap(`/${slug}`)?.hi, `https://pd-fora.vercel.app/hi/${slug}`, `${slug}: hreflang hi`);
+    assert.equal(routing.hreflangMap(`/${slug}`)?.hi, `https://pdora.tech/hi/${slug}`, `${slug}: hreflang hi`);
   }
   assert.equal(config.isPublished("hi"), true);
   assert.equal(routing.hasLocalizedPage("/blog", "hi"), true, "Hindi blog index is a real page");

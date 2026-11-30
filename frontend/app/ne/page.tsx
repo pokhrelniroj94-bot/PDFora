@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { hreflangMap } from "../../lib/i18n/routing";
 
-const site = "https://pd-fora.vercel.app";
+const site = "https://pdora.tech";
 
 export const metadata: Metadata = {
   title: "निःशुल्क PDF उपकरण र नेपालका उपयोगी अनलाइन टुलहरू | PDFora",

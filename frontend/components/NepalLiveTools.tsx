@@ -232,7 +232,7 @@ function ElectricityTool({ locale = "en" }: { locale?: "en" | "ne" }) {
       {ne ? "ERC को आधिकारिक बिल क्याल्कुलेटर खोल्नुहोस् ↗" : "Open the official ERC bill calculator ↗"}
     </a>
     <div className="space-y-2 text-xs leading-5 text-slate-500">
-      <p>{ne ? "PDFora ले यहाँ पुरानो वा स्थिर महसुल दरबाट रकम अनुमान गर्दैन। ERC ले २०८३ सालमा नयाँ विद्युत् उपभोक्ता महसुल निर्धारण निर्देशिका जारी गरेको छ; त्यसैले अद्यावधिक आधिकारिक क्याल्कुलेटर प्रयोग गर्नुहोस्।" : "PDFora does not estimate a bill using potentially outdated hard-coded tariff rates. ERC issued a new Electricity Consumer Tariff Determination Directive in 2083, so use its current official calculator."}</p>
+      <p>{ne ? "PDora ले यहाँ पुरानो वा स्थिर महसुल दरबाट रकम अनुमान गर्दैन। ERC ले २०८३ सालमा नयाँ विद्युत् उपभोक्ता महसुल निर्धारण निर्देशिका जारी गरेको छ; त्यसैले अद्यावधिक आधिकारिक क्याल्कुलेटर प्रयोग गर्नुहोस्।" : "PDora does not estimate a bill using potentially outdated hard-coded tariff rates. ERC issued a new Electricity Consumer Tariff Determination Directive in 2083, so use its current official calculator."}</p>
       <div className="flex flex-wrap gap-4">
         <a className="font-semibold text-teal-700 underline" href="https://www.erc.gov.np/detail/314" target="_blank" rel="noopener noreferrer">{ne ? "ERC को २०८३ महसुल निर्देशिका ↗" : "ERC 2083 tariff directive ↗"}</a>
         <a className="font-semibold text-teal-700 underline" href="https://www.nea.org.np/en/pages/consumer-tariff-rates" target="_blank" rel="noopener noreferrer">{ne ? "NEA उपभोक्ता महसुल जानकारी ↗" : "NEA consumer tariff information ↗"}</a>

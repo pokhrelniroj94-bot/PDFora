@@ -118,6 +118,8 @@ app.add_middleware(
         "http://127.0.0.1:3001",
 
         # Production
+        "https://pdora.tech",
+        "https://www.pdora.tech",
         "https://pd-fora.vercel.app",
         "https://niroj.com.np",
         "https://www.niroj.com.np",

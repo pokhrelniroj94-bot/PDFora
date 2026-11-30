@@ -16,7 +16,7 @@ export default function Page() {
             endpoint="/api/compare"
             title="Compare PDF"
             description="Compare selectable text from two PDF files and download a difference report."
-            downloadName="PDFora-PDF-Comparison.txt"
+            downloadName="PDora-PDF-Comparison.txt"
             multiple={true}
             fieldName="files"
             accept="application/pdf,.pdf"

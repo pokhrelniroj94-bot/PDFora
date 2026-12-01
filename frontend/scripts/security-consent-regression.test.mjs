@@ -29,7 +29,8 @@ const checks = [
   ["160x600 banner uses shared consent before loading", /useAdvertisingConsent/.test(banner) && /if \(!allowed\) return null/.test(banner)],
   ["native ad uses shared consent hook", /useAdvertisingConsent/.test(native) && /if \(!allowed\) return null/.test(native)],
   ["global ad script loads by default where allowed and after consent elsewhere", /consentRequired === false/.test(cookieConsent) && /choice === "accepted"/.test(cookieConsent) && /bauval\.org\/14\//.test(cookieConsent)],
-  ["regulated and unknown regions show explicit advertising choices", /Advertising choices/.test(cookieConsent) && /Allow advertising/.test(cookieConsent) && /Not now/.test(cookieConsent)],\n  ["visitors can reopen advertising settings after making a choice", /Ad settings/.test(cookieConsent)],
+  ["regulated and unknown regions show explicit advertising choices", /Advertising choices/.test(cookieConsent) && /Allow advertising/.test(cookieConsent) && /Not now/.test(cookieConsent)],
+  ["visitors can reopen advertising settings after making a choice", /Ad settings/.test(cookieConsent)],
 ];
 
 for (const [name, passed] of checks) {

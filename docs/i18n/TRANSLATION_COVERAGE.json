@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T11:07:19.460Z",
-  "sourceCommit": "215d72d6f86a5f76935bbd09fff9298919e42096",
+  "generatedAt": "2026-12-01T02:06:55.001Z",
+  "sourceCommit": "8c899661bacb99d7fa2ebfe9d9f54ae4d9ebc965",
   "methodology": {
     "pageSourceFiles": "Count of app/page.tsx source files; this is not a claim about all runtime URLs or indexable routes.",
     "routeCoverage": "Dynamic route handlers serve multiple slugs; localized route equivalents are reported as counts only, not percentages of page source files.",
@@ -11,7 +11,7 @@
   },
   "inventory": {
     "frontendPageSourceFiles": 76,
-    "apiRouteSourceFiles": 6,
+    "apiRouteSourceFiles": 7,
     "pdfGuides": 49,
     "nepaliPdfGuides": 49,
     "editorialBlogArticles": 23,

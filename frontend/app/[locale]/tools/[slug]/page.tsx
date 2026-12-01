@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import NepaliToolExplainer from "../../../../components/NepaliToolExplainer";
+import AdsterraNative from "../../../components/AdsterraNative";
 import { nepaliToolExplainers } from "../../../../lib/i18n/nepali-tool-explainers";
 import { notFound } from "next/navigation";
 import ToolWorkspace from "../../../../components/AllTools";
@@ -711,6 +712,7 @@ export default async function LocalizedToolPage(props: Props) {
     <>
       {await LocalizedToolPageBody(props)}
       {locale === "ne" && nepaliToolExplainers[slug] ? <NepaliToolExplainer slug={slug} /> : null}
+      {(locale === "ne" || locale === "hi") ? <AdsterraNative /> : null}
     </>
   );
 }

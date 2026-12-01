@@ -103,14 +103,16 @@ assert.ok(pdfWorker.includes('case "deletePages":'), "Delete Pages browser proce
 const consent = read("../components/CookieConsent.tsx");
 const nativeAds = read("../app/components/AdsterraNative.tsx");
 const rootLayout = read("../app/layout.tsx");
-assert.ok(consent.includes("if (consentRequired !== false) return null;") && consent.includes('src="https://bauval.org/14/38ed7250c45fe280d3bdcf13969b4498"'), "Global advertising script must load only where opt-in consent is not required");
-assert.ok(!consent.includes("CookieSettingsLink") && !consent.includes("revokingAdvertising"), "Cookie popup and settings UI must remain removed");
+assert.ok(consent.includes("const loadAds = consentRequired === false || (consentRequired === true && choice === \"accepted\");") && consent.includes('src="https://bauval.org/14/38ed7250c45fe280d3bdcf13969b4498"'), "Global advertising script must load by default only where opt-in consent is not required, or after explicit opt-in");
+assert.ok(consent.includes("Privacy &amp; ad settings") && consent.includes("Allow advertising") && consent.includes("Reject advertising"), "Consent must remain non-blocking with accessible optional privacy settings");
 assert.ok(nativeAds.includes('useAdvertisingConsent') && nativeAds.includes('if (!allowed) return null;'), "Native ad placements must remain absent until the shared advertising consent hook allows them");
 assert.ok(!rootLayout.includes("bauval.org/14/38ed7250c45fe280d3bdcf13969b4498"), "Root layout must not load advertising scripts unconditionally");
 assert.ok(!rootLayout.includes('import AdsterraNative from "./components/AdsterraNative"') && !rootLayout.includes("<AdsterraNative />"), "Ads must use page-specific placements rather than a global root slot");
 assert.ok(utilities.includes('import AdsterraNative from "../app/components/AdsterraNative"') && (utilities.match(/<AdsterraNative \/>/g) || []).length >= 4, "Tool pages and directory must retain their individual native ad placements");
-assert.ok(!utilities.includes("AdsterraSkyscraper"), "Skyscraper/banner ads must be restricted to blog pages");
-assert.ok(read("../app/blog/page.tsx").includes("<AdsterraNative />") && read("../app/blog/page.tsx").includes("<AdsterraSkyscraper />"), "Blog listing must retain its distinct native and skyscraper placements");
-assert.ok(read("../app/blog/[slug]/page.tsx").includes("<AdsterraNative />") && read("../app/blog/[slug]/page.tsx").includes("<AdsterraSkyscraper />"), "Blog articles must retain their distinct native and skyscraper placements");
+assert.ok(utilities.includes('import AdsterraSkyscraper from "../app/components/AdsterraSkyscraper"') && utilities.includes("<AdsterraSkyscraper />"), "Catalog tool pages must include the responsive banner placement");
+assert.ok(niroj.includes("AdsterraSkyscraper") && niroj.includes("<AdsterraSkyscraper />"), "Shared PDF tool pages must include the responsive banner placement");
+assert.ok(pdfora.includes("AdsterraSkyscraper") && pdfora.includes("<AdsterraSkyscraper />"), "Shared PDF tool pages must include the responsive banner placement");
+assert.ok(read("../app/blog/page.tsx").includes("<AdsterraNative />") && read("../app/blog/page.tsx").includes("<AdsterraSkyscraper />"), "Blog listing must retain its distinct native and banner placements");
+assert.ok(read("../app/blog/[slug]/page.tsx").includes("<AdsterraNative />") && read("../app/blog/[slug]/page.tsx").includes("<AdsterraSkyscraper />"), "Blog articles must retain their distinct native and banner placements");
 
 console.log("Tool UI regression checks passed: image upload copy, validation, object URL lifecycle and homepage guidance.");

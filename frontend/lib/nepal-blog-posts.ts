@@ -142,7 +142,7 @@ export const nepalBlogPosts: BlogPost[] = [
     sources: [{ label: "Nepal Panchanga Nirnayak Development Committee", url: "https://www.npns.gov.np/" }, { label: "Ministry of Home Affairs: Government and public holidays in 2083", url: "https://moha.gov.np/en/page/government-and-public-holidays-in-2083" }]
   },
   {
-    slug: "neb-gpa-calculator-nepal-guide", title: "NEB GPA Calculator Nepal: Credit Hours and Grade Points Explained",
+    slug: "neb-gpa-calculator-nepal-guide", title: "NEB GPA Calculator Nepal: Credit Hours & Grade Points",
     description: "Understand the credit-weighted GPA formula and calculate an estimated NEB GPA from subject grade points.", keyword: "NEB GPA calculator Nepal", updated: "2026-11-01", readTime: "5 min read",
     intro: "Students often need to calculate an estimated GPA from subject grades and credit hours. The weighted formula matters because subjects may not all carry the same credit hours.",
     sections: [

@@ -16,28 +16,28 @@ import {
 type Props = { params: Promise<{ locale: string }> };
 
 const nepaliMetadata: Metadata = {
-  title: "नेपाली अनलाइन टुलहरूको सूची | PDora",
+  title: "नेपाली अनलाइन टुलहरूको सूची | Pdora",
   description: "PDF, नेपाली मिति, लेखन, गणना, वित्त, नेपालका उपयोगिता र करियरसम्बन्धी नेपाली इन्टरफेस भएका उपकरणहरू एउटै सूचीमा खोज्नुहोस्।",
   alternates: { canonical: "https://pdora.tech/ne/tools", languages: hreflangMap("/tools") },
   robots: { index: true, follow: true },
   openGraph: {
     type: "website",
     url: "https://pdora.tech/ne/tools",
-    siteName: "PDora",
-    title: "नेपाली अनलाइन टुलहरूको सूची | PDora",
+    siteName: "Pdora",
+    title: "नेपाली अनलाइन टुलहरूको सूची | Pdora",
     description: "PDF, नेपाली मिति, लेखन, गणना, वित्त, नेपालका उपयोगिता र करियरसम्बन्धी नेपाली इन्टरफेस भएका उपकरणहरू एउटै सूचीमा खोज्नुहोस्।",
     locale: "ne_NP",
   },
   twitter: {
     card: "summary",
-    title: "नेपाली अनलाइन टुलहरूको सूची | PDora",
+    title: "नेपाली अनलाइन टुलहरूको सूची | Pdora",
     description: "PDF, नेपाली मिति, लेखन, गणना, वित्त, नेपालका उपयोगिता र करियरसम्बन्धी नेपाली इन्टरफेस भएका उपकरणहरू एउटै सूचीमा खोज्नुहोस्।",
   },
 };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
-  if (locale === "hi") return buildLocaleMetadata({ locale: "hi", path: "/tools", title: "हिंदी ऑनलाइन टूल और कैलकुलेटर | PDora", description: "हिंदी में गणित, वित्त, तारीख, टेक्स्ट, डेवलपर और नेपाल उपयोगिता टूल इस्तेमाल करें।" });
+  if (locale === "hi") return buildLocaleMetadata({ locale: "hi", path: "/tools", title: "हिंदी ऑनलाइन टूल और कैलकुलेटर | Pdora", description: "हिंदी में गणित, वित्त, तारीख, टेक्स्ट, डेवलपर और नेपाल उपयोगिता टूल इस्तेमाल करें।" });
   return nepaliMetadata;
 }
 
@@ -89,7 +89,7 @@ export default async function NepaliToolsDirectory({ params }: Props) {
   if (locale !== "ne") notFound();
   return <main lang="ne" className="mx-auto min-h-screen max-w-6xl px-4 py-10 sm:px-6">
     <header className="mb-10">
-      <p className="text-sm font-bold text-teal-700">PDora · नेपाली टुल संग्रह</p>
+      <p className="text-sm font-bold text-teal-700">Pdora · नेपाली टुल संग्रह</p>
       <h1 className="mt-2 text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">नेपालीमा उपलब्ध अनलाइन उपकरणहरू</h1>
       <p className="mt-4 max-w-3xl text-sm leading-7 text-slate-600">PDF व्यवस्थापन, नेपालका दैनिक उपयोगिता, गणना, लेखन, मिति, वित्त र करियरसम्बन्धी उपकरणहरू यहाँबाट खोल्नुहोस्। हरेक उपकरणको नतिजा प्रयोग गर्नुअघि विवरण जाँच्नुहोस्; वित्तीय तथा शैक्षिक हिसाब अनुमानका लागि हुन्।</p>
     </header>

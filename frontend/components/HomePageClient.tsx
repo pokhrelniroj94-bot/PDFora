@@ -15,34 +15,34 @@ const categories = ["All", ...Array.from(new Set(["PDF", ...allTools.map((tool) 
 
 const faqs = [
   {
-    question: "Is PDora free to use?",
+    question: "Is Pdora free to use?",
     answer:
-      "PDora currently provides its available PDF tools without requiring a subscription. Availability and features may change as the platform develops.",
+      "Pdora currently provides its available PDF tools without requiring a subscription. Availability and features may change as the platform develops.",
   },
   {
     question: "Do I need to install software?",
     answer:
-      "No. PDora is designed to work directly in a modern web browser on desktop computers, tablets and mobile devices.",
+      "No. Pdora is designed to work directly in a modern web browser on desktop computers, tablets and mobile devices.",
   },
   {
-    question: "What kinds of tools does PDora offer?",
+    question: "What kinds of tools does Pdora offer?",
     answer:
-      "PDora brings together PDF editing and conversion, finance and math calculators, text utilities, developer helpers, image tools, SEO checks, career tools and Nepal-focused utilities. OCR is not enabled on the current server yet.",
+      "Pdora brings together PDF editing and conversion, finance and math calculators, text utilities, developer helpers, image tools, SEO checks, career tools and Nepal-focused utilities. OCR is not enabled on the current server yet.",
   },
   {
     question: "How are my files processed?",
     answer:
-      "Processing depends on the tool and selected options. Tools marked as browser-based process files on your device without uploading them to PDora. Other tools or unsupported formats may use the PDora processing service. Check the notice on each tool before selecting a file.",
+      "Processing depends on the tool and selected options. Tools marked as browser-based process files on your device without uploading them to Pdora. Other tools or unsupported formats may use the Pdora processing service. Check the notice on each tool before selecting a file.",
   },
   {
     question: "Are my uploaded files stored permanently?",
     answer:
-      "PDora is designed to process uploaded files temporarily rather than maintain a permanent personal file library. Please review our Privacy Policy for more information.",
+      "Pdora is designed to process uploaded files temporarily rather than maintain a permanent personal file library. Please review our Privacy Policy for more information.",
   },
   {
-    question: "Can I use PDora on my phone?",
+    question: "Can I use Pdora on my phone?",
     answer:
-      "Yes. PDora is designed with a responsive interface so you can use its available tools from phones, tablets and desktop browsers.",
+      "Yes. Pdora is designed with a responsive interface so you can use its available tools from phones, tablets and desktop browsers.",
   },
 ];
 
@@ -186,7 +186,7 @@ export default function HomePageClient() {
           <Link
             href="/"
             className="flex min-w-0 shrink items-center gap-1.5 sm:gap-2"
-            aria-label="PDora home"
+            aria-label="Pdora home"
           >
             <BrandMark size={38} />
             <span className="whitespace-nowrap text-[20px] font-black tracking-tight sm:text-[22px]">
@@ -232,7 +232,7 @@ export default function HomePageClient() {
             <div className="mt-8 w-full min-w-0 max-w-[58ch] rounded-2xl border border-white/15 bg-white/[0.08] p-2 shadow-2xl shadow-black/20 backdrop-blur-xl focus-within:border-teal-300/60 md:mt-10">
               <div className="flex items-center gap-3">
                 <span className="pl-3 text-xl text-teal-200" aria-hidden="true">⌕</span>
-                <input value={query} onChange={(event) => { setQuery(event.target.value); setCategory("All"); setVisibleCount(12); }} placeholder="What do you need to do?  e.g. merge PDF, compress image…" className="min-w-0 flex-1 bg-transparent py-3 text-sm text-white outline-none placeholder:text-slate-400" aria-label="Search PDora tools" />
+                <input value={query} onChange={(event) => { setQuery(event.target.value); setCategory("All"); setVisibleCount(12); }} placeholder="What do you need to do?  e.g. merge PDF, compress image…" className="min-w-0 flex-1 bg-transparent py-3 text-sm text-white outline-none placeholder:text-slate-400" aria-label="Search Pdora tools" />
                 {query && <button type="button" onClick={() => { setQuery(""); setCategory("All"); setVisibleCount(12); }} className="rounded-xl px-3 py-2 text-xs font-bold text-slate-300 hover:bg-white/10">Clear</button>}
               </div>
             </div>
@@ -247,7 +247,7 @@ export default function HomePageClient() {
             <div aria-hidden="true" className="absolute -inset-5 rounded-[2.5rem] bg-gradient-to-br from-teal-300/20 via-transparent to-cyan-400/10 blur-2xl" />
             <div className="relative overflow-hidden rounded-[2rem] border border-white/15 bg-gradient-to-br from-[#153735] to-[#0c2525] p-4 shadow-[0_35px_100px_rgba(0,0,0,.38)] sm:p-6">
               <div className="flex items-center justify-between border-b border-white/10 pb-4">
-                <div><p className="text-[10px] font-bold uppercase tracking-[.2em] text-teal-200">PDora workspace</p><p className="mt-1 text-sm font-bold text-white">Choose your next task</p></div>
+                <div><p className="text-[10px] font-bold uppercase tracking-[.2em] text-teal-200">Pdora workspace</p><p className="mt-1 text-sm font-bold text-white">Choose your next task</p></div>
                 <span className="rounded-xl border border-emerald-200/20 bg-emerald-300/10 px-3 py-1.5 text-[10px] font-bold text-emerald-200">ALL IN ONE</span>
               </div>
               <div className="mt-4 grid grid-cols-2 gap-3">
@@ -304,7 +304,7 @@ export default function HomePageClient() {
       >
         <div className="mb-6">
           <p className="text-xs font-black uppercase tracking-widest text-orange-600">
-            PDora all-in-one toolbox
+            Pdora all-in-one toolbox
           </p>
 
           <h2
@@ -419,7 +419,7 @@ export default function HomePageClient() {
         <div className="mx-auto max-w-6xl">
           <div className="text-center">
             <p className="text-xs font-black uppercase tracking-widest text-orange-600">
-              Why PDora
+              Why Pdora
             </p>
 
             <h2 className="mt-2 text-2xl font-black sm:text-3xl">
@@ -427,7 +427,7 @@ export default function HomePageClient() {
             </h2>
 
             <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-slate-500">
-              PDora focuses on making everyday PDF tasks easier to access
+              Pdora focuses on making everyday PDF tasks easier to access
               without requiring desktop software installation.
             </p>
           </div>
@@ -442,7 +442,7 @@ export default function HomePageClient() {
             <InfoCard
               icon="📱"
               title="Works across devices"
-              description="Use PDora from modern desktop, tablet and mobile browsers with a responsive interface."
+              description="Use Pdora from modern desktop, tablet and mobile browsers with a responsive interface."
             />
 
             <InfoCard
@@ -470,7 +470,7 @@ export default function HomePageClient() {
           <StepCard
             number="01"
             title="Choose a tool"
-            description="Select the PDF operation you need from the PDora toolbox."
+            description="Select the PDF operation you need from the Pdora toolbox."
           />
 
           <StepCard
@@ -526,7 +526,7 @@ export default function HomePageClient() {
           </h2>
 
           <p className="mt-3 text-sm text-slate-500">
-            Answers to common questions about using PDora.
+            Answers to common questions about using Pdora.
           </p>
         </div>
 
@@ -576,8 +576,8 @@ export default function HomePageClient() {
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <InfoLink
               href="/about"
-              title="About PDora"
-              description="Learn more about PDora and its purpose."
+              title="About Pdora"
+              description="Learn more about Pdora and its purpose."
             />
 
             <InfoLink
@@ -595,7 +595,7 @@ export default function HomePageClient() {
             <InfoLink
               href="/terms"
               title="Terms of Service"
-              description="Read the terms that apply when using PDora."
+              description="Read the terms that apply when using Pdora."
             />
           </div>
         </div>
@@ -610,7 +610,7 @@ export default function HomePageClient() {
               <Link
                 href="/"
                 className="flex items-center gap-2"
-                aria-label="PDora home"
+                aria-label="Pdora home"
               >
                 <BrandMark size={38} />
                 <span className="text-xl font-black"><span className="text-white">PD</span><span className="text-teal-300">ora</span></span>
@@ -673,7 +673,7 @@ export default function HomePageClient() {
             {/* COMPANY */}
             <div>
               <h3 className="text-sm font-black">
-                PDora
+                Pdora
               </h3>
 
               <div className="mt-4 flex flex-col gap-3 text-sm text-slate-400">
@@ -702,11 +702,11 @@ export default function HomePageClient() {
             {/* ABOUT */}
             <div>
               <h3 className="text-sm font-black">
-                About PDora
+                About Pdora
               </h3>
 
               <p className="mt-4 text-sm leading-6 text-slate-400">
-                PDora is an all-in-one online utility platform. We are expanding from PDF tools into image, text, calculator, developer and productivity tools.
+                Pdora is an all-in-one online utility platform. We are expanding from PDF tools into image, text, calculator, developer and productivity tools.
               </p>
 
               <Link
@@ -720,7 +720,7 @@ export default function HomePageClient() {
 
           <div className="mt-10 flex flex-col gap-3 border-t border-slate-800 pt-6 text-center text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:text-left">
             <p>
-              © 2026 PDora. All rights reserved.
+              © 2026 Pdora. All rights reserved.
             </p>
 
             <p>

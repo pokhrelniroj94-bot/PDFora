@@ -1,8 +1,8 @@
-# PDora — Free Online PDF Tools & Utilities
+# Pdora — Free Online PDF Tools & Utilities
 
-**Try PDora:** https://pdora.tech/
+**Try Pdora:** https://pdora.tech/
 
-PDora is a free web-based toolkit for common PDF tasks and everyday utilities. Open a tool in your browser, add your input, and use the result without installing desktop software.
+Pdora is a free web-based toolkit for common PDF tasks and everyday utilities. Open a tool in your browser, add your input, and use the result without installing desktop software.
 
 ## What you can do
 
@@ -15,19 +15,19 @@ The current directory includes **49 PDF tool routes and **120 catalog tools**, w
 
 ## Useful links
 
-- [Open PDora](https://pdora.tech/)
+- [Open Pdora](https://pdora.tech/)
 - [Browse all tools](https://pdora.tech/tools)
 - [Merge PDF](https://pdora.tech/merge-pdf)
 - [Rotate PDF](https://pdora.tech/rotate-pdf)
 - [PDF to Excel](https://pdora.tech/pdf-to-excel)
 - [Privacy policy](https://pdora.tech/privacy)
 - [Terms of use](https://pdora.tech/terms)
-- [About PDora](https://pdora.tech/about)
+- [About Pdora](https://pdora.tech/about)
 
 ## Privacy note
 
-Some document workflows send files to the PDora processing service to complete the requested operation. Review the [Privacy Policy](https://pdora.tech/privacy) before uploading sensitive or confidential documents.
+Some document workflows send files to the Pdora processing service to complete the requested operation. Review the [Privacy Policy](https://pdora.tech/privacy) before uploading sensitive or confidential documents.
 
 ## Project
 
-The website frontend is built with Next.js and React, with a Python service handling supported document-processing operations. This repository contains the PDora application source. Feedback and bug reports are welcome through GitHub Issues.
+The website frontend is built with Next.js and React, with a Python service handling supported document-processing operations. This repository contains the Pdora application source. Feedback and bug reports are welcome through GitHub Issues.

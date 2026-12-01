@@ -122,8 +122,8 @@ export default async function LocalizedBlogArticle({ params }: Props) {
     dateModified: `${post.updated}T00:00:00+05:45`,
     inLanguage: localeInfo[locale].htmlLang,
     mainEntityOfPage: articleUrl,
-    author: { "@type": "Organization", name: "PDora Editorial Team", url: `${baseUrl}${root}/about` },
-    publisher: { "@type": "Organization", name: "PDora", url: baseUrl },
+    author: { "@type": "Organization", name: "Pdora Editorial Team", url: `${baseUrl}${root}/about` },
+    publisher: { "@type": "Organization", name: "Pdora", url: baseUrl },
   };
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -144,7 +144,7 @@ export default async function LocalizedBlogArticle({ params }: Props) {
           <span aria-current="page" className="text-slate-700">{post.title}</span>
         </nav>
         <header className="mt-8 rounded-3xl border border-slate-200 bg-white p-6 sm:p-9">
-          <p className="text-xs font-black uppercase tracking-[0.18em] text-teal-700">PDora · {post.readTime}</p>
+          <p className="text-xs font-black uppercase tracking-[0.18em] text-teal-700">Pdora · {post.readTime}</p>
           <h1 className="mt-4 text-3xl font-black leading-tight tracking-tight text-slate-950 sm:text-4xl">{post.title}</h1>
           <p className="mt-5 text-base leading-8 text-slate-600">{post.intro}</p>
           {/* Nepali pages retain locale="ne"; every other published QR guide uses its own locale. */}

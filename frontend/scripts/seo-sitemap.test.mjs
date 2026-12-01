@@ -36,13 +36,13 @@ const pdfToolSeoCoreSource = read("lib/i18n/pdf-tool-seo-core.ts");
 const nepaliToolsDirectorySource = read("app/[locale]/tools/page.tsx");
 const nepaliNepseSource = read("app/ne/nepse-technical-analysis/page.tsx");
 const englishToolPageSource = read("app/tools/[slug]/page.tsx");
-assert.ok(englishToolPageSource.includes('title: "SEO Title Checker – Meta Title & Google Preview | PDora"'), "The meta-title utility must lead with the observed SEO Title Checker query");
-assert.ok(homepageSource.includes('title: "Free Online PDF, Finance & Text Tools | PDora"'), "Homepage metadata must describe PDora as a multi-category tools platform");
-assert.equal(homepageSource.split("Free Online PDF, Finance & Text Tools | PDora").length - 1, 3, "Homepage, Open Graph and Twitter titles must share the multi-category positioning");
-assert.ok(!homepageSource.includes("Free Online PDF Tools – Merge, Split & Compress | PDora"), "Legacy PDF-only social titles must be removed");
+assert.ok(englishToolPageSource.includes('title: "SEO Title Checker – Meta Title & Google Preview | Pdora"'), "The meta-title utility must lead with the observed SEO Title Checker query");
+assert.ok(homepageSource.includes('title: "Free Online PDF, Finance & Text Tools | Pdora"'), "Homepage metadata must describe Pdora as a multi-category tools platform");
+assert.equal(homepageSource.split("Free Online PDF, Finance & Text Tools | Pdora").length - 1, 3, "Homepage, Open Graph and Twitter titles must share the multi-category positioning");
+assert.ok(!homepageSource.includes("Free Online PDF Tools – Merge, Split & Compress | Pdora"), "Legacy PDF-only social titles must be removed");
 assert.ok(homepageSource.includes("Explore free online PDF, finance, math, text, developer, image, SEO and Nepal tools."), "Homepage description must identify the wider tool categories");
 assert.ok(englishToolPageSource.includes('description: "Check a meta description character count and preview its Google snippet.'), "The meta-description utility snippet must explicitly match its primary query");
-assert.ok(englishToolPageSource.includes('title: "Free Tip Calculator – 15%, 18%, 20% & Bill Split | PDora"'), "The tip calculator snippet must lead with the first-page query and clarify free use");
+assert.ok(englishToolPageSource.includes('title: "Free Tip Calculator – 15%, 18%, 20% & Bill Split | Pdora"'), "The tip calculator snippet must lead with the first-page query and clarify free use");
 assert.ok(englishEditorialBlogSource.includes('title: "How to Calculate a Tip: 15%, 18%, 20% + Quick Math"'), "The tip guide title must match the 1,021-impression Search Console query");
 assert.ok(englishEditorialBlogSource.includes('description: "Use the tip formula, quick mental-math shortcuts and 15%, 18% or 20% examples.'), "The tip guide description must lead with the actual calculator benefit");
 assert.ok(englishEditorialBlogSource.includes('heading: "How to calculate tip: formula and worked examples"'), "The tip guide must answer the primary query in its first instructional section");
@@ -183,7 +183,7 @@ assert.ok(!read("app/[locale]/tools/page.tsx").includes("nepali-janma-kundali") 
 
 assert.match(robotsSource, /disallow:\s*\["\/api\/"\]/, "API endpoints should stay excluded from crawling");
 assert.match(layoutSource, /inLanguage:\s*htmlLang/, "Structured data must reflect the server-rendered page language");
-assert.match(layoutSource, /title:\s*\{\s*default:[^,]+,\s*template:\s*"%s"\s*\}/, "Page titles must not append a second PDora brand suffix");
+assert.match(layoutSource, /title:\s*\{\s*default:[^,]+,\s*template:\s*"%s"\s*\}/, "Page titles must not append a second Pdora brand suffix");
 assert.ok((read("app/tools/page.tsx").match(/description:\s*"([^"]+)"/)?.[1]?.length ?? 999) <= 160, "Tool directory meta description must stay within 160 characters");
 assert.ok(layoutSource.includes('publisher: { "@id": \`${PRODUCTION_ORIGIN}/#organization\` }') || layoutSource.includes('publisher: { "@id": "https://pdora.tech/#organization" }'), "WebSite structured data should reference the canonical publisher entity");
 assert.doesNotMatch(layoutSource, /SoftwareApplication/, "SoftwareApplication schema must not be injected into unrelated blog, legal and utility pages");

@@ -4,10 +4,10 @@ import { hreflangMap } from "../../lib/i18n/routing";
 const localizedAlternates = hreflangMap("/terms");
 
 export const metadata: Metadata = {
-  title: "Terms of Service | PDora Online Tools",
-  description: "Read the terms for using PDora online PDF, document, calculator and other browser-based tools, including user responsibilities and service limitations.",
+  title: "Terms of Service | Pdora Online Tools",
+  description: "Read the terms for using Pdora online PDF, document, calculator and other browser-based tools, including user responsibilities and service limitations.",
   alternates: { canonical: "https://pdora.tech/terms", ...(localizedAlternates ? { languages: localizedAlternates } : {}) },
-  openGraph: { type: "website", url: "https://pdora.tech/terms", siteName: "PDora", title: "PDora Terms of Service", description: "Terms for using PDora online tools, including user responsibilities and service limitations." },
+  openGraph: { type: "website", url: "https://pdora.tech/terms", siteName: "Pdora", title: "Pdora Terms of Service", description: "Terms for using Pdora online tools, including user responsibilities and service limitations." },
 };
 
 export default function TermsPage() {
@@ -15,18 +15,18 @@ export default function TermsPage() {
     <main className="min-h-screen bg-white px-6 py-12 text-gray-900">
       <article className="mx-auto max-w-4xl">
         <header className="mb-10 border-b border-gray-200 pb-8">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-violet-700">PDora policies</p>
+          <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-violet-700">Pdora policies</p>
           <h1 className="mb-4 text-4xl font-bold tracking-tight">Terms of Service</h1>
           <p className="text-sm text-gray-600">Last updated: November 14, 2026</p>
           <p className="mt-5 leading-7 text-gray-700">
-            These Terms explain the conditions for accessing and using PDora. By using the website, you agree to these Terms. If you do not agree, please stop using the service.
+            These Terms explain the conditions for accessing and using Pdora. By using the website, you agree to these Terms. If you do not agree, please stop using the service.
           </p>
         </header>
 
         <div className="space-y-8 leading-7 text-gray-700">
           <section>
             <h2 className="mb-2 text-2xl font-semibold text-gray-900">1. About the service</h2>
-            <p>PDora provides online tools for working with PDF and other files, along with calculators, writing utilities and information features. Available tools and functions may change as the website is maintained and improved. Some features may depend on third-party providers, browser support or service availability.</p>
+            <p>Pdora provides online tools for working with PDF and other files, along with calculators, writing utilities and information features. Available tools and functions may change as the website is maintained and improved. Some features may depend on third-party providers, browser support or service availability.</p>
           </section>
 
           <section>
@@ -37,7 +37,7 @@ export default function TermsPage() {
 
           <section>
             <h2 className="mb-2 text-2xl font-semibold text-gray-900">3. Acceptable use</h2>
-            <p>You must not use PDora to carry out unlawful, fraudulent, abusive or harmful activity. You must not attempt to disrupt the website, bypass reasonable usage limits, upload malicious code, probe or attack systems without authorization, interfere with other users, or access data or services that you are not authorized to access.</p>
+            <p>You must not use Pdora to carry out unlawful, fraudulent, abusive or harmful activity. You must not attempt to disrupt the website, bypass reasonable usage limits, upload malicious code, probe or attack systems without authorization, interfere with other users, or access data or services that you are not authorized to access.</p>
           </section>
 
           <section>
@@ -54,27 +54,27 @@ export default function TermsPage() {
 
           <section>
             <h2 className="mb-2 text-2xl font-semibold text-gray-900">6. Availability and changes</h2>
-            <p>PDora is provided on an “as available” basis. We do not promise uninterrupted access, error-free operation, a particular processing speed, or permanent availability of any tool. We may update, suspend or discontinue a feature when reasonably necessary for maintenance, security, legal compliance or product changes.</p>
+            <p>Pdora is provided on an “as available” basis. We do not promise uninterrupted access, error-free operation, a particular processing speed, or permanent availability of any tool. We may update, suspend or discontinue a feature when reasonably necessary for maintenance, security, legal compliance or product changes.</p>
           </section>
 
           <section>
             <h2 className="mb-2 text-2xl font-semibold text-gray-900">7. Intellectual property</h2>
-            <p>The PDora website, branding, software, design and original website content are protected by applicable intellectual property laws. These Terms do not transfer ownership of those materials to you. You retain responsibility for and any rights you hold in content you submit, subject to the permissions needed to process it and provide the requested output.</p>
+            <p>The Pdora website, branding, software, design and original website content are protected by applicable intellectual property laws. These Terms do not transfer ownership of those materials to you. You retain responsibility for and any rights you hold in content you submit, subject to the permissions needed to process it and provide the requested output.</p>
           </section>
 
           <section>
             <h2 className="mb-2 text-2xl font-semibold text-gray-900">8. Third-party services and links</h2>
-            <p>The website may rely on third-party hosting, infrastructure, analytics, advertising, AI providers or external websites. Those services are operated by their respective providers and may have separate terms and privacy policies. PDora does not control third-party websites or guarantee their content, availability or practices.</p>
+            <p>The website may rely on third-party hosting, infrastructure, analytics, advertising, AI providers or external websites. Those services are operated by their respective providers and may have separate terms and privacy policies. Pdora does not control third-party websites or guarantee their content, availability or practices.</p>
           </section>
 
           <section>
             <h2 className="mb-2 text-2xl font-semibold text-gray-900">9. Disclaimers and limitation of liability</h2>
-            <p>To the extent permitted by applicable law, PDora is provided without warranties that every output will be accurate, complete, compatible or fit for a particular purpose. To the extent permitted by law, PDora and its operators are not liable for indirect or consequential loss, loss of data, loss of profit, or damage arising from use of or inability to use the service, including reliance on a processed or generated output. Nothing in these Terms excludes a right or liability that cannot lawfully be excluded.</p>
+            <p>To the extent permitted by applicable law, Pdora is provided without warranties that every output will be accurate, complete, compatible or fit for a particular purpose. To the extent permitted by law, Pdora and its operators are not liable for indirect or consequential loss, loss of data, loss of profit, or damage arising from use of or inability to use the service, including reliance on a processed or generated output. Nothing in these Terms excludes a right or liability that cannot lawfully be excluded.</p>
           </section>
 
           <section>
             <h2 className="mb-2 text-2xl font-semibold text-gray-900">10. Changes to these Terms</h2>
-            <p>We may revise these Terms to reflect changes to the website, services or applicable requirements. The updated version and its revision date will be posted on this page. Your continued use of PDora after revised Terms are published means you accept the revised Terms, to the extent permitted by law.</p>
+            <p>We may revise these Terms to reflect changes to the website, services or applicable requirements. The updated version and its revision date will be posted on this page. Your continued use of Pdora after revised Terms are published means you accept the revised Terms, to the extent permitted by law.</p>
           </section>
 
           <section>

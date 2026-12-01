@@ -24,9 +24,9 @@ export default function Page() {
             </h1>
 
             <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
-              Convert PDF pages into JPG images online with PDora. Turn your
+              Convert PDF pages into JPG images online with Pdora. Turn your
               PDF documents into JPG images online. The selected PDF is sent to
-              PDora&apos;s processing service for conversion; processing does
+              Pdora&apos;s processing service for conversion; processing does
               not run locally in your browser.
             </p>
           </div>
@@ -39,7 +39,7 @@ export default function Page() {
               title="PDF to JPG"
               description="Convert PDF pages into JPG images for easy sharing and viewing."
               multiple={false}
-              downloadName="PDora-JPG.zip"
+              downloadName="Pdora-JPG.zip"
             />
           </div>
         </div>
@@ -73,7 +73,7 @@ export default function Page() {
               </h2>
 
               <p className="mt-2 text-sm leading-6 text-slate-600">
-                Select your PDF and start conversion through the PDora processing
+                Select your PDF and start conversion through the Pdora processing
                 service. Review the privacy notice before uploading.
               </p>
             </div>
@@ -133,7 +133,7 @@ export default function Page() {
               </h3>
 
               <p className="mt-2 text-sm leading-6 text-slate-600">
-                Start the PDF to JPG conversion using the PDora tool.
+                Start the PDF to JPG conversion using the Pdora tool.
               </p>
             </div>
 
@@ -159,20 +159,20 @@ export default function Page() {
       <section className="bg-white px-4 py-14 sm:px-6">
         <div className="mx-auto max-w-4xl">
           <h2 className="text-2xl font-black">
-            Convert PDF to JPG online with PDora
+            Convert PDF to JPG online with Pdora
           </h2>
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
-            PDora provides a simple online PDF to JPG converter for turning
+            Pdora provides a simple online PDF to JPG converter for turning
             PDF pages into JPG images. JPG files can be convenient for
             previews, sharing, presentations and viewing documents on
             different devices.
           </p>
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
-            Instead of installing desktop software, you can open the PDora PDF to
+            Instead of installing desktop software, you can open the Pdora PDF to
             JPG tool in a modern web browser. The selected PDF is processed by
-            PDora&apos;s service; review the privacy notice before uploading.
+            Pdora&apos;s service; review the privacy notice before uploading.
             Download the resulting images when conversion is complete.
           </p>
 
@@ -187,11 +187,11 @@ export default function Page() {
           </p>
 
           <h2 className="mt-10 text-2xl font-black">
-            Is PDora PDF to JPG free?
+            Is Pdora PDF to JPG free?
           </h2>
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
-            PDora currently provides its available PDF tools without
+            Pdora currently provides its available PDF tools without
             requiring a subscription. You can use the PDF to JPG tool to
             process your document and download the resulting files.
           </p>

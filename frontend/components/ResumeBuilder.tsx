@@ -59,7 +59,7 @@ type ResumeBuilderProps = { locale?: "en" | "ne" };
 export default function ResumeBuilder({ locale = "en" }: ResumeBuilderProps) {
   const ne = locale === "ne";
   const copy = {
-    studio: ne ? "PDora करियर स्टुडियो" : "PDora Career Studio",
+    studio: ne ? "Pdora करियर स्टुडियो" : "Pdora Career Studio",
     title: ne ? "व्यावसायिक रिजुमे बिल्डर" : "Professional Resume Builder",
     description: ne ? "२० व्यावसायिक टेम्प्लेट, प्रत्यक्ष पूर्वावलोकन र A4 PDF निर्यातसहित तयार CV बनाउनुहोस्।" : "Build a polished, job-ready CV with 20 professional templates, live preview and print-ready A4 PDF export.",
     download: ne ? "CV PDF डाउनलोड गर्नुहोस् ↗" : "Download CV as PDF ↗",

@@ -503,7 +503,7 @@ export default function PDForaTool({
             icon={browserOnly ? "🛡️" : "🔒"}
             title={browserOnly ? (locale === "ne" ? "ब्राउजरमै सुरक्षित" : locale === "hi" ? "ब्राउज़र में ही सुरक्षित" : "Local processing") : ui.private}
             description={browserOnly
-              ? (locale === "ne" ? "फाइलहरू तपाईंको डिभाइसको ब्राउजरमै प्रोसेस हुन्छन्; PDora सर्भरमा पठाइँदैनन्।" : locale === "hi" ? "फ़ाइलें आपके डिवाइस के ब्राउज़र में ही प्रोसेस होती हैं; PDora के सर्वर पर नहीं भेजी जातीं।" : "Files are processed in your device browser and are not sent to PDora's server.")
+              ? (locale === "ne" ? "फाइलहरू तपाईंको डिभाइसको ब्राउजरमै प्रोसेस हुन्छन्; Pdora सर्भरमा पठाइँदैनन्।" : locale === "hi" ? "फ़ाइलें आपके डिवाइस के ब्राउज़र में ही प्रोसेस होती हैं; Pdora के सर्वर पर नहीं भेजी जातीं।" : "Files are processed in your device browser and are not sent to Pdora's server.")
               : ui.privateDescription}
           />
 
@@ -517,13 +517,13 @@ export default function PDForaTool({
         <section className="pdfora-trust-panel mt-6 rounded-3xl border p-5 sm:p-7" aria-labelledby="pdfora-trust-title">
           <div className="flex flex-wrap items-center gap-2">
             <span className="pdfora-trust-icon" aria-hidden="true">🔐</span>
-            <p className="text-xs font-black uppercase tracking-[0.16em] text-teal-800">PDora गोपनीयता जानकारी</p>
+            <p className="text-xs font-black uppercase tracking-[0.16em] text-teal-800">Pdora गोपनीयता जानकारी</p>
           </div>
           <h2 id="pdfora-trust-title" className="mt-3 text-xl font-black tracking-tight sm:text-2xl">तपाईंको फाइल कसरी ह्यान्डल हुन्छ?</h2>
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
-            <div className="pdfora-trust-detail"><h3>फाइल कहाँ जान्छ?</h3><p>{browserOnly ? "यो टुलले PDF फाइल तपाईंको डिभाइसको ब्राउजरमै प्रक्रिया गर्छ। फाइल PDora को प्रोसेसिङ सर्भरमा अपलोड हुँदैन।" : "प्रक्रिया सुरु गर्दा फाइल अनुरोध पूरा गर्न PDora को प्रोसेसिङ सर्भरमा पठाइन्छ। यो टुल पूर्ण रूपमा तपाईंको ब्राउजरभित्र मात्र चल्दैन।"}</p></div>
+            <div className="pdfora-trust-detail"><h3>फाइल कहाँ जान्छ?</h3><p>{browserOnly ? "यो टुलले PDF फाइल तपाईंको डिभाइसको ब्राउजरमै प्रक्रिया गर्छ। फाइल Pdora को प्रोसेसिङ सर्भरमा अपलोड हुँदैन।" : "प्रक्रिया सुरु गर्दा फाइल अनुरोध पूरा गर्न Pdora को प्रोसेसिङ सर्भरमा पठाइन्छ। यो टुल पूर्ण रूपमा तपाईंको ब्राउजरभित्र मात्र चल्दैन।"}</p></div>
             <div className="pdfora-trust-detail"><h3>कहिले हटाइन्छ?</h3><p>{browserOnly ? "प्रक्रियाका बेला फाइल ब्राउजरको मेमोरीमा रहन्छ। पेज बन्द वा रिफ्रेस गर्दा उक्त मेमोरी डेटा हट्छ; डाउनलोड गरिएको नतिजा तपाईंको डिभाइसमा रहन्छ।" : "सामान्य अवस्थामा नतिजा पठाइसकेपछि अनुरोधका अस्थायी फाइलहरू सफा गरिन्छन्। अनुरोध बीचमै अवरुद्ध भए बाँकी फाइलहरू अर्को प्रोसेसिङ अनुरोधमा ६ घण्टाभन्दा पुराना भेटिएपछि सफा गरिन्छन्।"}</p></div>
-            <div className="pdfora-trust-detail"><h3>स्थायी फाइल इतिहास राखिन्छ?</h3><p>PDora मा प्रयोगकर्ताको स्थायी फाइल लाइब्रेरी वा अकाउन्टमा आधारित फाइल इतिहास छैन। डाउनलोड गरिएको नतिजा आफ्नै डिभाइसमा सुरक्षित राख्नुहोस्।</p></div>
+            <div className="pdfora-trust-detail"><h3>स्थायी फाइल इतिहास राखिन्छ?</h3><p>Pdora मा प्रयोगकर्ताको स्थायी फाइल लाइब्रेरी वा अकाउन्टमा आधारित फाइल इतिहास छैन। डाउनलोड गरिएको नतिजा आफ्नै डिभाइसमा सुरक्षित राख्नुहोस्।</p></div>
             <div className="pdfora-trust-detail"><h3>कस्तो फाइल अपलोड नगर्ने?</h3><p>{browserOnly ? "यो टुलले PDF फाइल सर्भरमा अपलोड गर्दैन। तैपनि संवेदनशील कागजात प्रयोग गर्दा आफ्नो डिभाइस सुरक्षित राख्नुहोस् र साझा डिभाइसमा फाइल नछोड्नुहोस्।" : "इन्टरनेटमार्फत होस्ट गरिएको सर्भरमा प्रोसेस गर्न नचाहने अत्यन्त संवेदनशील कागजात अपलोड नगर्नुहोस्। इन्टरनेट प्रसारण वा सर्भर प्रणालीलाई शतप्रतिशत जोखिमरहित भन्न सकिँदैन।"}</p></div>
           </div>
           <a className="pdfora-trust-link mt-5 inline-flex items-center gap-2 text-sm font-bold" href="/ne/privacy">विस्तृत गोपनीयता नीति पढ्नुहोस् <span aria-hidden="true">↗</span></a>
@@ -533,13 +533,13 @@ export default function PDForaTool({
         <section className="pdfora-trust-panel mt-6 rounded-3xl border p-5 sm:p-7" aria-labelledby="pdfora-trust-title">
           <div className="flex flex-wrap items-center gap-2">
             <span className="pdfora-trust-icon" aria-hidden="true">🔐</span>
-            <p className="text-xs font-black uppercase tracking-[0.16em] text-teal-800">PDora गोपनीयता जानकारी</p>
+            <p className="text-xs font-black uppercase tracking-[0.16em] text-teal-800">Pdora गोपनीयता जानकारी</p>
           </div>
           <h2 id="pdfora-trust-title" className="mt-3 text-xl font-black tracking-tight sm:text-2xl">आपकी फ़ाइल कैसे संभाली जाती है?</h2>
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
-            <div className="pdfora-trust-detail"><h3>फ़ाइल कहाँ जाती है?</h3><p>{browserOnly ? "यह टूल आपकी PDF को अपने डिवाइस के ब्राउज़र में ही प्रोसेस करता है। फ़ाइल PDora के प्रोसेसिंग सर्वर पर अपलोड नहीं होती।" : "प्रोसेसिंग शुरू करने पर आपका अनुरोध पूरा करने के लिए फ़ाइल PDora के प्रोसेसिंग सर्वर पर भेजी जाती है। यह टूल पूरी तरह आपके ब्राउज़र के भीतर नहीं चलता।"}</p></div>
+            <div className="pdfora-trust-detail"><h3>फ़ाइल कहाँ जाती है?</h3><p>{browserOnly ? "यह टूल आपकी PDF को अपने डिवाइस के ब्राउज़र में ही प्रोसेस करता है। फ़ाइल Pdora के प्रोसेसिंग सर्वर पर अपलोड नहीं होती।" : "प्रोसेसिंग शुरू करने पर आपका अनुरोध पूरा करने के लिए फ़ाइल Pdora के प्रोसेसिंग सर्वर पर भेजी जाती है। यह टूल पूरी तरह आपके ब्राउज़र के भीतर नहीं चलता।"}</p></div>
             <div className="pdfora-trust-detail"><h3>कब हटाई जाती है?</h3><p>{browserOnly ? "प्रोसेसिंग के दौरान फ़ाइल ब्राउज़र की मेमोरी में रहती है। पेज बंद या रीफ़्रेश करने पर वह मेमोरी डेटा हट जाता है; डाउनलोड किया गया नतीजा आपके डिवाइस पर रहता है।" : "सामान्य स्थिति में नतीजा भेजने के बाद अनुरोध की अस्थायी फ़ाइलें साफ़ कर दी जाती हैं। अनुरोध बीच में रुक जाए तो बची हुई फ़ाइलें अगले प्रोसेसिंग अनुरोध में 6 घंटे से पुरानी मिलने पर साफ़ की जाती हैं।"}</p></div>
-            <div className="pdfora-trust-detail"><h3>क्या स्थायी फ़ाइल इतिहास रखा जाता है?</h3><p>PDora में उपयोगकर्ता की स्थायी फ़ाइल लाइब्रेरी या खाते पर आधारित फ़ाइल इतिहास नहीं है। डाउनलोड किया गया नतीजा अपने ही डिवाइस पर सुरक्षित रखें।</p></div>
+            <div className="pdfora-trust-detail"><h3>क्या स्थायी फ़ाइल इतिहास रखा जाता है?</h3><p>Pdora में उपयोगकर्ता की स्थायी फ़ाइल लाइब्रेरी या खाते पर आधारित फ़ाइल इतिहास नहीं है। डाउनलोड किया गया नतीजा अपने ही डिवाइस पर सुरक्षित रखें।</p></div>
             <div className="pdfora-trust-detail"><h3>कौन-सी फ़ाइल अपलोड न करें?</h3><p>{browserOnly ? "यह टूल PDF फ़ाइलें सर्वर पर अपलोड नहीं करता। फिर भी संवेदनशील दस्तावेज़ों के साथ अपना डिवाइस सुरक्षित रखें और साझा डिवाइस पर फ़ाइलें न छोड़ें।" : "ऐसे बेहद संवेदनशील दस्तावेज़ अपलोड न करें जिन्हें आप इंटरनेट पर होस्ट किए गए सर्वर पर प्रोसेस करने में सहज नहीं हैं। इंटरनेट ट्रांसमिशन या सर्वर प्रणाली को पूरी तरह जोखिम-मुक्त नहीं कहा जा सकता।"}</p></div>
           </div>
           <a className="pdfora-trust-link mt-5 inline-flex items-center gap-2 text-sm font-bold" href="/privacy">पूरी गोपनीयता नीति (अंग्रेज़ी में) पढ़ें <span aria-hidden="true">↗</span></a>
@@ -549,13 +549,13 @@ export default function PDForaTool({
         <section className="pdfora-trust-panel mt-6 rounded-3xl border p-5 sm:p-7" aria-labelledby="pdfora-trust-title">
           <div className="flex flex-wrap items-center gap-2">
             <span className="pdfora-trust-icon" aria-hidden="true">🔐</span>
-            <p className="text-xs font-black uppercase tracking-[0.16em] text-teal-800">PDora privacy details</p>
+            <p className="text-xs font-black uppercase tracking-[0.16em] text-teal-800">Pdora privacy details</p>
           </div>
           <h2 id="pdfora-trust-title" className="mt-3 text-xl font-black tracking-tight sm:text-2xl">How your files are handled</h2>
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
-            <div className="pdfora-trust-detail"><h3>Where does my file go?</h3><p>{browserOnly ? "This tool processes your PDF locally in your device browser. Your file is not uploaded to PDora's processing server." : "When you start processing, your file is sent to the PDora processing server to complete your request. This tool does not run entirely inside your browser."}</p></div>
+            <div className="pdfora-trust-detail"><h3>Where does my file go?</h3><p>{browserOnly ? "This tool processes your PDF locally in your device browser. Your file is not uploaded to Pdora's processing server." : "When you start processing, your file is sent to the Pdora processing server to complete your request. This tool does not run entirely inside your browser."}</p></div>
             <div className="pdfora-trust-detail"><h3>When is it deleted?</h3><p>{browserOnly ? "Files remain in browser memory while processing. Closing or refreshing the page releases that in-memory data; the downloaded result remains on your device." : "Under normal operation, temporary request files are cleaned up after the result has been sent. If a request is interrupted, leftover files are cleaned when a later processing request finds them more than six hours old."}</p></div>
-            <div className="pdfora-trust-detail"><h3>Is a permanent file history kept?</h3><p>PDora does not provide a permanent user file library or account-based file history. Save your downloaded result on your own device.</p></div>
+            <div className="pdfora-trust-detail"><h3>Is a permanent file history kept?</h3><p>Pdora does not provide a permanent user file library or account-based file history. Save your downloaded result on your own device.</p></div>
             <div className="pdfora-trust-detail"><h3>What should I avoid uploading?</h3><p>{browserOnly ? "This tool does not upload your PDF files to a server. Still, protect your device and avoid leaving sensitive documents on shared devices." : "Do not upload highly sensitive documents that you are not comfortable processing on an internet-hosted server. No internet transmission or server system can be described as completely risk-free."}</p></div>
           </div>
           <a className="pdfora-trust-link mt-5 inline-flex items-center gap-2 text-sm font-bold" href="/privacy">Read the full Privacy Policy <span aria-hidden="true">↗</span></a>
@@ -592,7 +592,7 @@ export default function PDForaTool({
                 {ui.privacyQuestion}
               </h2>
               <p className="mt-2 text-sm leading-6 text-slate-600">
-                {browserOnly ? (locale === "ne" ? "यो टुलमा PDF फाइल तपाईंको ब्राउजरमै प्रक्रिया हुन्छ र PDora सर्भरमा पठाइँदैन। ब्राउजर मेमोरीमा रहेको डेटा पेज बन्द वा रिफ्रेस गर्दा हट्छ।" : locale === "hi" ? "इस टूल में PDF फ़ाइल आपके ब्राउज़र में ही प्रोसेस होती है और PDora के सर्वर पर नहीं भेजी जाती। ब्राउज़र की मेमोरी में रखा डेटा पेज बंद या रीफ़्रेश करने पर हट जाता है।" : "This tool processes PDF files locally in your browser; files are not sent to PDora's server. In-memory data is released when you close or refresh the page.") : ui.privacyAnswer}
+                {browserOnly ? (locale === "ne" ? "यो टुलमा PDF फाइल तपाईंको ब्राउजरमै प्रक्रिया हुन्छ र Pdora सर्भरमा पठाइँदैन। ब्राउजर मेमोरीमा रहेको डेटा पेज बन्द वा रिफ्रेस गर्दा हट्छ।" : locale === "hi" ? "इस टूल में PDF फ़ाइल आपके ब्राउज़र में ही प्रोसेस होती है और Pdora के सर्वर पर नहीं भेजी जाती। ब्राउज़र की मेमोरी में रखा डेटा पेज बंद या रीफ़्रेश करने पर हट जाता है।" : "This tool processes PDF files locally in your browser; files are not sent to Pdora's server. In-memory data is released when you close or refresh the page.") : ui.privacyAnswer}
               </p>
             </>
           )}

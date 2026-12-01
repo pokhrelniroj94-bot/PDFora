@@ -5,17 +5,17 @@ const videoUrl = "https://www.youtube.com/shorts/vFnTvA0TkpA";
 const videoThumbnail = "https://i.ytimg.com/vi/vFnTvA0TkpA/hqdefault.jpg";
 
 export const metadata: Metadata = {
-  title: "How to Use PDora | Quick Video Guide",
+  title: "How to Use Pdora | Quick Video Guide",
   description:
-    "Watch a short video walkthrough to learn how to use PDora's online PDF tools, upload documents, complete a task, and download your result.",
+    "Watch a short video walkthrough to learn how to use Pdora's online PDF tools, upload documents, complete a task, and download your result.",
   alternates: { canonical: canonicalUrl },
   openGraph: {
     type: "website",
     url: canonicalUrl,
-    siteName: "PDora",
-    title: "How to Use PDora",
+    siteName: "Pdora",
+    title: "How to Use Pdora",
     description:
-      "A short walkthrough showing how to use PDora online tools.",
+      "A short walkthrough showing how to use Pdora online tools.",
   },
   robots: { index: true, follow: true },
 };
@@ -26,23 +26,23 @@ export default function HowToUsePage() {
       <article className="mx-auto max-w-4xl">
         <header className="mb-8">
           <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-blue-700">
-            PDora help
+            Pdora help
           </p>
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
-            How to Use PDora
+            How to Use Pdora
           </h1>
           <p className="mt-3 max-w-2xl text-base leading-7 text-slate-600">
-            Watch this short video walkthrough to see PDora in action. You can
+            Watch this short video walkthrough to see Pdora in action. You can
             then follow the steps below to use the tool you need.
           </p>
         </header>
 
-        <section aria-label="PDora video walkthrough" className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-950 shadow-sm">
+        <section aria-label="Pdora video walkthrough" className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-950 shadow-sm">
           <a
             href={videoUrl}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Play the PDora walkthrough on YouTube"
+            aria-label="Play the Pdora walkthrough on YouTube"
             className="group relative block aspect-video w-full overflow-hidden"
           >
             <div
@@ -64,7 +64,7 @@ export default function HowToUsePage() {
         </p>
 
         <section className="mt-9 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
-          <h2 className="text-xl font-semibold">Use a PDora tool</h2>
+          <h2 className="text-xl font-semibold">Use a Pdora tool</h2>
           <ol className="mt-4 list-decimal space-y-3 pl-5 leading-7 text-slate-700">
             <li>
               <a href="/tools" className="font-semibold text-blue-700 underline underline-offset-2">
@@ -90,7 +90,7 @@ export default function HowToUsePage() {
         <p className="mt-8 text-center text-sm text-slate-600">
           Ready to get started?{" "}
           <a href="/tools" className="font-semibold text-blue-700 underline underline-offset-2">
-            Explore PDora tools
+            Explore Pdora tools
           </a>
           .
         </p>

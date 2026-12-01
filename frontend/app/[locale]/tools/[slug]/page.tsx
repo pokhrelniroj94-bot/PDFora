@@ -437,7 +437,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (request.status !== "ok") return localizedToolNotFoundMetadata;
   const metadata = buildLocalizedToolMetadata(request.locale, request.implementation.entry);
   if (request.locale === "hi" && hindiToolSeo[request.implementation.slug]) {
-    const title = `${hindiToolSeo[request.implementation.slug].title} | PDora`;
+    const title = `${hindiToolSeo[request.implementation.slug].title} | Pdora`;
     const description = fitLocaleDescription(hindiToolSeo[request.implementation.slug].description);
     return { ...metadata, title, description, openGraph: { ...metadata.openGraph, title, description }, twitter: { ...metadata.twitter, title, description } };
   }

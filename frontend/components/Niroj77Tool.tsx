@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import BrandMark from "./BrandMark";
+import AdsterraSkyscraper from "../app/components/AdsterraSkyscraper";
 import ToolViewAnalytics from "./ToolViewAnalytics";
 import { trackConsentAwareEvent } from "../lib/analytics-client";
 import ToolSEOContent from "./ToolSEOContent";
@@ -679,6 +680,7 @@ export default function NirojToolsTool({
         )}
       </section>
       {showSeoContent && <ToolSEOContent slug={currentSlug} locale={locale} />}
+      <AdsterraSkyscraper />
     </div>
   );
 }

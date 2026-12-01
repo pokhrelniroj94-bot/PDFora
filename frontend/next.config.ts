@@ -6,6 +6,14 @@ import { nepaliPdfRoutes } from "./lib/i18n/nepali-pdf-routes";
 const nextConfig: NextConfig = {
   async redirects() {
     return [
+      // Permanently move the former Vercel hostname to the branded domain.
+      // Preserve the full path and query string for old bookmarks and search links.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "pd-fora.vercel.app" }],
+        destination: "https://pdora.tech/:path*",
+        permanent: true,
+      },
       // Search Console found old /ne/tools/<pdf-slug> URLs returning 404.
       // The canonical localized PDF routes live at /ne/<pdf-slug>.
       ...Object.keys(nepaliPdfRoutes).map((slug) => ({

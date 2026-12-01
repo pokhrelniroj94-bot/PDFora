@@ -15,7 +15,7 @@ declare global {
   }
 }
 
-/** Responsive 300x250 Adsterra banner for editorial blog pages. */
+/** Responsive 300x250 Adsterra banner for eligible PDF and utility tool pages. */
 export default function AdsterraSkyscraper() {
   const allowed = useAdvertisingConsent();
   const slotRef = useRef<HTMLDivElement>(null);

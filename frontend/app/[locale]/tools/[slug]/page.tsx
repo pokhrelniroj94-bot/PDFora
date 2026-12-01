@@ -711,8 +711,8 @@ export default async function LocalizedToolPage(props: Props) {
   return (
     <>
       {await LocalizedToolPageBody(props)}
-      <AdsterraNative />
       {locale === "ne" && nepaliToolExplainers[slug] ? <NepaliToolExplainer slug={slug} /> : null}
+      {(locale === "ne" || locale === "hi") ? <AdsterraNative /> : null}
     </>
   );
 }

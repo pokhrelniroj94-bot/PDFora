@@ -28,9 +28,9 @@ const checks = [
   ["skyscraper uses shared consent before loading", /useAdvertisingConsent/.test(skyscraper) && /!allowed/.test(skyscraper)],
   ["160x600 banner uses shared consent before loading", /useAdvertisingConsent/.test(banner) && /if \(!allowed\) return null/.test(banner)],
   ["native ad uses shared consent hook", /useAdvertisingConsent/.test(native) && /if \(!allowed\) return null/.test(native)],
-  ["global ad script loads by default where allowed and after consent elsewhere", /consentRequired === false/.test(cookieConsent) && /choice === "accepted"/.test(cookieConsent) && /bauval\.org\/14\//.test(cookieConsent)],
-  ["regulated and unknown regions show explicit advertising choices", /Advertising choices/.test(cookieConsent) && /Allow advertising/.test(cookieConsent) && /Not now/.test(cookieConsent)],
-  ["visitors can reopen advertising settings after making a choice", /Ad settings/.test(cookieConsent)],
+  ["global ad script loads by default where allowed and after consent elsewhere", /consentRequired === false \|\| \(consentRequired === true && choice === "accepted"\)/.test(cookieConsent) && /bauval\.org\/14\//.test(cookieConsent)],
+  ["consent is optional to open and no blocking consent popup is rendered", /Privacy &amp; ad settings/.test(cookieConsent) && /settingsOpen \?/.test(cookieConsent) && !/choice === null \|\| settingsOpen/.test(cookieConsent)],
+  ["visitors can reopen privacy and advertising settings at any time", /onClick=\{\(\) => setSettingsOpen\(true\)\}/.test(cookieConsent)],
 ];
 
 for (const [name, passed] of checks) {

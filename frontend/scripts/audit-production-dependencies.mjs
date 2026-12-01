@@ -1,12 +1,17 @@
 import { spawnSync } from "node:child_process";
 
 const advisory = "GHSA-fc5q-39xc-vjpf";
+// glob ignore-pattern CPU amplification (no patched release yet). glob is only reached through the
+// Sentry build-time bundler plugin, whose patterns come from build config, not user input.
+const globAdvisory = "GHSA-qxr8-q827-836c";
 const allowedDependencyChain = new Set([
   "picomatch",
   "@rollup/pluginutils",
   "fdir",
   "@rollup/plugin-commonjs",
   "@sentry/nextjs",
+  "@sentry/bundler-plugins",
+  "glob",
 ]);
 
 const command = process.platform === "win32" ? "npm.cmd" : "npm";
@@ -38,6 +43,13 @@ const unexpected = findings.filter(([name, finding]) => {
       (item.url || "").includes(advisory)
     );
   }
+  if (name === "glob") {
+    return via.length === 0 || !via.every((item) =>
+      item &&
+      typeof item === "object" &&
+      (item.url || "").includes(globAdvisory)
+    );
+  }
   return via.length === 0 || via.some((item) =>
     typeof item !== "string" || !allowedDependencyChain.has(item)
   );
@@ -53,7 +65,7 @@ if (unexpected.length > 0 || (result.status !== 0 && findings.length === 0)) {
 
 if (findings.length > 0) {
   console.warn(
-    `Security exception: ${advisory} remains unresolved upstream (no patched picomatch release published). ` +
+    `Security exceptions: ${advisory} (picomatch) and ${globAdvisory} (glob) remain unresolved upstream (no patched releases published). ` +
     "Only the Sentry Rollup build-tool dependency chain is allowlisted; all other production findings still fail this check."
   );
 } else {

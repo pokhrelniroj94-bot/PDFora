@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import BrandMark from "./BrandMark";
+import AdsterraSkyscraper from "../app/components/AdsterraSkyscraper";
 import ToolSEOContent from "./ToolSEOContent";
 import { getPdfToolCopy } from "../lib/i18n/pdf-tool-ui";
 import { nepaliToolNames } from "../lib/i18n/pdf-tool-names-ne";
@@ -603,6 +604,7 @@ export default function PDForaTool({
         </div>
       </section>
       {showSeoContent && <ToolSEOContent slug={currentSlug} locale={locale} />}
+      <AdsterraSkyscraper />
     </div>
   );
 }

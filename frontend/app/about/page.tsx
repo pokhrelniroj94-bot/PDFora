@@ -70,7 +70,7 @@ export default function AboutPage() {
 
           {hasPublicAuthor() ? (
             <div>
-              <h2 className="mb-2 text-2xl font-semibold">Who runs Pdora</h2>
+              <h2 className="mb-2 text-2xl font-semibold">Site owner</h2>
               {siteAuthor.photo ? (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img src={siteAuthor.photo} alt={siteAuthor.name ?? ""} width={96} height={96} className="mb-3 h-24 w-24 rounded-full object-cover" />
@@ -79,7 +79,7 @@ export default function AboutPage() {
                 {siteAuthor.name}
                 {siteAuthor.role ? ` — ${siteAuthor.role}` : ""}
               </p>
-              <p className="mt-2 whitespace-pre-line">{siteAuthor.bio}</p>
+              {siteAuthor.bio ? <p className="mt-2 whitespace-pre-line">{siteAuthor.bio}</p> : null}
             </div>
           ) : null}
 

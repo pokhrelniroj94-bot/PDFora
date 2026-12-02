@@ -19,7 +19,7 @@ export type SiteAuthor = {
 };
 
 export const siteAuthor: SiteAuthor = {
-  name: null,
+  name: "Niroj Pokhrel",
   role: null,
   bio: null,
   photo: null,
@@ -27,5 +27,5 @@ export const siteAuthor: SiteAuthor = {
 };
 
 export function hasPublicAuthor(author: SiteAuthor = siteAuthor): boolean {
-  return Boolean(author.name && author.bio);
+  return Boolean(author.name);
 }

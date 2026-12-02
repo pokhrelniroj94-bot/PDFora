@@ -5,12 +5,12 @@ import { hreflangMap } from "../../lib/i18n/routing";
 const site = "https://pdora.tech";
 
 export const metadata: Metadata = {
-  title: "निःशुल्क PDF उपकरण र नेपालका उपयोगी अनलाइन टुलहरू | PDora",
+  title: "निःशुल्क PDF उपकरण र नेपालका उपयोगी अनलाइन टुलहरू | Pdora",
   description: "PDF जोड्ने, छुट्याउने, कम्प्रेस गर्ने र रूपान्तरण गर्ने नेपाली अनलाइन टुलहरू। नेपाली मिति, मुद्रा विनिमय, कर, NEPSE र दैनिक उपयोगिताहरू एउटै ठाउँमा।",
   alternates: { canonical: `${site}/ne`, languages: hreflangMap("/") },
   robots: { index: true, follow: true },
-  openGraph: { type: "website", title: "PDora नेपाली — निःशुल्क PDF र दैनिक उपयोगी टुलहरू", description: "कागजात व्यवस्थापन, नेपालका गणना उपकरण र दैनिक डिजिटल कामका उपयोगी टुलहरू।", url: `${site}/ne`, siteName: "PDora", locale: "ne_NP", images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "PDora नेपाली अनलाइन टुलहरू" }] },
-  twitter: { card: "summary_large_image", title: "PDora नेपाली — निःशुल्क अनलाइन टुलहरू", description: "PDF व्यवस्थापन र नेपालका उपयोगी अनलाइन उपकरणहरू।", images: ["/opengraph-image"] },
+  openGraph: { type: "website", title: "Pdora नेपाली — निःशुल्क PDF र दैनिक उपयोगी टुलहरू", description: "कागजात व्यवस्थापन, नेपालका गणना उपकरण र दैनिक डिजिटल कामका उपयोगी टुलहरू।", url: `${site}/ne`, siteName: "Pdora", locale: "ne_NP", images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Pdora नेपाली अनलाइन टुलहरू" }] },
+  twitter: { card: "summary_large_image", title: "Pdora नेपाली — निःशुल्क अनलाइन टुलहरू", description: "PDF व्यवस्थापन र नेपालका उपयोगी अनलाइन उपकरणहरू।", images: ["/opengraph-image"] },
 };
 
 const pdfTools = [
@@ -38,8 +38,8 @@ const nepalTools = [
 ];
 
 const faqs = [
-  { q: "PDora कसरी प्रयोग गर्ने?", a: "सबै टुलको सूचीबाट आवश्यक उपकरण छान्नुहोस्। टुलले मागेको फाइल वा विवरण दिनुहोस्, देखाइएको प्रक्रिया पूरा गर्नुहोस् र डाउनलोड गर्नुअघि नतिजा जाँच गर्नुहोस्। केही उपकरणमा फाइलको प्रकार वा आकारसम्बन्धी सीमा हुन सक्छ।" },
-  { q: "के PDora मोबाइल र कम्प्युटर दुवैमा चल्छ?", a: "PDora आधुनिक मोबाइल, ट्याब्लेट र कम्प्युटर ब्राउजरमा प्रयोग गर्न मिल्ने गरी तयार गरिएको हो। ठूलो फाइल प्रशोधन गर्दा उपकरणको मेमोरी, इन्टरनेट र ब्राउजरअनुसार गति फरक हुन सक्छ।" },
+  { q: "Pdora कसरी प्रयोग गर्ने?", a: "सबै टुलको सूचीबाट आवश्यक उपकरण छान्नुहोस्। टुलले मागेको फाइल वा विवरण दिनुहोस्, देखाइएको प्रक्रिया पूरा गर्नुहोस् र डाउनलोड गर्नुअघि नतिजा जाँच गर्नुहोस्। केही उपकरणमा फाइलको प्रकार वा आकारसम्बन्धी सीमा हुन सक्छ।" },
+  { q: "के Pdora मोबाइल र कम्प्युटर दुवैमा चल्छ?", a: "Pdora आधुनिक मोबाइल, ट्याब्लेट र कम्प्युटर ब्राउजरमा प्रयोग गर्न मिल्ने गरी तयार गरिएको हो। ठूलो फाइल प्रशोधन गर्दा उपकरणको मेमोरी, इन्टरनेट र ब्राउजरअनुसार गति फरक हुन सक्छ।" },
   { q: "के सबै टुल पूर्ण रूपमा नेपाली भाषामा छन्?", a: "होमपेज र स्पष्ट रूपमा नेपालीमा समीक्षा गरिएका टुलहरू नेपालीमा उपलब्ध छन्। केही अन्य टुल वा लेखमा अंग्रेजी सामग्री बाँकी हुन सक्छ; त्यस्ता पृष्ठलाई पूर्ण नेपाली अनुवाद भएको भनेर दाबी गरिएको छैन।" },
   { q: "के क्याल्कुलेटरको नतिजा आधिकारिक हुन्छ?", a: "हुँदैन। कर, बिजुली, वित्त र बजारसम्बन्धी गणना जानकारी तथा अनुमानका लागि हुन्। नियम वा दर परिवर्तन हुन सक्छन्, त्यसैले महत्त्वपूर्ण विवरण सम्बन्धित आधिकारिक स्रोतबाट पुष्टि गर्नुहोस्।" },
   { q: "मेरो PDF नतिजा डाउनलोड गर्नुअघि के जाँच्नुपर्छ?", a: "पृष्ठको क्रम, अक्षर, तस्बिर, तालिका र फाइल खुल्ने अवस्था जाँच्नुहोस्। संवेदनशील वा कानुनी कागजात प्रयोग गर्नुअघि नतिजा मूल फाइलसँग तुलना गर्नुहोस्।" },
@@ -51,14 +51,14 @@ export default async function NepaliHomePage({ searchParams }: { searchParams?: 
     { "@type": "ListItem", position: 1, name: "गृहपृष्ठ", item: `${site}/ne` },
     { "@type": "ListItem", position: 2, name: "नेपाली टुलहरू", item: `${site}/ne/tools` },
   ] };
-  const pageSchema = { "@context": "https://schema.org", "@type": "WebPage", name: "PDora नेपाली — निःशुल्क PDF र दैनिक उपयोगी अनलाइन टुलहरू", description: "PDF व्यवस्थापन, नेपाली मिति, वित्तीय गणना र नेपाल-केन्द्रित दैनिक डिजिटल उपकरणहरू।", url: `${site}/ne`, inLanguage: "ne-NP", isPartOf: { "@id": `${site}/#website` } };
+  const pageSchema = { "@context": "https://schema.org", "@type": "WebPage", name: "Pdora नेपाली — निःशुल्क PDF र दैनिक उपयोगी अनलाइन टुलहरू", description: "PDF व्यवस्थापन, नेपाली मिति, वित्तीय गणना र नेपाल-केन्द्रित दैनिक डिजिटल उपकरणहरू।", url: `${site}/ne`, inLanguage: "ne-NP", isPartOf: { "@id": `${site}/#website` } };
 
   return <main lang="ne" className="min-h-screen bg-slate-50 text-slate-900">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
     <header className="border-b border-slate-200 bg-white">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6">
-        <Link href="/ne" className="flex items-center gap-3" aria-label="PDora गृहपृष्ठ"><span className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-600 font-black text-white">P</span><span className="text-xl font-black">PDora</span></Link>
+        <Link href="/ne" className="flex items-center gap-3" aria-label="Pdora गृहपृष्ठ"><span className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-600 font-black text-white">P</span><span className="text-xl font-black">Pdora</span></Link>
         <nav aria-label="मुख्य नेभिगेसन" className="flex flex-wrap items-center gap-3 text-sm font-semibold">
           <Link href="/ne/tools" className="text-slate-700 hover:text-blue-700">सबै टुलहरू</Link>
           <Link href="/ne/blog" className="text-slate-700 hover:text-blue-700">मार्गदर्शिका</Link>
@@ -93,7 +93,7 @@ export default async function NepaliHomePage({ searchParams }: { searchParams?: 
     </section>
 
     <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6">
-      <div className="mb-6"><h2 className="text-2xl font-black">PDora कसरी प्रयोग गर्ने?</h2><p className="mt-2 text-sm leading-7 text-slate-600">केही सरल चरणमा आवश्यक उपकरण चलाउनुहोस्।</p></div>
+      <div className="mb-6"><h2 className="text-2xl font-black">Pdora कसरी प्रयोग गर्ने?</h2><p className="mt-2 text-sm leading-7 text-slate-600">केही सरल चरणमा आवश्यक उपकरण चलाउनुहोस्।</p></div>
       <ol className="grid gap-4 sm:grid-cols-3">
         <li className="rounded-2xl border border-slate-200 bg-white p-5"><span className="text-sm font-black text-blue-700">१</span><h3 className="mt-2 font-bold">उपकरण छान्नुहोस्</h3><p className="mt-2 text-sm leading-6 text-slate-600">सबै टुलको सूचीबाट आफ्नो कामसँग मिल्ने उपकरण खोल्नुहोस्।</p></li>
         <li className="rounded-2xl border border-slate-200 bg-white p-5"><span className="text-sm font-black text-blue-700">२</span><h3 className="mt-2 font-bold">फाइल वा विवरण दिनुहोस्</h3><p className="mt-2 text-sm leading-6 text-slate-600">स्क्रिनमा देखिएका निर्देशनअनुसार फाइल छान्नुहोस् वा आवश्यक विवरण भर्नुहोस्।</p></li>
@@ -107,9 +107,9 @@ export default async function NepaliHomePage({ searchParams }: { searchParams?: 
     </section>
 
     <footer className="border-t border-slate-200 bg-slate-950 px-4 py-8 text-center text-sm text-slate-300">
-      <p>© 2026 PDora — उपयोगी अनलाइन टुलहरू</p>
+      <p>© 2026 Pdora — उपयोगी अनलाइन टुलहरू</p>
       <nav aria-label="फुटर नेभिगेसन" className="mt-3 flex flex-wrap justify-center gap-4">
-        <Link href="/ne/tools" className="underline underline-offset-4">सबै टुलहरू</Link><Link href="/ne/blog" className="underline underline-offset-4">गाइड तथा ट्युटोरियल</Link><Link href="/ne/about" className="underline underline-offset-4">PDora बारेमा</Link><Link href="/ne/contact" className="underline underline-offset-4">सम्पर्क</Link><Link href="/ne/privacy" className="underline underline-offset-4">गोपनीयता नीति</Link><Link href="/ne/terms" className="underline underline-offset-4">सेवाका सर्तहरू</Link><Link href="/" className="underline underline-offset-4">English</Link>
+        <Link href="/ne/tools" className="underline underline-offset-4">सबै टुलहरू</Link><Link href="/ne/blog" className="underline underline-offset-4">गाइड तथा ट्युटोरियल</Link><Link href="/ne/about" className="underline underline-offset-4">Pdora बारेमा</Link><Link href="/ne/contact" className="underline underline-offset-4">सम्पर्क</Link><Link href="/ne/privacy" className="underline underline-offset-4">गोपनीयता नीति</Link><Link href="/ne/terms" className="underline underline-offset-4">सेवाका सर्तहरू</Link><Link href="/" className="underline underline-offset-4">English</Link>
       </nav>
     </footer>
   </main>;

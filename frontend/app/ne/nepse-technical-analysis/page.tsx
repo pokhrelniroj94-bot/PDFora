@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 
 export const metadata: Metadata = {
-  title: "NEPSE बजार ड्यासबोर्ड | PDora",
+  title: "NEPSE बजार ड्यासबोर्ड | Pdora",
   description: "नेपालको शेयर बजारको उपलब्ध मूल्य, सूचकाङ्क र समाचार हेर्न NEPSE बजार ड्यासबोर्ड खोल्नुहोस्।",
   alternates: { canonical: "https://pdora.tech/ne/nepse-technical-analysis" },
   robots: { index: false, follow: true },

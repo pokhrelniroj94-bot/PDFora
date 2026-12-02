@@ -19,7 +19,7 @@ const labels: Record<string, string> = { text: "पाठ वा JSON", original
 export default function NepaliDeveloperTextWorkspace({ slug }: { slug: string }) {
   const toolSlug = slug as NepaliDeveloperToolSlug;
   const config = configs[toolSlug];
-  const [values, setValues] = useState<Record<string, string>>({ text: '{"name":"PDora","language":"नेपाली"}', mode: "encode", indent: "2", count: "2", original: "पहिलो लाइन\nपुरानो पाठ", modified: "पहिलो लाइन\nनयाँ पाठ", algorithm: "SHA-256" });
+  const [values, setValues] = useState<Record<string, string>>({ text: '{"name":"Pdora","language":"नेपाली"}', mode: "encode", indent: "2", count: "2", original: "पहिलो लाइन\nपुरानो पाठ", modified: "पहिलो लाइन\nनयाँ पाठ", algorithm: "SHA-256" });
   const [result, setResult] = useState("");
   const [busy, setBusy] = useState(false);
   const [status, setStatus] = useState("");

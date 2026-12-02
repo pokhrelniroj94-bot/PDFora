@@ -24,8 +24,8 @@ export default function Page() {
             </h1>
 
             <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
-              Convert PDF files to editable Word documents online with PDora.
-              Upload your PDF for processing by the PDora service, then
+              Convert PDF files to editable Word documents online with Pdora.
+              Upload your PDF for processing by the Pdora service, then
               download the converted Word document. Review the tool&apos;s privacy
               notice before selecting a file.
             </p>
@@ -40,7 +40,7 @@ export default function Page() {
               description="Convert your PDF into an editable Word document."
               multiple={false}
               accept="application/pdf,.pdf"
-              downloadName="PDora-Converted.docx"
+              downloadName="Pdora-Converted.docx"
               fieldName="file"
             />
           </div>
@@ -91,7 +91,7 @@ export default function Page() {
               </h2>
 
               <p className="mt-2 text-sm leading-6 text-slate-600">
-                Use PDora from modern desktop, tablet and mobile browsers
+                Use Pdora from modern desktop, tablet and mobile browsers
                 without installing software.
               </p>
             </div>
@@ -137,7 +137,7 @@ export default function Page() {
               </h3>
 
               <p className="mt-2 text-sm leading-6 text-slate-600">
-                Start the PDF to Word conversion using the PDora converter.
+                Start the PDF to Word conversion using the Pdora converter.
               </p>
             </div>
 
@@ -166,7 +166,7 @@ export default function Page() {
           </h2>
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
-            PDora provides an online PDF to Word converter for users who need
+            Pdora provides an online PDF to Word converter for users who need
             to turn PDF documents into editable Word files. Instead of
             manually recreating the content, upload your PDF and use the
             converter to create a Word document.
@@ -190,11 +190,11 @@ export default function Page() {
           </p>
 
           <h2 className="mt-10 text-2xl font-black">
-            Is PDora PDF to Word free?
+            Is Pdora PDF to Word free?
           </h2>
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
-            PDora currently provides its available PDF tools without
+            Pdora currently provides its available PDF tools without
             requiring a subscription. You can upload a PDF and use the PDF to
             Word tool to generate a downloadable Word document.
           </p>

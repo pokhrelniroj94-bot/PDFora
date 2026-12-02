@@ -5,10 +5,10 @@ import ResumeBuilder from "../../components/ResumeBuilder";
 const localizedAlternates = hreflangMap("/resume-builder");
 
 export const metadata: Metadata = {
-  title: "Free Resume Builder & CV Templates | PDora",
+  title: "Free Resume Builder & CV Templates | Pdora",
   description: "Build a CV with 20 templates, live A4 preview, editable sections and free PDF export. No signup required.",
   alternates: { canonical: "https://pdora.tech/resume-builder", ...(localizedAlternates ? { languages: localizedAlternates } : {}) },
   keywords: ["free resume builder", "CV maker", "resume templates", "professional CV", "download resume PDF", "ATS friendly resume", "Europass CV"],
-  openGraph: { title: "Free Resume Builder – Professional CV Templates | PDora", description: "Build a polished CV with live preview and free PDF export.", url: "https://pdora.tech/resume-builder", siteName: "PDora", type: "website" },
+  openGraph: { title: "Free Resume Builder – Professional CV Templates | Pdora", description: "Build a polished CV with live preview and free PDF export.", url: "https://pdora.tech/resume-builder", siteName: "Pdora", type: "website" },
 };
 export default function Page() { return <ResumeBuilder />; }

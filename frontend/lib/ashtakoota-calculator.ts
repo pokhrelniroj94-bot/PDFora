@@ -158,5 +158,5 @@ export function calculateAshtakoota(bride:KundaliResult,groom:KundaliResult):Gun
  if(br===gr&&bi===gi&&bride.janmaPada===groom.janmaPada) exceptions.push("Same Rashi, Nakshatra and pada: the cited source does not describe this as the different-pada exception.");
  const total=Number(scores.reduce((sum,item)=>sum+item.score,0).toFixed(2));
  if(total>36||scores.some(s=>s.score<0||s.score>s.max)) throw new Error("Internal Ashtakoota score validation failed.");
- return {bride,groom,scores,total,exceptions,method:"Ashtakoota / 36 Guna · Muhurta Chintamani table convention · Lahiri-approximation Moon sign and nakshatra from PDora Janma Kundali engine"};
+ return {bride,groom,scores,total,exceptions,method:"Ashtakoota / 36 Guna · Muhurta Chintamani table convention · Lahiri-approximation Moon sign and nakshatra from Pdora Janma Kundali engine"};
 }

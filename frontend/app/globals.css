@@ -32,7 +32,7 @@ input, button, a { -webkit-tap-highlight-color: transparent; }
 button, a { transition-duration: 180ms; }
 
 
-/* PDora premium interface refinements */
+/* Pdora premium interface refinements */
 :root {
   color-scheme: light;
   --surface: #ffffff;
@@ -272,7 +272,7 @@ main:has(input[type="file"]) button:not(:disabled) {
 }
 
 
-/* Motion and interaction polish across every PDora tool and editorial page. */
+/* Motion and interaction polish across every Pdora tool and editorial page. */
 @keyframes pdfora-rise-in {
   from { opacity: 0; transform: translate3d(0, 16px, 0); }
   to { opacity: 1; transform: translate3d(0, 0, 0); }
@@ -373,7 +373,7 @@ main:has(input[type="file"]) input[type="file"] {
 
 /* Language-native visual identities ------------------------------------------------
    These are cultural design cues, not flags or stereotypes. Each locale gets its own
-   restrained palette while retaining the same PDora layout, contrast and controls.
+   restrained palette while retaining the same Pdora layout, contrast and controls.
    Unpublished locales are themed now so their design is ready when their translations
    pass the publishing gate; this does not publish or expose those routes. */
 :root {
@@ -819,5 +819,5 @@ footer.pdfora-home-footer h3 { color: #f8fafc !important; }
 footer.pdfora-home-footer p { color: #aab9c1 !important; }
 footer.pdfora-home-footer a { color: #cbd5e1 !important; }
 footer.pdfora-home-footer a:hover { color: #5eead4 !important; }
-footer.pdfora-home-footer a[aria-label="PDora home"] span span:first-child { color: #fff !important; }
-footer.pdfora-home-footer a[aria-label="PDora home"] span span:last-child { color: #5eead4 !important; }
+footer.pdfora-home-footer a[aria-label="Pdora home"] span span:first-child { color: #fff !important; }
+footer.pdfora-home-footer a[aria-label="Pdora home"] span span:last-child { color: #5eead4 !important; }

@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description,
     alternates: { canonical: url, ...(languages ? { languages } : {}) },
     robots: isGeneratedGuide(post.slug) ? { index: false, follow: true } : { index: true, follow: true },
-    openGraph: { type: "article", url, siteName: "PDora", title: post.title, description, modifiedTime: `${post.updated}T00:00:00+05:45` },
+    openGraph: { type: "article", url, siteName: "Pdora", title: post.title, description, modifiedTime: `${post.updated}T00:00:00+05:45` },
     twitter: { card: "summary", title: post.title, description },
   };
 }
@@ -59,8 +59,8 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
     dateModified: `${post.updated}T00:00:00+05:45`,
     inLanguage: "en",
     mainEntityOfPage: `${baseUrl}/blog/${post.slug}`,
-    author: { "@type": "Organization", name: "PDora Editorial Team", url: `${baseUrl}/about` },
-    publisher: { "@type": "Organization", name: "PDora", url: baseUrl },
+    author: { "@type": "Organization", name: "Pdora Editorial Team", url: `${baseUrl}/about` },
+    publisher: { "@type": "Organization", name: "Pdora", url: baseUrl },
   };
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -82,7 +82,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
           <span aria-current="page" className="text-slate-700">{post.title}</span>
         </nav>
         <header className="mt-8 rounded-3xl border border-slate-200 bg-white p-5 sm:p-9">
-          <p className="text-xs font-black uppercase tracking-[0.18em] text-teal-700">PDora Guide · {post.readTime}</p>
+          <p className="text-xs font-black uppercase tracking-[0.18em] text-teal-700">Pdora Guide · {post.readTime}</p>
           <h1 className="mt-4 break-words text-2xl font-black leading-tight tracking-tight text-slate-950 sm:text-4xl">{post.title}</h1>
           <p className="mt-5 text-base leading-8 text-slate-600">{post.intro}</p>
           {!isGeneratedGuide(post.slug) && post.toolLinks[0] && (
@@ -93,7 +93,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
               calculator={conversionFocusedGuideSlugs.has(post.slug)}
             />
           )}
-          <p className="mt-5 text-xs text-slate-500">Published by PDora · Last updated {new Date(post.updated + "T00:00:00Z").toLocaleDateString("en", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</p>
+          <p className="mt-5 text-xs text-slate-500">Published by Pdora · Last updated {new Date(post.updated + "T00:00:00Z").toLocaleDateString("en", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</p>
         </header>
         <div className="mt-6"><AdsterraSkyscraper /></div>
 
@@ -122,7 +122,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
           </section>
           <section className="rounded-3xl border border-teal-100 bg-teal-50 p-5 sm:p-8">
             <h2 className="text-xl font-black text-slate-950">Try a related tool</h2>
-            <p className="mt-2 text-sm leading-7 text-slate-700">Continue with a related PDora utility when you are ready to put this guide into practice.</p>
+            <p className="mt-2 text-sm leading-7 text-slate-700">Continue with a related Pdora utility when you are ready to put this guide into practice.</p>
             <div className="mt-4 flex flex-wrap gap-3">
               {post.toolLinks.map((tool) => <Link key={tool.href} href={tool.href} className="rounded-xl bg-teal-700 px-4 py-2 text-sm font-bold text-white hover:bg-teal-800">{tool.label}</Link>)}
             </div>
@@ -131,7 +131,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
         <div className="mt-8"><AdsterraNative /></div>
         <div className="mt-8 flex items-center justify-between border-t border-slate-200 pt-6 text-sm">
           <Link href="/blog" className="font-bold text-teal-700 hover:underline">← All guides</Link>
-          <Link href="/" className="font-bold text-teal-700 hover:underline">PDora home</Link>
+          <Link href="/" className="font-bold text-teal-700 hover:underline">Pdora home</Link>
         </div>
       </article>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />

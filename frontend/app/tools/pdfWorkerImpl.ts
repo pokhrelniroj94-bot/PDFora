@@ -227,7 +227,7 @@ export async function processPdf(
     }
     case "pageCount": {
       const src = pdfDocs[0];
-      resultBlob = new Blob(["PDora PDF page report\nFile: " + files[0].name + "\nPages: " + src.getPageCount() + "\nFile size: " + files[0].size + " bytes\n"], { type: "text/plain;charset=utf-8" });
+      resultBlob = new Blob(["Pdora PDF page report\nFile: " + files[0].name + "\nPages: " + src.getPageCount() + "\nFile size: " + files[0].size + " bytes\n"], { type: "text/plain;charset=utf-8" });
       break;
     }
     case "info": {
@@ -237,7 +237,7 @@ export async function processPdf(
         return (index + 1) + ": " + Math.round(width) + " × " + Math.round(height) + " pt";
       });
       const report = [
-        "PDora PDF information", "File: " + files[0].name, "Size: " + files[0].size + " bytes",
+        "Pdora PDF information", "File: " + files[0].name, "Size: " + files[0].size + " bytes",
         "Pages: " + src.getPageCount(), "Title: " + (src.getTitle() || "Not set"),
         "Author: " + (src.getAuthor() || "Not set"), "Subject: " + (src.getSubject() || "Not set"),
         "Creator: " + (src.getCreator() || "Not set"), "Producer: " + (src.getProducer() || "Not set"),

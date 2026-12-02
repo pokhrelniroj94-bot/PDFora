@@ -20,7 +20,7 @@ I </div>
         <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
           Convert JPG, JPEG, PNG and WebP images into a single PDF
           document online. JPG, JPEG and PNG files are processed in your
-          browser; WebP files may use the PDora processing service. Check
+          browser; WebP files may use the Pdora processing service. Check
           the tool&apos;s notice for the selected formats.
         </p>
       </div>
@@ -34,7 +34,7 @@ I </div>
           description="Convert JPG, PNG and WebP images into a single PDF document."
           multiple
           accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp"
-          downloadName="PDora-Images.pdf"
+          downloadName="Pdora-Images.pdf"
         />
       </div>
     </div>
@@ -70,7 +70,7 @@ I </div>
 
           <p className="mt-2 text-sm leading-6 text-slate-600">
             Select your images and create a PDF. JPG, JPEG and PNG are processed
-            in your browser; WebP may use the PDora processing service.
+            in your browser; WebP may use the Pdora processing service.
           </p>
         </div>
 
@@ -84,7 +84,7 @@ I </div>
           </h2>
 
           <p className="mt-2 text-sm leading-6 text-slate-600">
-            Use PDora from modern desktop, tablet and mobile browsers
+            Use Pdora from modern desktop, tablet and mobile browsers
             without installing additional software.
           </p>
         </div>
@@ -151,11 +151,11 @@ I </div>
   <section className="bg-white px-4 py-14 sm:px-6">
     <div className="mx-auto max-w-4xl">
       <h2 className="text-2xl font-black">
-        Convert images to PDF online with PDora
+        Convert images to PDF online with Pdora
       </h2>
 
       <p className="mt-4 text-sm leading-7 text-slate-600">
-        PDora provides a simple online Images to PDF converter for
+        Pdora provides a simple online Images to PDF converter for
         turning pictures into a PDF document. You can select multiple
         images and combine them into a single PDF file directly from your
         browser.
@@ -174,7 +174,7 @@ I </div>
       <p className="mt-4 text-sm leading-7 text-slate-600">
         To convert JPG images to PDF, open the Images to PDF tool, select
         your JPG or JPEG files and start the conversion in your browser.
-        PDora creates a single PDF document from the selected images.
+        Pdora creates a single PDF document from the selected images.
       </p>
 
       <h2 className="mt-10 text-2xl font-black">
@@ -182,18 +182,18 @@ I </div>
       </h2>
 
       <p className="mt-4 text-sm leading-7 text-slate-600">
-        Select one or more PNG images using the PDora Images to PDF tool.
+        Select one or more PNG images using the Pdora Images to PDF tool.
         Select the images and process them to create a PDF document that
         can be downloaded to your device. JPG, JPEG and PNG files are handled
         locally in your browser; WebP may use the processing service.
       </p>
 
       <h2 className="mt-10 text-2xl font-black">
-        Is PDora Images to PDF free?
+        Is Pdora Images to PDF free?
       </h2>
 
       <p className="mt-4 text-sm leading-7 text-slate-600">
-        PDora currently provides its available PDF tools without
+        Pdora currently provides its available PDF tools without
         requiring a subscription. You can use the Images to PDF tool to
         convert supported image files into a PDF document.
       </p>

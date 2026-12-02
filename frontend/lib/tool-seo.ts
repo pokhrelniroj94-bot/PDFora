@@ -58,25 +58,25 @@ export function getToolMetadata(slug: string): Metadata {
   if (slug === "ocr-pdf") {
     return {
       title: "OCR PDF – Coming Soon",
-      description: "PDora OCR is not enabled on the current processing server yet.",
+      description: "Pdora OCR is not enabled on the current processing server yet.",
       alternates: { canonical: `${baseUrl}/ocr-pdf` },
       robots: { index: false, follow: true },
     };
   }
   const name = tool?.name ?? slug.split("-").map((part) => part[0]?.toUpperCase() + part.slice(1)).join(" ");
   const intent = tool?.intent ?? `${name} online free`;
-  const detail = tool?.detail ?? `Use PDora to ${intent}. Follow the on-page instructions and download your processed document.`;
+  const detail = tool?.detail ?? `Use Pdora to ${intent}. Follow the on-page instructions and download your processed document.`;
   // Keep titles concise and descriptions useful in search snippets.
   const title = `${name} Online Free`;
-  const description = `${detail} Open PDora online in your web browser; no installation required. Processing may happen locally or through the processing service, depending on the tool and supported options.`;
+  const description = `${detail} Open Pdora online in your web browser; no installation required. Processing may happen locally or through the processing service, depending on the tool and supported options.`;
   const url = `${baseUrl}/${slug}`;
   return {
     title,
     description,
-    keywords: [intent, `${name} free`, `${name} online`, "free online PDF tools", "PDora"],
+    keywords: [intent, `${name} free`, `${name} online`, "free online PDF tools", "Pdora"],
     alternates: { canonical: url },
-    openGraph: { type: "website", url, siteName: "PDora", title: `${title} | PDora`, description },
-    twitter: { card: "summary", title: `${title} | PDora`, description },
+    openGraph: { type: "website", url, siteName: "Pdora", title: `${title} | Pdora`, description },
+    twitter: { card: "summary", title: `${title} | Pdora`, description },
     robots: { index: true, follow: true },
   };
 }

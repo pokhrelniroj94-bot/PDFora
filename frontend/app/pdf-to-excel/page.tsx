@@ -32,7 +32,7 @@ export default function Page() {
               description="Extract available PDF table data into an editable Excel workbook."
               multiple={false}
               accept="application/pdf,.pdf"
-              downloadName="PDora-Converted.xlsx"
+              downloadName="Pdora-Converted.xlsx"
               fieldName="file"
               showSeoContent={false}
             />
@@ -127,7 +127,7 @@ export default function Page() {
               comfortable using the tool. Download your result and keep your
               own backup of important source documents.
             </p>
-            <a className="mt-3 inline-block text-sm font-semibold text-blue-700 underline" href="/privacy">Read the PDora Privacy Policy</a>
+            <a className="mt-3 inline-block text-sm font-semibold text-blue-700 underline" href="/privacy">Read the Pdora Privacy Policy</a>
           </section>
 
           <section>

@@ -93,7 +93,7 @@ function MarketChart({ points: rawPoints, symbol, style }: { points: Point[]; sy
 export default function NepseMarketDashboard({ locale = "en" }: { locale?: "en" | "ne" }) {
   const ne = locale === "ne";
   const copy = ne ? {
-    home: "← PDora गृहपृष्ठ", eyebrow: "PDora बजार डेस्क", title: "NEPSE बजार ड्यासबोर्ड",
+    home: "← Pdora गृहपृष्ठ", eyebrow: "Pdora बजार डेस्क", title: "NEPSE बजार ड्यासबोर्ड",
     description: "बजारको झलक, सूचकाङ्क र शेयर चार्ट, क्षेत्रगत प्रदर्शन, बढेका/घटेका शेयर तथा कम्पनीको मूल्य इतिहास।",
     status: "ड्यासबोर्डले हरेक ६० सेकेन्डमा कोट अद्यावधिक जाँच गर्छ; स्रोतको समय तल देखिन्छ", checked: "अन्तिम जाँच",
     refresh: "बजार डेटा अद्यावधिक गर्नुहोस्", loading: "लोड हुँदैछ…", source: "शेयर कोट स्रोत",
@@ -102,7 +102,7 @@ export default function NepseMarketDashboard({ locale = "en" }: { locale?: "en" 
     search: "प्रतीक वा कम्पनीको नाम खोज्नुहोस्। चार्टका लागि पङ्क्ति छान्नुहोस्।",
     unavailable: "सूची यस झलकमा उपलब्ध छैन।",
   } : {
-    home: "← PDora home", eyebrow: "PDora Market Desk", title: "NEPSE Market Dashboard",
+    home: "← Pdora home", eyebrow: "Pdora Market Desk", title: "NEPSE Market Dashboard",
     description: "Market snapshot, index and stock charts, sector performance, top movers and company price history.",
     open: "Market reported open", closed: "Market reported closed / snapshot",
     status: "Dashboard checks for quote updates every 60 seconds; source timestamps are shown below", checked: "Last checked",
@@ -224,7 +224,7 @@ export default function NepseMarketDashboard({ locale = "en" }: { locale?: "en" 
         </div>
       </section>
       <section className={card}><h2 className="text-xl font-black">{ne ? "नेपाल बजार अद्यावधिक" : "Nepal market updates"}</h2><div className="mt-4"><NepalMarketNews locale={locale}/></div><div className="mt-5 flex flex-wrap gap-4 text-sm font-semibold"><Link href={ne ? "/ne/tools/nepse-market-news" : "/tools/nepse-market-news"} className="text-teal-700 underline">{ne ? "NEPSE तथा IPO समाचार" : "NEPSE & IPO news"}</Link><Link href={ne ? "/ne/tools/nepse-dividend-calculator" : "/tools/nepse-dividend-calculator"} className="text-teal-700 underline">{ne ? "लाभांश क्याल्कुलेटर" : "Dividend calculator"}</Link><Link href={ne ? "/ne/tools/nepal-share-calculator" : "/tools/nepal-share-calculator"} className="text-teal-700 underline">{ne ? "शेयर नाफा क्याल्कुलेटर" : "Share profit calculator"}</Link><a href="https://www.nepalstock.com.np/" target="_blank" rel="noreferrer" className="text-teal-700 underline">{ne ? "आधिकारिक NEPSE" : "Official NEPSE"}</a></div></section>
-      <p className="pb-8 text-xs leading-5 text-slate-500">Data source: YONEPSE public dataset, which republishes exchange and community data. Verify prices, notices and corporate actions with NEPSE before making investment decisions. PDora does not provide investment advice.</p>
+      <p className="pb-8 text-xs leading-5 text-slate-500">Data source: YONEPSE public dataset, which republishes exchange and community data. Verify prices, notices and corporate actions with NEPSE before making investment decisions. Pdora does not provide investment advice.</p>
     </div>
   </main>;
 }

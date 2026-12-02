@@ -146,7 +146,7 @@ test("metadata: default-deny indexing, self-referencing canonical, no hreflang, 
       } else {
         assert.equal(m.alternates.languages, undefined, "unpublished locales must not emit hreflang");
       }
-      assert.equal(m.title, `${entry.name} | PDora`);
+      assert.equal(m.title, `${entry.name} | Pdora`);
       assert.equal(m.description, entry.description);
     }
   }

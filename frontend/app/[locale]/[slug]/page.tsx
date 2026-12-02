@@ -27,8 +27,8 @@ type PdfLocaleCopy = {
 
 /** Locales that have dedicated PDF tool pages. Hindi stays unpublished (404 / noindex) until the publishing gate passes. */
 const pdfLocaleCopy: Partial<Record<Locale, PdfLocaleCopy>> = {
-  ne: { names: nepaliToolNames, guides: nepaliToolGuides, badge: "PDora नेपाली PDF टुल" },
-  hi: { names: hindiToolNames, guides: hindiToolGuides, badge: "PDora हिंदी PDF टूल" },
+  ne: { names: nepaliToolNames, guides: nepaliToolGuides, badge: "Pdora नेपाली PDF टुल" },
+  hi: { names: hindiToolNames, guides: hindiToolGuides, badge: "Pdora हिंदी PDF टूल" },
 };
 
 function getPdfLocaleCopy(locale: string): PdfLocaleCopy | undefined {
@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return buildLocaleMetadata({
       locale,
       path: "/market",
-      title: "NEPSE बजार ड्यासबोर्ड | PDora",
+      title: "NEPSE बजार ड्यासबोर्ड | Pdora",
       description: "NEPSE सूचकाङ्क, शेयर मूल्य, बजारका बढेका/घटेका शेयर र ऐतिहासिक चार्टको नेपाली ड्यासबोर्ड।",
     });
   }
@@ -55,31 +55,31 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return buildLocaleMetadata({
       locale,
       path: "/resume-builder",
-      title: "नेपाली रिजुमे बिल्डर तथा CV टेम्प्लेट | PDora",
+      title: "नेपाली रिजुमे बिल्डर तथा CV टेम्प्लेट | Pdora",
       description: "२० व्यावसायिक टेम्प्लेट, प्रत्यक्ष A4 पूर्वावलोकन र PDF निर्यातसहित नेपाली रिजुमे तथा CV बनाउनुहोस्।",
     });
   }
   if (locale === "ne" && slug === "nepali-guna-milan") {
-    const title = "३६ गुण मिलान क्याल्कुलेटर – परम्परागत अष्टकूट | PDora";
+    const title = "३६ गुण मिलान क्याल्कुलेटर – परम्परागत अष्टकूट | Pdora";
     const description = "दुवै व्यक्तिको जन्ममिति, स्थानीय समय र जन्मस्थानबाट परम्परागत ३६ गुण अष्टकूट मिलान हेर्नुहोस्। गणना ब्राउजरमै हुन्छ।";
-    return { title, description, alternates: { canonical: `${SITE_URL}/ne/nepali-guna-milan` }, robots: { index: true, follow: true }, openGraph: { type: "website", title, description, url: `${SITE_URL}/ne/nepali-guna-milan`, siteName: "PDora" } };
+    return { title, description, alternates: { canonical: `${SITE_URL}/ne/nepali-guna-milan` }, robots: { index: true, follow: true }, openGraph: { type: "website", title, description, url: `${SITE_URL}/ne/nepali-guna-milan`, siteName: "Pdora" } };
   }
   if (locale === "ne" && slug === "nepali-janma-kundali") {
-    const title = "नेपाली जन्मकुण्डली – वैदिक जन्म चार्ट र दशा | PDora";
+    const title = "नेपाली जन्मकुण्डली – वैदिक जन्म चार्ट र दशा | Pdora";
     const description = "जन्ममिति, सही स्थानीय समय र जन्मस्थानबाट लग्न, राशि, नक्षत्र, D1 र D9 जन्मकुण्डली बनाउनुहोस्। विवरण ब्राउजरमै गणना हुन्छ।";
-    return { title, description, alternates: { canonical: `${SITE_URL}/ne/nepali-janma-kundali` }, robots: { index: true, follow: true }, openGraph: { type: "website", title, description, url: `${SITE_URL}/ne/nepali-janma-kundali`, siteName: "PDora" } };
+    return { title, description, alternates: { canonical: `${SITE_URL}/ne/nepali-janma-kundali` }, robots: { index: true, follow: true }, openGraph: { type: "website", title, description, url: `${SITE_URL}/ne/nepali-janma-kundali`, siteName: "Pdora" } };
   }
   const staticMetadata: Record<string, { title: string; description: string }> = {
-    privacy: { title: "नेपाली गोपनीयता नीति | PDora", description: "PDora ले फाइल, कुकी, AI र तेस्रो पक्षका सेवासँग सम्बन्धित जानकारी कसरी सम्हाल्छ भन्ने नेपाली नीति।" },
-    terms: { title: "नेपाली सेवा सर्तहरू | PDora", description: "PDora का सेवा प्रयोग, फाइल, उपलब्धता र दायित्वसम्बन्धी नेपाली सर्तहरू।" },
-    about: { title: "PDora बारेमा | नेपाली", description: "PDora का PDF टुल, नेपाल उपयोगी क्याल्कुलेटर र प्लेटफर्मको उद्देश्यबारे नेपाली जानकारी।" },
-    contact: { title: "PDora सम्पर्क | नेपाली", description: "PDora का टुल सहायता, सुझाव र गोपनीयता प्रश्नका लागि नेपाली सम्पर्क जानकारी।" },
+    privacy: { title: "नेपाली गोपनीयता नीति | Pdora", description: "Pdora ले फाइल, कुकी, AI र तेस्रो पक्षका सेवासँग सम्बन्धित जानकारी कसरी सम्हाल्छ भन्ने नेपाली नीति।" },
+    terms: { title: "नेपाली सेवा सर्तहरू | Pdora", description: "Pdora का सेवा प्रयोग, फाइल, उपलब्धता र दायित्वसम्बन्धी नेपाली सर्तहरू।" },
+    about: { title: "Pdora बारेमा | नेपाली", description: "Pdora का PDF टुल, नेपाल उपयोगी क्याल्कुलेटर र प्लेटफर्मको उद्देश्यबारे नेपाली जानकारी।" },
+    contact: { title: "Pdora सम्पर्क | नेपाली", description: "Pdora का टुल सहायता, सुझाव र गोपनीयता प्रश्नका लागि नेपाली सम्पर्क जानकारी।" },
   };
   const hindiStaticMetadata: Record<string, { title: string; description: string }> = {
-    privacy: { title: "हिंदी गोपनीयता नीति | PDora", description: "PDora में फ़ाइल प्रोसेसिंग, तकनीकी जानकारी, कुकी, विज्ञापन और बाहरी सेवा प्रदाताओं के डेटा प्रबंधन की जानकारी।" },
-    terms: { title: "हिंदी सेवा की शर्तें | PDora", description: "PDora के ऑनलाइन टूल उपयोग, फ़ाइल जिम्मेदारी, परिणामों की जाँच और सेवा उपलब्धता की हिंदी शर्तें।" },
-    about: { title: "PDora के बारे में | हिंदी", description: "PDora के PDF, कैलकुलेटर, टेक्स्ट और डेवलपर ऑनलाइन टूल के उद्देश्य और सुविधाएँ।" },
-    contact: { title: "PDora से संपर्क | हिंदी", description: "PDora टूल में समस्या, सुझाव और गोपनीयता प्रश्न भेजने के तरीके देखें।" },
+    privacy: { title: "हिंदी गोपनीयता नीति | Pdora", description: "Pdora में फ़ाइल प्रोसेसिंग, तकनीकी जानकारी, कुकी, विज्ञापन और बाहरी सेवा प्रदाताओं के डेटा प्रबंधन की जानकारी।" },
+    terms: { title: "हिंदी सेवा की शर्तें | Pdora", description: "Pdora के ऑनलाइन टूल उपयोग, फ़ाइल जिम्मेदारी, परिणामों की जाँच और सेवा उपलब्धता की हिंदी शर्तें।" },
+    about: { title: "Pdora के बारे में | हिंदी", description: "Pdora के PDF, कैलकुलेटर, टेक्स्ट और डेवलपर ऑनलाइन टूल के उद्देश्य और सुविधाएँ।" },
+    contact: { title: "Pdora से संपर्क | हिंदी", description: "Pdora टूल में समस्या, सुझाव और गोपनीयता प्रश्न भेजने के तरीके देखें।" },
   };
   if (locale === "hi" && isRoutable("hi") && hindiStaticMetadata[slug]) {
     return buildLocaleMetadata({ locale: "hi", path: `/${slug}`, ...hindiStaticMetadata[slug] });
@@ -95,7 +95,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return buildLocaleMetadata({
     locale,
     path: `/${slug}`,
-    title: `${name} | PDora`,
+    title: `${name} | Pdora`,
     description: guide?.purpose ?? route.description,
   });
 }

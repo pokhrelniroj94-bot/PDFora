@@ -51,11 +51,11 @@ export function buildLocaleMetadata({ locale, path, title, description }: Locale
     openGraph: {
       type: "website",
       url: canonical,
-      siteName: "PDora",
+      siteName: "Pdora",
       title,
       description: fittedDescription,
       locale: localeInfo[locale].intl.replace("-", "_"),
-      images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "PDora" }],
+      images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Pdora" }],
     },
     twitter: { card: "summary_large_image", title, description: fittedDescription, images: ["/opengraph-image"] },
   };

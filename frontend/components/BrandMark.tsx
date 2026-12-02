@@ -2,7 +2,7 @@
 
 type BrandMarkProps = { size?: number; className?: string };
 
-/** Distinctive PDora document mark, shared by the homepage and tool workspaces. */
+/** Distinctive Pdora document mark, shared by the homepage and tool workspaces. */
 export default function BrandMark({ size = 40, className = "" }: BrandMarkProps) {
   return (
     <span className={`inline-flex shrink-0 items-center justify-center rounded-[14px] bg-[#082f2e] p-[2px] shadow-[0_7px_18px_rgba(13,148,136,.22)] ${className}`} style={{ width: size, height: size }} aria-hidden="true">

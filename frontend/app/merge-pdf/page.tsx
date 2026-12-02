@@ -29,7 +29,7 @@ export default function Page() {
             multiple
             showSeoContent={false}
             showInlineGuide={false}
-            downloadName="PDora-Merged.pdf"
+            downloadName="Pdora-Merged.pdf"
           />
         </div>
 

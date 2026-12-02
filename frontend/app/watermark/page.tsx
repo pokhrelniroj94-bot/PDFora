@@ -23,7 +23,7 @@ export default function Page() {
 
             <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
               Add a custom text watermark to your PDF document online.
-              PDora supports browser processing for compatible ASCII watermark text.
+              Pdora supports browser processing for compatible ASCII watermark text.
               Other text, including Nepali characters, is sent to the processing
               service and may not render correctly with every font. Test with a
               small sample and check the processing notice before using it.
@@ -37,7 +37,7 @@ export default function Page() {
               description="Add a custom text watermark to a PDF document."
               multiple={false}
               accept="application/pdf,.pdf"
-              downloadName="PDora-Watermarked.pdf"
+              downloadName="Pdora-Watermarked.pdf"
               formField="text"
               formPlaceholder="Enter watermark text"
             />
@@ -135,11 +135,11 @@ export default function Page() {
       <section className="bg-white px-4 py-14 sm:px-6">
         <div className="mx-auto max-w-4xl">
           <h2 className="text-2xl font-black">
-            Add a watermark to PDF online with PDora
+            Add a watermark to PDF online with Pdora
           </h2>
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
-            PDora provides an online PDF watermark tool that lets you add
+            Pdora provides an online PDF watermark tool that lets you add
             custom text to a PDF document. Compatible ASCII text can be
             processed in your browser; unsupported text, including Nepali
             characters, may use the processing service. Watermarks can help
@@ -148,16 +148,16 @@ export default function Page() {
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
             Select your PDF and enter the watermark text. Compatible ASCII text is
-            processed in your browser; other text may be sent to the PDora
+            processed in your browser; other text may be sent to the Pdora
             processing service. Check the tool&apos;s privacy notice before starting.
           </p>
 
           <h2 className="mt-10 text-2xl font-black">
-            Is PDora Watermark PDF free?
+            Is Pdora Watermark PDF free?
           </h2>
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
-            PDora currently provides its available PDF tools without
+            Pdora currently provides its available PDF tools without
             requiring a subscription.
           </p>
         </div>
@@ -217,7 +217,7 @@ export default function Page() {
               </summary>
               <p className="mt-3 text-sm leading-6 text-slate-600">
                 Upload your PDF, enter the watermark text and process the
-                document using the PDora Watermark tool.
+                document using the Pdora Watermark tool.
               </p>
             </details>
 
@@ -236,7 +236,7 @@ export default function Page() {
                 Do I need to install software?
               </summary>
               <p className="mt-3 text-sm leading-6 text-slate-600">
-                No. PDora is designed to work through a modern web browser.
+                No. Pdora is designed to work through a modern web browser.
               </p>
             </details>
           </div>

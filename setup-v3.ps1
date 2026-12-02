@@ -77,7 +77,7 @@ import os
 
 
 app = FastAPI(
-    title="PDora API",
+    title="Pdora API",
     version="3.0.0"
 )
 

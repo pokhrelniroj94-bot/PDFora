@@ -392,12 +392,12 @@ const priorityEditorialBlogPosts: BlogPost[] = [
   },
   {
     slug: "tip-calculator-guide",
-    title: "How to Calculate a Tip: 15%, 18%, 20% + Quick Math",
-    description: "Use the tip formula, quick mental-math shortcuts and 15%, 18% or 20% examples. Add the tip, split the bill and check service charges first.",
+    title: "How to Calculate a Tip: Formula, 15%, 18% & 20%",
+    description: "Calculate a tip in seconds with the simple formula, 15%, 18% and 20% examples, and an easy bill split. Try Pdora’s free tip calculator.",
     keyword: "how to calculate tip tip calculator",
     updated: "2026-11-17",
     readTime: "6 min read",
-    intro: "To calculate a tip, multiply the amount you want to tip on by the tip percentage divided by 100. For a $60 bill, an 18% tip is $10.80 and the total is $70.80 before other fees. If a group is sharing equally, divide the final total by the number of people. Use the quick mental-math shortcuts below or enter your own amount in the Tip Calculator. Check the receipt because service charges and local customs vary.",
+    intro: "To calculate a tip, multiply the amount you want to tip on by the tip percentage, then divide by 100. For example, 18% of a $60 bill is $10.80, making the total $70.80 before other fees. Use the examples below to work out 10%, 15%, 18%, 20% or 25%, or enter your bill in the free Pdora Tip Calculator. If you are sharing, divide the final total by the number of people. Check the receipt first because service charges and local tipping customs vary.",
     sections: [
       { heading: "How to calculate tip: formula and worked examples", paragraphs: ["Tip amount = tip base × tip percentage ÷ 100. Final total = bill amount + tip. Equal share per person = final total ÷ number of people. The tip base is the amount you choose to apply the percentage to; it may be the pre-tax subtotal or another receipt amount depending on local practice.", "For a bill of 2,000 with a 10% tip, the tip is 200 and the total is 2,200. If four people split that total equally, each person pays 550. The calculator keeps the currency you enter and does not convert it."] },
       { heading: "15%, 18% and 20% tip examples", paragraphs: ["For a $60 bill, a 15% tip is $9, an 18% tip is $10.80, and a 20% tip is $12. The corresponding totals are $69, $70.80 and $72. For a separate NPR 1,500 example, 20% is NPR 300 and the total is NPR 1,800 before any additional fees. These are arithmetic examples, not universal tipping rules; customary amounts differ by country, venue and service.", "To calculate any percentage, convert it to a decimal or divide by 100. For example, $60 × 18 ÷ 100 = $10.80. You can enter 15, 18 or 20 in the calculator, or use another percentage that fits your situation."] },

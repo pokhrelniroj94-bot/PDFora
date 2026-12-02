@@ -21,7 +21,7 @@ const groups = [
 export default function HindiHomePage() {
   return <main lang="hi" dir="ltr" className="mx-auto w-full max-w-6xl flex-1 px-4 py-10 sm:px-6">
     <header className="rounded-3xl bg-slate-950 px-6 py-10 text-white sm:px-10">
-      <p className="text-sm font-bold text-teal-300">PDora · मुफ़्त ऑनलाइन टूल</p>
+      <p className="text-sm font-bold text-teal-300">Pdora · मुफ़्त ऑनलाइन टूल</p>
       <h1 className="mt-3 max-w-3xl text-3xl font-black tracking-tight sm:text-5xl">PDF, कैलकुलेटर और उपयोगी ऑनलाइन टूल — हिंदी में</h1>
       <p className="mt-5 max-w-2xl text-base leading-8 text-slate-200">PDF फ़ाइलों और रोज़मर्रा की गणनाओं के लिए सरल ब्राउज़र टूल। उपलब्ध हिंदी टूल चुनें, अपना डेटा दर्ज करें और परिणाम देखें।</p>
       <div className="mt-7 flex flex-wrap gap-3"><Link href="/hi/tools" className="rounded-xl bg-teal-400 px-5 py-3 font-bold text-slate-950">सभी हिंदी टूल देखें</Link><Link href="/tools" hrefLang="en" lang="en" className="rounded-xl border border-white/30 px-5 py-3 font-semibold text-white">English tools</Link></div>

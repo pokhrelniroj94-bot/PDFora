@@ -45,9 +45,9 @@ IS_PRODUCTION = (
 )
 
 app = FastAPI(
-    title="PDora API",
+    title="Pdora API",
     version="4.0.1",
-    description="PDora document processing API",
+    description="Pdora document processing API",
     docs_url=None if IS_PRODUCTION else "/docs",
     redoc_url=None if IS_PRODUCTION else "/redoc",
     openapi_url=None if IS_PRODUCTION else "/openapi.json",
@@ -549,7 +549,7 @@ def _nrb_fetch_records(from_date: str, to_date: str) -> list[dict]:
         url,
         headers={
             "Accept": "application/json",
-            "User-Agent": "PDoraForex/1.0 (+https://pdora.tech)",
+            "User-Agent": "PdoraForex/1.0 (+https://pdora.tech)",
             "Referer": "https://www.nrb.org.np/forex/",
         },
     )
@@ -707,7 +707,7 @@ def health():
 def api_info():
 
     return {
-        "service": "PDora API",
+        "service": "Pdora API",
         "tools": [
             "merge",
             "split",
@@ -2294,7 +2294,7 @@ async def pdf_page_counter(file: UploadFile = File(...)):
         size = await save_upload(file, src)
         reader = read_pdf(src)
         report = (
-            "PDora - PDF Page Count Report\n"
+            "Pdora - PDF Page Count Report\n"
             "================================\n"
             f"File name: {Path(file.filename).name}\n"
             f"Total pages: {len(reader.pages)}\n"
@@ -2323,7 +2323,7 @@ async def pdf_information(file: UploadFile = File(...)):
         doc = fitz.open(src)
         first = doc[0].rect
         lines = [
-            "PDora - PDF Information Report",
+            "Pdora - PDF Information Report",
             "================================",
             f"File name: {Path(file.filename).name}",
             f"File size: {size:,} bytes ({size / (1024 * 1024):.2f} MB)",
@@ -2361,7 +2361,7 @@ async def extract_pdf_bookmarks(file: UploadFile = File(...)):
         toc = doc.get_toc()
         if not toc:
             raise HTTPException(status_code=404, detail="This PDF does not contain bookmarks.")
-        lines = ["PDora - PDF Bookmarks", "=======================", ""]
+        lines = ["Pdora - PDF Bookmarks", "=======================", ""]
         for level, title, page in toc:
             lines.append(f"{'  ' * max(0, level - 1)}Page {page}: {title}")
         out.write_text("\n".join(lines) + "\n", encoding="utf-8")

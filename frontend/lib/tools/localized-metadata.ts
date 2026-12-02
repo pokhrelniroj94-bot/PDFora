@@ -17,7 +17,7 @@ export function buildLocalizedToolMetadata(locale: Locale, entry: ToolInfo): Met
   const base = buildLocaleMetadata({
     locale,
     path: `/tools/${entry.slug}`,
-    title: `${entry.name} | PDora`,
+    title: `${entry.name} | Pdora`,
     description: entry.description,
   });
   const indexable = (isPublished(locale) || isLocalizedToolIndexable(locale, entry.slug)) && isLocalizedToolIndexable(locale, entry.slug);

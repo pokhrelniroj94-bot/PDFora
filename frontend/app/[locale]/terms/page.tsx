@@ -10,10 +10,10 @@ type Props = { params: Promise<{ locale: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   if (locale === "ne") {
-    return buildLocaleMetadata({ locale: "ne", path: "/terms", title: "नेपाली सेवा सर्तहरू | PDora", description: "PDora का सेवा प्रयोग, फाइल, उपलब्धता र दायित्वसम्बन्धी नेपाली सर्तहरू।" });
+    return buildLocaleMetadata({ locale: "ne", path: "/terms", title: "नेपाली सेवा सर्तहरू | Pdora", description: "Pdora का सेवा प्रयोग, फाइल, उपलब्धता र दायित्वसम्बन्धी नेपाली सर्तहरू।" });
   }
   if (locale === "hi" && isRoutable("hi")) {
-    return buildLocaleMetadata({ locale: "hi", path: "/terms", title: "सेवा की शर्तें | PDora", description: "PDora टूल इस्तेमाल करने की शर्तें, उपयोगकर्ता जिम्मेदारियाँ और सेवा सीमाएँ पढ़ें।" });
+    return buildLocaleMetadata({ locale: "hi", path: "/terms", title: "सेवा की शर्तें | Pdora", description: "Pdora टूल इस्तेमाल करने की शर्तें, उपयोगकर्ता जिम्मेदारियाँ और सेवा सीमाएँ पढ़ें।" });
   }
   return { title: "Page not found", robots: { index: false, follow: true } };
 }

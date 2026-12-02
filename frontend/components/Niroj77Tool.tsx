@@ -121,20 +121,20 @@ export default function NirojToolsTool({
     if (endpoint === "/api/images-to-pdf" && files.length === 0) {
       return locale === "ne" ? {
         title: "तस्बिरको ढाँचाअनुसार प्रशोधन",
-        description: "JPG/JPEG/PNG ब्राउजरमै प्रशोधन हुन्छन्; WebP फाइल PDora प्रशोधन सेवामा जान्छन्।",
-        where: "JPG/JPEG/PNG फाइल तपाईंको ब्राउजरमै प्रशोधन हुन्छन्। WebP फाइल PDora को प्रशोधन सेवामा पठाइन्छ।",
+        description: "JPG/JPEG/PNG ब्राउजरमै प्रशोधन हुन्छन्; WebP फाइल Pdora प्रशोधन सेवामा जान्छन्।",
+        where: "JPG/JPEG/PNG फाइल तपाईंको ब्राउजरमै प्रशोधन हुन्छन्। WebP फाइल Pdora को प्रशोधन सेवामा पठाइन्छ।",
         when: "ब्राउजरमा प्रशोधन भएका फाइल पेज बन्द वा रिफ्रेस गर्दा मेमोरीबाट हट्छन्। WebP का अस्थायी फाइल नतिजा पठाएपछि सफा गरिन्छन्; अवरुद्ध अनुरोधका फाइल पछि सफा हुन्छन्।",
         avoid: "संवेदनशील कागजातका लागि JPG/JPEG/PNG ब्राउजरमै राखिन्छन्। WebP प्रयोग गर्दा फाइल सेवा-सर्भरमा पठाइन्छ भन्ने कुरा ध्यान दिनुहोस्।"
       } : locale === "hi" ? {
         title: "चित्र के प्रारूप के अनुसार प्रोसेसिंग",
-        description: "JPG/JPEG/PNG आपके ब्राउज़र में ही प्रोसेस होते हैं; WebP फ़ाइलें PDora की प्रोसेसिंग सेवा पर जाती हैं।",
-        where: "JPG/JPEG/PNG फ़ाइलें आपके ब्राउज़र में ही प्रोसेस होती हैं। WebP फ़ाइलें PDora की प्रोसेसिंग सेवा को भेजी जाती हैं।",
+        description: "JPG/JPEG/PNG आपके ब्राउज़र में ही प्रोसेस होते हैं; WebP फ़ाइलें Pdora की प्रोसेसिंग सेवा पर जाती हैं।",
+        where: "JPG/JPEG/PNG फ़ाइलें आपके ब्राउज़र में ही प्रोसेस होती हैं। WebP फ़ाइलें Pdora की प्रोसेसिंग सेवा को भेजी जाती हैं।",
         when: "ब्राउज़र में प्रोसेस हुई फ़ाइलें पेज बंद या रीफ़्रेश करने पर मेमोरी से हट जाती हैं। WebP की अस्थायी फ़ाइलें नतीजा भेजने के बाद साफ़ की जाती हैं; बीच में रुके अनुरोधों की फ़ाइलें बाद में साफ़ होती हैं।",
         avoid: "संवेदनशील दस्तावेज़ों के लिए JPG/JPEG/PNG आपके डिवाइस पर ही रहते हैं। WebP इस्तेमाल करने पर फ़ाइल प्रोसेसिंग सेवा को भेजी जाती है, इस बात का ध्यान रखें।"
       } : {
         title: "Processing depends on image format",
-        description: "JPG/JPEG/PNG files are processed locally; WebP files use the PDora processing service.",
-        where: "JPG/JPEG/PNG files are processed in your browser. WebP files are sent to the PDora processing service.",
+        description: "JPG/JPEG/PNG files are processed locally; WebP files use the Pdora processing service.",
+        where: "JPG/JPEG/PNG files are processed in your browser. WebP files are sent to the Pdora processing service.",
         when: "Browser-processed files are released from memory when you close or refresh the page. Temporary WebP service files are cleaned after the result is sent; interrupted-job files are cleaned later.",
         avoid: "JPG/JPEG/PNG files stay on your device. WebP files are sent to the processing service, so avoid WebP for sensitive documents unless you accept that handling."
       };
@@ -143,19 +143,19 @@ export default function NirojToolsTool({
       return locale === "ne" ? {
         title: "वाटरमार्कको text अनुसार प्रशोधन",
         description: "समर्थित ASCII text ब्राउजरमै चल्छ; अन्य text प्रशोधन सेवामा जान सक्छ।",
-        where: "साधारण ASCII वाटरमार्क text तपाईंको ब्राउजरमै प्रशोधन हुन्छ। अन्य text PDora प्रशोधन सेवामा पठाइन्छ।",
+        where: "साधारण ASCII वाटरमार्क text तपाईंको ब्राउजरमै प्रशोधन हुन्छ। अन्य text Pdora प्रशोधन सेवामा पठाइन्छ।",
         when: "ASCII text को फाइल ब्राउजर मेमोरीमा रहन्छ र पेज बन्द वा रिफ्रेस गर्दा हट्छ। सेवामा पठाइएका अस्थायी फाइल नतिजा पठाएपछि सफा गरिन्छन्।",
         avoid: "संवेदनशील फाइल प्रयोग गर्नुअघि वाटरमार्क text छान्नुहोस् र त्यसपछि देखिने प्रशोधन सूचना पढ्नुहोस्।"
       } : locale === "hi" ? {
         title: "वॉटरमार्क के टेक्स्ट के अनुसार प्रोसेसिंग",
         description: "समर्थित ASCII टेक्स्ट ब्राउज़र में ही चलता है; अन्य टेक्स्ट प्रोसेसिंग सेवा पर जा सकता है।",
-        where: "सामान्य ASCII वॉटरमार्क टेक्स्ट आपके ब्राउज़र में ही प्रोसेस होता है। अन्य टेक्स्ट PDora की प्रोसेसिंग सेवा को भेजा जाता है।",
+        where: "सामान्य ASCII वॉटरमार्क टेक्स्ट आपके ब्राउज़र में ही प्रोसेस होता है। अन्य टेक्स्ट Pdora की प्रोसेसिंग सेवा को भेजा जाता है।",
         when: "ASCII टेक्स्ट होने पर फ़ाइल ब्राउज़र की मेमोरी में रहती है और पेज बंद या रीफ़्रेश करने पर हट जाती है। सेवा को भेजी गई अस्थायी फ़ाइलें नतीजा भेजने के बाद साफ़ की जाती हैं।",
         avoid: "संवेदनशील फ़ाइल इस्तेमाल करने से पहले वॉटरमार्क का टेक्स्ट चुनें और उसके बाद दिखने वाली प्रोसेसिंग सूचना पढ़ें।"
       } : {
         title: "Processing depends on watermark text",
-        description: "Supported ASCII text runs locally; other text may use the PDora processing service.",
-        where: "Basic ASCII watermark text is processed in your browser. Other text is sent to the PDora processing service.",
+        description: "Supported ASCII text runs locally; other text may use the Pdora processing service.",
+        where: "Basic ASCII watermark text is processed in your browser. Other text is sent to the Pdora processing service.",
         when: "For ASCII text, the file remains in browser memory and is released when you close or refresh the page. Service-processed temporary files are cleaned after the result is sent.",
         avoid: "Choose the watermark text first and read the updated processing notice before using a sensitive PDF."
       };
@@ -630,14 +630,14 @@ export default function NirojToolsTool({
         <section className="pdfora-trust-panel mt-6 rounded-3xl border p-5 sm:p-7" aria-labelledby="pdfora-trust-title">
           <div className="flex flex-wrap items-center gap-2">
             <span className="pdfora-trust-icon" aria-hidden="true">{conditionalProcessingNotice ? "ℹ️" : browserOnly ? "🛡️" : "🔐"}</span>
-            <p className="text-xs font-black uppercase tracking-[0.16em] text-teal-800">PDora गोपनीयता जानकारी</p>
+            <p className="text-xs font-black uppercase tracking-[0.16em] text-teal-800">Pdora गोपनीयता जानकारी</p>
             {browserOnly && <span className="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-800">ब्राउजरमै चल्ने</span>}
           </div>
           <h2 id="pdfora-trust-title" className="mt-3 text-xl font-black tracking-tight sm:text-2xl">तपाईंको फाइल कसरी ह्यान्डल हुन्छ?</h2>
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
-            <div className="pdfora-trust-detail"><h3>फाइल कहाँ जान्छ?</h3><p>{conditionalProcessingNotice?.where ?? (browserOnly ? "यो टुलको फाइल प्रोसेसिङ तपाईंको आफ्नै ब्राउजरमा हुन्छ। फाइल PDora को प्रोसेसिङ सर्भरमा पठाइँदैन।" : "प्रक्रिया सुरु गर्दा फाइल अनुरोध पूरा गर्न PDora को प्रोसेसिङ सर्भरमा पठाइन्छ। यो टुल पूर्ण रूपमा तपाईंको ब्राउजरभित्र मात्र चल्दैन।")}</p></div>
+            <div className="pdfora-trust-detail"><h3>फाइल कहाँ जान्छ?</h3><p>{conditionalProcessingNotice?.where ?? (browserOnly ? "यो टुलको फाइल प्रोसेसिङ तपाईंको आफ्नै ब्राउजरमा हुन्छ। फाइल Pdora को प्रोसेसिङ सर्भरमा पठाइँदैन।" : "प्रक्रिया सुरु गर्दा फाइल अनुरोध पूरा गर्न Pdora को प्रोसेसिङ सर्भरमा पठाइन्छ। यो टुल पूर्ण रूपमा तपाईंको ब्राउजरभित्र मात्र चल्दैन।")}</p></div>
             <div className="pdfora-trust-detail"><h3>कहिले हटाइन्छ?</h3><p>{conditionalProcessingNotice?.when ?? (browserOnly ? "फाइल ब्राउजर मेमोरीमा रहन्छ र पेज बन्द वा रिफ्रेस गर्दा हट्छ। डाउनलोड गरिएको नतिजा तपाईंको डिभाइसमा रहन्छ।" : "सामान्य अवस्थामा नतिजा पठाइसकेपछि अनुरोधका अस्थायी फाइलहरू सफा गरिन्छन्। अनुरोध बीचमै अवरुद्ध भए बाँकी फाइलहरू अर्को प्रोसेसिङ अनुरोधमा ६ घण्टाभन्दा पुराना भेटिएपछि सफा गरिन्छन्।")}</p></div>
-            <div className="pdfora-trust-detail"><h3>स्थायी फाइल इतिहास राखिन्छ?</h3><p>PDora मा प्रयोगकर्ताको स्थायी फाइल लाइब्रेरी वा अकाउन्टमा आधारित फाइल इतिहास छैन। डाउनलोड गरिएको नतिजा आफ्नै डिभाइसमा सुरक्षित राख्नुहोस्।</p></div>
+            <div className="pdfora-trust-detail"><h3>स्थायी फाइल इतिहास राखिन्छ?</h3><p>Pdora मा प्रयोगकर्ताको स्थायी फाइल लाइब्रेरी वा अकाउन्टमा आधारित फाइल इतिहास छैन। डाउनलोड गरिएको नतिजा आफ्नै डिभाइसमा सुरक्षित राख्नुहोस्।</p></div>
             <div className="pdfora-trust-detail"><h3>कस्तो फाइल अपलोड नगर्ने?</h3><p>{conditionalProcessingNotice?.avoid ?? (browserOnly ? "यो टुलले फाइल सर्भरमा अपलोड गर्दैन। साझा डिभाइसमा डाउनलोड भएको नतिजा खुला नराख्नुहोस्।" : "इन्टरनेटमार्फत होस्ट गरिएको सर्भरमा प्रोसेस गर्न नचाहने अत्यन्त संवेदनशील कागजात अपलोड नगर्नुहोस्। इन्टरनेट प्रसारण वा सर्भर प्रणालीलाई शतप्रतिशत जोखिमरहित भन्न सकिँदैन।")}</p></div>
           </div>
           <a className="pdfora-trust-link mt-5 inline-flex items-center gap-2 text-sm font-bold" href="/ne/privacy">विस्तृत गोपनीयता नीति पढ्नुहोस् <span aria-hidden="true">↗</span></a>
@@ -647,14 +647,14 @@ export default function NirojToolsTool({
         <section className="pdfora-trust-panel mt-6 rounded-3xl border p-5 sm:p-7" aria-labelledby="pdfora-trust-title">
           <div className="flex flex-wrap items-center gap-2">
             <span className="pdfora-trust-icon" aria-hidden="true">{conditionalProcessingNotice ? "ℹ️" : browserOnly ? "🛡️" : "🔐"}</span>
-            <p className="text-xs font-black uppercase tracking-[0.16em] text-teal-800">PDora गोपनीयता जानकारी</p>
+            <p className="text-xs font-black uppercase tracking-[0.16em] text-teal-800">Pdora गोपनीयता जानकारी</p>
             {browserOnly && <span className="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-800">ब्राउज़र में ही चलता है</span>}
           </div>
           <h2 id="pdfora-trust-title" className="mt-3 text-xl font-black tracking-tight sm:text-2xl">आपकी फ़ाइल कैसे संभाली जाती है?</h2>
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
-            <div className="pdfora-trust-detail"><h3>फ़ाइल कहाँ जाती है?</h3><p>{conditionalProcessingNotice?.where ?? (browserOnly ? "इस टूल में फ़ाइल की प्रोसेसिंग आपके अपने ब्राउज़र में होती है। फ़ाइल PDora के प्रोसेसिंग सर्वर पर नहीं भेजी जाती।" : "प्रोसेसिंग शुरू करने पर आपका अनुरोध पूरा करने के लिए फ़ाइल PDora के प्रोसेसिंग सर्वर पर भेजी जाती है। यह टूल पूरी तरह आपके ब्राउज़र के भीतर नहीं चलता।")}</p></div>
+            <div className="pdfora-trust-detail"><h3>फ़ाइल कहाँ जाती है?</h3><p>{conditionalProcessingNotice?.where ?? (browserOnly ? "इस टूल में फ़ाइल की प्रोसेसिंग आपके अपने ब्राउज़र में होती है। फ़ाइल Pdora के प्रोसेसिंग सर्वर पर नहीं भेजी जाती।" : "प्रोसेसिंग शुरू करने पर आपका अनुरोध पूरा करने के लिए फ़ाइल Pdora के प्रोसेसिंग सर्वर पर भेजी जाती है। यह टूल पूरी तरह आपके ब्राउज़र के भीतर नहीं चलता।")}</p></div>
             <div className="pdfora-trust-detail"><h3>कब हटाई जाती है?</h3><p>{conditionalProcessingNotice?.when ?? (browserOnly ? "फ़ाइल ब्राउज़र की मेमोरी में रहती है और पेज बंद या रीफ़्रेश करने पर हट जाती है। डाउनलोड किया गया नतीजा आपके डिवाइस पर रहता है।" : "सामान्य स्थिति में नतीजा भेजने के बाद अनुरोध की अस्थायी फ़ाइलें साफ़ कर दी जाती हैं। अनुरोध बीच में रुक जाए तो बची हुई फ़ाइलें अगले प्रोसेसिंग अनुरोध में 6 घंटे से पुरानी मिलने पर साफ़ की जाती हैं।")}</p></div>
-            <div className="pdfora-trust-detail"><h3>क्या स्थायी फ़ाइल इतिहास रखा जाता है?</h3><p>PDora में उपयोगकर्ता की स्थायी फ़ाइल लाइब्रेरी या खाते पर आधारित फ़ाइल इतिहास नहीं है। डाउनलोड किया गया नतीजा अपने ही डिवाइस पर सुरक्षित रखें।</p></div>
+            <div className="pdfora-trust-detail"><h3>क्या स्थायी फ़ाइल इतिहास रखा जाता है?</h3><p>Pdora में उपयोगकर्ता की स्थायी फ़ाइल लाइब्रेरी या खाते पर आधारित फ़ाइल इतिहास नहीं है। डाउनलोड किया गया नतीजा अपने ही डिवाइस पर सुरक्षित रखें।</p></div>
             <div className="pdfora-trust-detail"><h3>कौन-सी फ़ाइल अपलोड न करें?</h3><p>{conditionalProcessingNotice?.avoid ?? (browserOnly ? "यह टूल फ़ाइल को सर्वर पर अपलोड नहीं करता। साझा डिवाइस पर डाउनलोड किया गया नतीजा खुला न छोड़ें।" : "ऐसे बेहद संवेदनशील दस्तावेज़ अपलोड न करें जिन्हें आप इंटरनेट पर होस्ट किए गए सर्वर पर प्रोसेस करने में सहज नहीं हैं। इंटरनेट ट्रांसमिशन या सर्वर प्रणाली को पूरी तरह जोखिम-मुक्त नहीं कहा जा सकता।")}</p></div>
           </div>
           <a className="pdfora-trust-link mt-5 inline-flex items-center gap-2 text-sm font-bold" href="/privacy">पूरी गोपनीयता नीति (अंग्रेज़ी में) पढ़ें <span aria-hidden="true">↗</span></a>
@@ -664,14 +664,14 @@ export default function NirojToolsTool({
         <section className="pdfora-trust-panel mt-6 rounded-3xl border p-5 sm:p-7" aria-labelledby="pdfora-trust-title">
           <div className="flex flex-wrap items-center gap-2">
             <span className="pdfora-trust-icon" aria-hidden="true">{conditionalProcessingNotice ? "ℹ️" : browserOnly ? "🛡️" : "🔐"}</span>
-            <p className="text-xs font-black uppercase tracking-[0.16em] text-teal-800">PDora privacy details</p>
+            <p className="text-xs font-black uppercase tracking-[0.16em] text-teal-800">Pdora privacy details</p>
             {browserOnly && <span className="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-800">Runs in your browser</span>}
           </div>
           <h2 id="pdfora-trust-title" className="mt-3 text-xl font-black tracking-tight sm:text-2xl">How your files are handled</h2>
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
-            <div className="pdfora-trust-detail"><h3>Where does my file go?</h3><p>{conditionalProcessingNotice?.where ?? (browserOnly ? "This tool processes your file locally in your browser. The file is not sent to the PDora processing server." : "When you start processing, your file is sent to the PDora processing server to complete your request. This tool does not run entirely inside your browser.")}</p></div>
+            <div className="pdfora-trust-detail"><h3>Where does my file go?</h3><p>{conditionalProcessingNotice?.where ?? (browserOnly ? "This tool processes your file locally in your browser. The file is not sent to the Pdora processing server." : "When you start processing, your file is sent to the Pdora processing server to complete your request. This tool does not run entirely inside your browser.")}</p></div>
             <div className="pdfora-trust-detail"><h3>When is it deleted?</h3><p>{conditionalProcessingNotice?.when ?? (browserOnly ? "Files remain in browser memory during processing and are released when you close or refresh the page. The downloaded result remains on your device." : "Under normal operation, temporary request files are cleaned up after the result has been sent. If a request is interrupted, leftover files are cleaned when a later processing request finds them more than six hours old.")}</p></div>
-            <div className="pdfora-trust-detail"><h3>Is a permanent file history kept?</h3><p>PDora does not provide a permanent user file library or account-based file history. Save your downloaded result on your own device.</p></div>
+            <div className="pdfora-trust-detail"><h3>Is a permanent file history kept?</h3><p>Pdora does not provide a permanent user file library or account-based file history. Save your downloaded result on your own device.</p></div>
             <div className="pdfora-trust-detail"><h3>What should I avoid uploading?</h3><p>{conditionalProcessingNotice?.avoid ?? (browserOnly ? "This tool does not upload files to a server. Avoid leaving downloaded results on shared devices." : "Do not upload highly sensitive documents that you are not comfortable processing on an internet-hosted server. No internet transmission or server system can be described as completely risk-free.")}</p></div>
           </div>
           <a className="pdfora-trust-link mt-5 inline-flex items-center gap-2 text-sm font-bold" href="/privacy">Read the full Privacy Policy <span aria-hidden="true">↗</span></a>

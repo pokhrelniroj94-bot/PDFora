@@ -123,7 +123,7 @@ export default function CatalogToolSEOContent({
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
         <p className="text-xs font-bold uppercase tracking-widest text-teal-700">Developer utility</p>
         <h2 className="mt-2 text-2xl font-black text-slate-950">Convert Unix timestamps from seconds or milliseconds</h2>
-        <p className="mt-4 leading-8 text-slate-700">A Unix timestamp represents elapsed time from the Unix epoch, 1970-01-01 00:00:00 UTC. This converter interprets a timestamp in seconds or milliseconds and displays the corresponding UTC date and time. Use the source system's documented unit rather than guessing from the number alone.</p>
+        <p className="mt-4 leading-8 text-slate-700">A Unix timestamp represents elapsed time from the Unix epoch, 1970-01-01 00:00:00 UTC. This converter interprets a timestamp in seconds or milliseconds and displays the corresponding UTC date and time. Use the source system&apos;s documented unit rather than guessing from the number alone.</p>
       </section>
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
         <h2 className="text-xl font-black text-slate-950">How to convert a Unix timestamp</h2>
@@ -167,14 +167,14 @@ export default function CatalogToolSEOContent({
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
         <p className="text-xs font-bold uppercase tracking-widest text-teal-700">Math utility</p>
         <h2 className="mt-2 text-2xl font-black text-slate-950">Generate random integers within an inclusive range</h2>
-        <p className="mt-4 leading-8 text-slate-700">Choose a minimum and maximum value to generate random whole numbers within that range. Both endpoints are included. The generator uses the browser's cryptographic random source where supported, but it is not a certified drawing service for regulated lotteries, contests or gambling.</p>
+        <p className="mt-4 leading-8 text-slate-700">Choose a minimum and maximum value to generate random whole numbers within that range. Both endpoints are included. The generator uses the browser&apos;s cryptographic random source where supported, but it is not a certified drawing service for regulated lotteries, contests or gambling.</p>
       </section>
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
         <h2 className="text-xl font-black text-slate-950">How to use the random number generator</h2>
         <ol className="mt-4 list-decimal space-y-3 pl-5 leading-8 text-slate-700">
           <li>Enter the lowest integer allowed in the minimum field.</li>
           <li>Enter the highest integer allowed in the maximum field.</li>
-          <li>Choose how many results to generate if the tool offers a count field.</li>
+          <li>Set Count to choose how many results to generate.</li>
           <li>Remember that repeated values can occur when generating several results; this workspace does not provide a separate no-duplicates setting.</li>
           <li>Generate the numbers and check that each result is within the requested range.</li>
         </ol>
@@ -189,7 +189,7 @@ export default function CatalogToolSEOContent({
       </section>
       <section className="rounded-2xl border border-amber-200 bg-amber-50 p-6 sm:p-8">
         <h2 className="text-xl font-black text-slate-950">Accuracy and limitations</h2>
-        <p className="mt-3 leading-8 text-slate-700">The output is random, so repeated runs will normally produce different sequences. A result is not a prediction and does not guarantee a particular outcome. If the browser does not support the required cryptographic random source, check the tool's message rather than treating an unsupported result as secure.</p>
+        <p className="mt-3 leading-8 text-slate-700">The output is random, so repeated runs will normally produce different sequences. A result is not a prediction and does not guarantee a particular outcome. If the browser does not support the required cryptographic random source, check the tool&apos;s message rather than treating an unsupported result as secure.</p>
       </section>
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
         <h2 className="text-xl font-black text-slate-950">Frequently asked questions</h2>

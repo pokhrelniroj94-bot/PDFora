@@ -8,3 +8,6 @@ uploads/
 processed/
 __pycache__/
 *.pyc
+
+# Local sample documents must not be committed (may contain third-party or personal content)
+backend/*.pdf

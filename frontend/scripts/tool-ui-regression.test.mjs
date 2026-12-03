@@ -117,6 +117,6 @@ assert.ok(utilities.includes('import AdsterraSkyscraper from "../app/components/
 assert.ok(niroj.includes("AdsterraSkyscraper") && niroj.includes("<AdsterraSkyscraper />"), "Shared PDF tool pages must include the responsive banner placement");
 assert.ok(pdfora.includes("AdsterraSkyscraper") && pdfora.includes("<AdsterraSkyscraper />"), "Shared PDF tool pages must include the responsive banner placement");
 assert.ok(read("../app/blog/page.tsx").includes("<AdsterraNative />") && read("../app/blog/page.tsx").includes("<AdsterraSkyscraper />"), "Blog listing must retain its distinct native and banner placements");
-assert.ok(read("../app/blog/[slug]/page.tsx").includes("<AdsterraNative />") && read("../app/blog/[slug]/page.tsx").includes("<AdsterraSkyscraper />"), "Blog articles must retain their distinct native and banner placements");
+assert.ok(read("../app/blog/[slug]/page.tsx").includes("<AdsterraNative />") && !read("../app/blog/[slug]/page.tsx").includes("<AdsterraSkyscraper />"), "Blog articles must keep the reading area free of a large banner ad and retain the native ad after the guide");
 
 console.log("Tool UI regression checks passed: image upload copy, validation, object URL lifecycle and homepage guidance.");

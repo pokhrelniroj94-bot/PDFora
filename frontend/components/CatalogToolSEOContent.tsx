@@ -175,7 +175,7 @@ export default function CatalogToolSEOContent({
           <li>Enter the lowest integer allowed in the minimum field.</li>
           <li>Enter the highest integer allowed in the maximum field.</li>
           <li>Choose how many results to generate if the tool offers a count field.</li>
-          <li>Enable a unique-values option only when you need results without repeats and the selected range is large enough.</li>
+          <li>Remember that repeated values can occur when generating several results; this workspace does not provide a separate no-duplicates setting.</li>
           <li>Generate the numbers and check that each result is within the requested range.</li>
         </ol>
       </section>
@@ -195,7 +195,7 @@ export default function CatalogToolSEOContent({
         <h2 className="text-xl font-black text-slate-950">Frequently asked questions</h2>
         <div className="mt-4 space-y-4">
           <div><h3 className="font-bold text-slate-900">Are the minimum and maximum included?</h3><p className="mt-1 leading-7 text-slate-700">Yes. An inclusive range can return either endpoint as well as any valid integer between them.</p></div>
-          <div><h3 className="font-bold text-slate-900">Can generated numbers repeat?</h3><p className="mt-1 leading-7 text-slate-700">Yes, unless a unique-values option is enabled. Unique results also require the range to contain enough possible integers.</p></div>
+          <div><h3 className="font-bold text-slate-900">Can generated numbers repeat?</h3><p className="mt-1 leading-7 text-slate-700">Yes. The current workspace does not provide a separate no-duplicates setting, so repeated values are possible.</p></div>
           <div><h3 className="font-bold text-slate-900">Is this suitable for an official lottery?</h3><p className="mt-1 leading-7 text-slate-700">No. Regulated draws need a documented, independently auditable process and must follow the relevant rules.</p></div>
         </div>
       </section>

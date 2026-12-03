@@ -424,47 +424,6 @@ def test_rate_limit_returns_429_for_api_post(monkeypatch):
 
 
 
-def test_premium_redesign_preview_origin_is_allowed_by_cors():
-    origin = "https://pd-fora-git-premium-redesign-pokhrelniroj94-7012s-projects.vercel.app"
-    response = TestClient(app).options(
-        "/api/merge",
-        headers={
-            "Origin": origin,
-            "Access-Control-Request-Method": "POST",
-            "Access-Control-Request-Headers": "content-type",
-        },
-    )
-    assert response.status_code == 200
-    assert response.headers.get("access-control-allow-origin") == origin
-
-
-def test_current_and_future_project_vercel_preview_origins_are_allowed_by_cors():
-    from fastapi.testclient import TestClient
-
-    allowed_origin = "https://pd-fora-k13ztdyzf-pokhrelniroj94-7012s-projects.vercel.app"
-    response = TestClient(app).options(
-        "/api/merge",
-        headers={
-            "Origin": allowed_origin,
-            "Access-Control-Request-Method": "POST",
-            "Access-Control-Request-Headers": "content-type",
-        },
-    )
-    assert response.status_code == 200
-    assert response.headers.get("access-control-allow-origin") == allowed_origin
-
-    hostile_origin = "https://pd-fora-preview-pokhrelniroj94-7012s-projects.vercel.app.attacker.test"
-    hostile = TestClient(app).options(
-        "/api/merge",
-        headers={
-            "Origin": hostile_origin,
-            "Access-Control-Request-Method": "POST",
-            "Access-Control-Request-Headers": "content-type",
-        },
-    )
-    assert hostile.headers.get("access-control-allow-origin") != hostile_origin
-
-
 def _cors_preflight(origin: str):
     return TestClient(app).options(
         "/api/merge",
@@ -476,8 +435,11 @@ def _cors_preflight(origin: str):
     )
 
 
-@pytest.mark.parametrize("origin", ["https://pdora.tech", "https://pd-fora.vercel.app"])
-def test_current_and_legacy_production_origins_are_allowed_by_cors(origin):
+@pytest.mark.parametrize(
+    "origin",
+    ["https://pdora.tech", "http://localhost:3000", "http://127.0.0.1:3000"],
+)
+def test_production_and_local_origins_are_allowed_by_cors(origin):
     response = _cors_preflight(origin)
 
     assert response.status_code == 200
@@ -486,9 +448,17 @@ def test_current_and_legacy_production_origins_are_allowed_by_cors(origin):
 
 @pytest.mark.parametrize(
     "origin",
-    ["http://pdora.tech", "https://pdora.tech.attacker.test", "https://evil-pdora.tech"],
+    [
+        "http://pdora.tech",
+        "https://pdora.tech.attacker.test",
+        "https://evil-pdora.tech",
+        # Retired origins and preview deployments are no longer allowed.
+        "https://pd-fora.vercel.app",
+        "https://niroj.com.np",
+        "https://pd-fora-k13ztdyzf-pokhrelniroj94-7012s-projects.vercel.app",
+    ],
 )
-def test_pdora_lookalike_origins_are_rejected_by_cors(origin):
+def test_pdora_lookalike_and_retired_origins_are_rejected_by_cors(origin):
     response = _cors_preflight(origin)
 
     assert response.status_code == 400

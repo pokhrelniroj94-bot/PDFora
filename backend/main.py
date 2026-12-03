@@ -116,22 +116,10 @@ app.add_middleware(
         "http://127.0.0.1:3000",
         "http://localhost:3001",
         "http://127.0.0.1:3001",
-
-        # Production
+        # Production frontend. The retired pd-fora.vercel.app hostname redirects at the
+        # Vercel edge, so browsers never call this API from it.
         "https://pdora.tech",
-        # Legacy domain, kept while it redirects to pdora.tech.
-        "https://pd-fora.vercel.app",
-        "https://niroj.com.np",
-        "https://www.niroj.com.np",
-        "https://www.pd-fora.vercel.app",
-
-        # Vercel preview
-        "https://pd-fora-dagpxk1pb-pokhrelniroj94-7012s-projects.vercel.app",
-        "https://pd-fora-git-premium-redesign-pokhrelniroj94-7012s-projects.vercel.app",
     ],
-    # Allow only this project's Vercel preview hostnames, including per-deployment URLs.
-    # The exact team suffix and full HTTPS origin are anchored to avoid lookalike domains.
-    allow_origin_regex=r"^https://pd-fora-[a-z0-9-]+-pokhrelniroj94-7012s-projects\.vercel\.app$",
     allow_credentials=False,
     allow_methods=["GET", "POST"],
     allow_headers=["Content-Type"],

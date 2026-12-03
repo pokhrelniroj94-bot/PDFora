@@ -44,8 +44,6 @@ if ($pythonVersion -ne "3.12") {
 
 Write-Host "PDFora local validation (no GitHub Actions billing required)" -ForegroundColor Green
 
-Invoke-Check "Legacy Express syntax" "node" @("--check", (Join-Path $backend "backend\server.js"))
-
 if (-not (Test-Path $venvPython)) {
     Invoke-Check "Create backend virtual environment" "python" @("-m", "venv", (Join-Path $backend ".venv"))
 }

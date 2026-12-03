@@ -1,6 +1,5 @@
 import Link from "next/link";
 import AdsterraNative from "../../components/AdsterraNative";
-import AdsterraSkyscraper from "../../components/AdsterraSkyscraper";
 import BlogPopunder from "../../components/BlogPopunder";
 import BlogToolCTA from "../../../components/BlogToolCTA";
 import type { Metadata } from "next";
@@ -95,8 +94,6 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
           )}
           <p className="mt-5 text-xs text-slate-500">Published by Pdora · Last updated {new Date(post.updated + "T00:00:00Z").toLocaleDateString("en", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</p>
         </header>
-        <div className="mt-6"><AdsterraSkyscraper /></div>
-
         <div className="mt-6 space-y-6">
           {post.sections.map((section) => (
             <section key={section.heading} className="rounded-3xl border border-slate-200 bg-white p-5 sm:p-8">

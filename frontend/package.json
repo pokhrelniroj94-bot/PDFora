@@ -9,7 +9,7 @@
     "lint": "eslint",
     "verify:tools": "node scripts/verify-tool-catalog.mjs && node scripts/verify-ashtakoota.mjs",
     "test": "jest",
-    "tools:test": "node scripts/tool-adapter.test.mjs && node scripts/tool-ui-regression.test.mjs && node scripts/calculator-input-editability.test.mjs && node scripts/calculator-math-regression.test.mjs && node scripts/sip-calculator-content.test.mjs && node scripts/security-consent-regression.test.mjs && node scripts/nepali-catalog-metadata.test.mjs",
+    "tools:test": "node scripts/tool-adapter.test.mjs && node scripts/tool-ui-regression.test.mjs && node scripts/calculator-input-editability.test.mjs && node scripts/calculator-math-regression.test.mjs && node scripts/sip-calculator-content.test.mjs && node scripts/security-consent-regression.test.mjs && node scripts/nepali-catalog-metadata.test.mjs && node scripts/catalog-tool-seo-content.test.mjs",
     "audit:functional": "node scripts/functional-audit.mjs",
     "seo:audit": "npx --yes tsx scripts/seo-audit.ts",
     "seo:audit:strict": "npx --yes tsx scripts/seo-audit.ts --strict",

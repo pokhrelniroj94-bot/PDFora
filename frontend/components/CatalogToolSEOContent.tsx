@@ -72,6 +72,140 @@ export default function CatalogToolSEOContent({
   guideSlug?: string;
 }) {
   const uniqueFaqItems = questions.slice(0, 4);
+
+  if (tool.slug === "gcd-lcm-calculator") {
+    return <article className="mx-auto max-w-4xl px-4 pb-14 sm:px-6"><div className="space-y-6">
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <p className="text-xs font-bold uppercase tracking-widest text-teal-700">Math utility</p>
+        <h2 className="mt-2 text-2xl font-black text-slate-950">Find the greatest common divisor and least common multiple</h2>
+        <p className="mt-4 leading-8 text-slate-700">Enter two integers to calculate their greatest common divisor (GCD) and least common multiple (LCM). The GCD is the largest positive integer that divides both inputs without a remainder. The LCM is the smallest positive integer that is a multiple of both inputs.</p>
+      </section>
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">How to use the GCD and LCM calculator</h2>
+        <ol className="mt-4 list-decimal space-y-3 pl-5 leading-8 text-slate-700">
+          <li>Enter the first whole-number integer.</li>
+          <li>Enter the second whole-number integer.</li>
+          <li>Run the calculator and read both the GCD and LCM results.</li>
+          <li>Check the GCD by confirming that it divides each input exactly.</li>
+          <li>For two positive inputs, verify that GCD multiplied by LCM equals the product of the inputs.</li>
+        </ol>
+      </section>
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">GCD and LCM formula with a worked example</h2>
+        <p className="mt-3 rounded-xl bg-slate-50 p-4 font-semibold leading-7 text-slate-900">For two positive integers: LCM(a, b) = (a × b) ÷ GCD(a, b).</p>
+        <p className="mt-4 leading-8 text-slate-700">For 12 and 18, the greatest common divisor is 6. Their least common multiple is (12 × 18) ÷ 6 = 36. The factors of 12 and 18 share 1, 2, 3 and 6; 6 is the greatest shared factor, while 36 is the smallest positive number divisible by both.</p>
+      </section>
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">When to use GCD or LCM</h2>
+        <p className="mt-3 leading-8 text-slate-700">Use GCD to reduce a fraction or divide quantities into the largest equal groups without leftovers. Use LCM to find a common denominator for fractions or the first time repeating schedules line up. The two results answer different questions: the GCD is about shared factors; the LCM is about shared multiples.</p>
+      </section>
+      <section className="rounded-2xl border border-amber-200 bg-amber-50 p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">Accuracy and input limitations</h2>
+        <p className="mt-3 leading-8 text-slate-700">This calculator is for integer arithmetic, not decimal measurements. Check how the tool validates zero and negative inputs before using those edge cases. The identity GCD × LCM = a × b is a useful cross-check for two positive integers; do not apply that positive-input explanation blindly to zero or invalid inputs.</p>
+      </section>
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">Frequently asked questions</h2>
+        <div className="mt-4 space-y-4">
+          <div><h3 className="font-bold text-slate-900">What is the difference between GCD and LCM?</h3><p className="mt-1 leading-7 text-slate-700">GCD is the largest integer that divides both inputs exactly. LCM is the smallest positive integer that both inputs divide into evenly.</p></div>
+          <div><h3 className="font-bold text-slate-900">What are the GCD and LCM of 12 and 18?</h3><p className="mt-1 leading-7 text-slate-700">Their GCD is 6 and their LCM is 36.</p></div>
+          <div><h3 className="font-bold text-slate-900">Can I enter decimal values?</h3><p className="mt-1 leading-7 text-slate-700">No. GCD and LCM are defined for integers. Use whole numbers in both fields.</p></div>
+          <div><h3 className="font-bold text-slate-900">How can I check the result?</h3><p className="mt-1 leading-7 text-slate-700">For two positive integers, multiply the GCD by the LCM and compare it with the product of the two inputs.</p></div>
+        </div>
+      </section>
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">Related maths tools</h2>
+        <div className="mt-4 flex flex-wrap gap-3">{related.map((item) => <Link key={item.slug} href={`/tools/${item.slug}`} className="rounded-lg border border-teal-200 px-3 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-50">{item.name}</Link>)}</div>
+      </section>
+    </div></article>;
+  }
+  if (tool.slug === "unix-timestamp-converter") {
+    return <article className="mx-auto max-w-4xl px-4 pb-14 sm:px-6"><div className="space-y-6">
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <p className="text-xs font-bold uppercase tracking-widest text-teal-700">Developer utility</p>
+        <h2 className="mt-2 text-2xl font-black text-slate-950">Convert Unix timestamps from seconds or milliseconds</h2>
+        <p className="mt-4 leading-8 text-slate-700">A Unix timestamp represents elapsed time from the Unix epoch, 1970-01-01 00:00:00 UTC. This converter interprets a timestamp in seconds or milliseconds and displays the corresponding UTC date and time. Use the source system&apos;s documented unit rather than guessing from the number alone.</p>
+      </section>
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">How to convert a Unix timestamp</h2>
+        <ol className="mt-4 list-decimal space-y-3 pl-5 leading-8 text-slate-700">
+          <li>Copy the numeric timestamp from the application, log or API response.</li>
+          <li>Confirm whether the source uses seconds or milliseconds.</li>
+          <li>Enter the value in the converter and run the tool.</li>
+          <li>Read the UTC date and time, including the millisecond portion when present.</li>
+          <li>Compare UTC with the intended local time zone before scheduling or debugging an event.</li>
+        </ol>
+      </section>
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">Unix epoch formula and example</h2>
+        <p className="mt-3 rounded-xl bg-slate-50 p-4 font-semibold leading-7 text-slate-900">Date in seconds = Unix timestamp. For millisecond timestamps, divide the value by 1,000 to obtain seconds from the epoch.</p>
+        <p className="mt-4 leading-8 text-slate-700">A timestamp of 0 represents 1970-01-01 00:00:00 UTC. A timestamp of 1,700,000,000 seconds represents 2023-11-14 22:13:20 UTC. The millisecond form of the same instant is 1,700,000,000,000.</p>
+      </section>
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">UTC versus local time</h2>
+        <p className="mt-3 leading-8 text-slate-700">Unix time is anchored to UTC. Your computer or application may display the same instant in a local time zone, so the calendar date and clock time can differ even though the underlying moment is identical. Check the time-zone label and daylight-saving rules when comparing logs from different locations.</p>
+      </section>
+      <section className="rounded-2xl border border-amber-200 bg-amber-50 p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">Common mistakes and limitations</h2>
+        <p className="mt-3 leading-8 text-slate-700">Do not paste a 13-digit millisecond value into a field that expects seconds, or multiply a seconds value by 1,000 twice. Ten digits often indicate seconds and thirteen digits often indicate milliseconds for modern dates, but digit count is only a clue. Follow the format documented by the source system.</p>
+      </section>
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">Frequently asked questions</h2>
+        <div className="mt-4 space-y-4">
+          <div><h3 className="font-bold text-slate-900">What is a Unix timestamp?</h3><p className="mt-1 leading-7 text-slate-700">It is a count of time since 1970-01-01 00:00:00 UTC, expressed by the source as seconds or milliseconds.</p></div>
+          <div><h3 className="font-bold text-slate-900">How can I tell seconds from milliseconds?</h3><p className="mt-1 leading-7 text-slate-700">Modern timestamps commonly have about 10 digits in seconds or 13 digits in milliseconds, but check the API or system documentation to be certain.</p></div>
+          <div><h3 className="font-bold text-slate-900">Why is my local time different from UTC?</h3><p className="mt-1 leading-7 text-slate-700">Your time zone applies an offset to the same UTC instant. Daylight-saving rules may also change that offset during the year.</p></div>
+        </div>
+      </section>
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">Related developer tools</h2>
+        <div className="mt-4 flex flex-wrap gap-3">{related.map((item) => <Link key={item.slug} href={`/tools/${item.slug}`} className="rounded-lg border border-teal-200 px-3 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-50">{item.name}</Link>)}</div>
+      </section>
+    </div></article>;
+  }
+  if (tool.slug === "random-number-generator") {
+    return <article className="mx-auto max-w-4xl px-4 pb-14 sm:px-6"><div className="space-y-6">
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <p className="text-xs font-bold uppercase tracking-widest text-teal-700">Math utility</p>
+        <h2 className="mt-2 text-2xl font-black text-slate-950">Generate random integers within an inclusive range</h2>
+        <p className="mt-4 leading-8 text-slate-700">Choose a minimum and maximum value to generate random whole numbers within that range. Both endpoints are included. The generator uses the browser&apos;s cryptographic random source where supported, but it is not a certified drawing service for regulated lotteries, contests or gambling.</p>
+      </section>
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">How to use the random number generator</h2>
+        <ol className="mt-4 list-decimal space-y-3 pl-5 leading-8 text-slate-700">
+          <li>Enter the lowest integer allowed in the minimum field.</li>
+          <li>Enter the highest integer allowed in the maximum field.</li>
+          <li>Set Count to choose how many results to generate.</li>
+          <li>Remember that repeated values can occur when generating several results; this workspace does not provide a separate no-duplicates setting.</li>
+          <li>Generate the numbers and check that each result is within the requested range.</li>
+        </ol>
+      </section>
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">Inclusive range example</h2>
+        <p className="mt-3 leading-8 text-slate-700">For a minimum of 1 and maximum of 6, every result must be an integer from 1 through 6. The values 1 and 6 are valid outcomes because the range is inclusive. If you generate several values, repeats are possible unless the tool explicitly prevents duplicates.</p>
+      </section>
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">Randomness and responsible use</h2>
+        <p className="mt-3 leading-8 text-slate-700">A browser cryptographic random source is designed for unpredictable values, but a general-purpose online generator does not provide the independent audit, published rules, tamper evidence or supervision required by regulated prize draws. Use an approved and auditable process for official lotteries, competitions or other high-stakes selections.</p>
+      </section>
+      <section className="rounded-2xl border border-amber-200 bg-amber-50 p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">Accuracy and limitations</h2>
+        <p className="mt-3 leading-8 text-slate-700">The output is random, so repeated runs will normally produce different sequences. A result is not a prediction and does not guarantee a particular outcome. If the browser does not support the required cryptographic random source, check the tool&apos;s message rather than treating an unsupported result as secure.</p>
+      </section>
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">Frequently asked questions</h2>
+        <div className="mt-4 space-y-4">
+          <div><h3 className="font-bold text-slate-900">Are the minimum and maximum included?</h3><p className="mt-1 leading-7 text-slate-700">Yes. An inclusive range can return either endpoint as well as any valid integer between them.</p></div>
+          <div><h3 className="font-bold text-slate-900">Can generated numbers repeat?</h3><p className="mt-1 leading-7 text-slate-700">Yes. The current workspace does not provide a separate no-duplicates setting, so repeated values are possible.</p></div>
+          <div><h3 className="font-bold text-slate-900">Is this suitable for an official lottery?</h3><p className="mt-1 leading-7 text-slate-700">No. Regulated draws need a documented, independently auditable process and must follow the relevant rules.</p></div>
+        </div>
+      </section>
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">Related maths tools</h2>
+        <div className="mt-4 flex flex-wrap gap-3">{related.map((item) => <Link key={item.slug} href={`/tools/${item.slug}`} className="rounded-lg border border-teal-200 px-3 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-50">{item.name}</Link>)}</div>
+      </section>
+    </div></article>;
+  }
+
   if (tool.slug === "reading-time-calculator") {
     return <article className="mx-auto max-w-4xl px-4 pb-14 sm:px-6"><div className="space-y-6">
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8"><p className="text-xs font-bold uppercase tracking-widest text-teal-700">Reading utility</p><h2 className="mt-2 text-2xl font-black text-slate-950">Estimate the time needed to read an article or document</h2><p className="mt-4 leading-8 text-slate-700">A reading time estimate helps readers decide whether to start an article, report or lesson. It uses the text length and a selected reading speed; it does not measure comprehension or guarantee how long an individual will take.</p></section>

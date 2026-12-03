@@ -29,7 +29,7 @@ for (const phrase of ["1970-01-01 00:00:00 UTC", "seconds or milliseconds", "1,7
 assert.ok(timestamp.includes("2023-11-14 22:13:20 UTC"), "Timestamp worked example must match Unix epoch arithmetic");
 
 const random = block("random-number-generator", "reading-time-calculator");
-for (const phrase of ["inclusive range", "cryptographic random source", "minimum and maximum", "regulated", "unique-values"]) {
+for (const phrase of ["inclusive range", "cryptographic random source", "minimum and maximum", "regulated", "does not provide a separate no-duplicates setting"]) {
   assert.ok(random.toLowerCase().includes(phrase.toLowerCase()), "Random-number guide must include " + phrase);
 }
 assert.ok(random.includes("from 1 through 6"), "Random-number example must make both endpoints explicit");

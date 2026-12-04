@@ -2,14 +2,9 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import dynamic from "next/dynamic";
 import AdsterraNative from "../app/components/AdsterraNative";
 import { allTools, type Tool } from "../lib/tool-directory";
 import BrandMark from "./BrandMark";
-
-const NepalMarketNews = dynamic(() => import("../components/NepalMarketNews"), {
-  loading: () => <div className="grid min-h-40 place-items-center rounded-3xl border border-white/10 bg-slate-900/5 text-sm text-slate-500">Loading Nepal market updates…</div>,
-});
 
 const categories = ["All", ...Array.from(new Set(["PDF", ...allTools.map((tool) => tool.category)])).sort((a, b) => a === "PDF" ? -1 : b === "PDF" ? 1 : a.localeCompare(b))];
 
@@ -394,23 +389,6 @@ export default function HomePageClient() {
       </section>
 
       {/* Non-intrusive ad after the main tool discovery area */}
-
-      {/* NEPAL MARKET UPDATES */}
-      <section className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
-        <div className="mb-5">
-          <p className="text-xs font-black uppercase tracking-widest text-rose-600">Nepal market desk</p>
-          <h2 className="mt-1 text-2xl font-black">NEPSE, IPO &amp; Nepal market news</h2>
-          <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600">Automatically refreshed market headlines, IPO updates and practical Nepal finance tools. Verify market-sensitive information with the official source.</p>
-        </div>
-        <div className="mb-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          <Link href="/tools/nepse-market-news" className="rounded-2xl border border-rose-200 bg-rose-50 p-4 font-bold text-rose-900 hover:bg-rose-100">📰 NEPSE &amp; IPO News <span className="mt-1 block text-xs font-medium">Latest headlines</span></Link>
-          <Link href="/tools/nepal-share-calculator" className="rounded-2xl border border-slate-200 bg-white p-4 font-bold hover:border-teal-400">📈 Share Profit Calculator <span className="mt-1 block text-xs font-medium text-slate-500">Buy, sell &amp; charges</span></Link>
-          <Link href="/tools/nepse-dividend-calculator" className="rounded-2xl border border-slate-200 bg-white p-4 font-bold hover:border-teal-400">💸 Dividend Calculator <span className="mt-1 block text-xs font-medium text-slate-500">Cash &amp; bonus estimate</span></Link>
-          <Link href="/tools/nepal-forex-rates" className="rounded-2xl border border-slate-200 bg-white p-4 font-bold hover:border-teal-400">💱 NRB Forex Rates <span className="mt-1 block text-xs font-medium text-slate-500">Official buying &amp; selling</span></Link>
-          <Link href="/market" className="rounded-2xl border border-teal-200 bg-teal-50 p-4 font-bold text-teal-950 hover:border-teal-400">📊 NEPSE Market Dashboard <span className="mt-1 block text-xs font-medium text-teal-800">Index charts, stock prices &amp; market movers</span></Link>
-        </div>
-        <NepalMarketNews />
-      </section>
 
 
 

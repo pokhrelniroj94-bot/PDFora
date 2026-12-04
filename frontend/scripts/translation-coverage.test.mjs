@@ -32,7 +32,12 @@ test("translation coverage report is conservative and tied to the current commit
   assert.equal(report.locales.ne.blogCoverage.percent, 100);
   assert.ok(report.locales.ne.blogCoverage.percent > 0);
 
-  for (const locale of ["hi", "bn", "ur", "ar", "es", "fr", "de", "pt", "zh", "ja"]) {
+  assert.equal(report.locales.hi.published, true, "Hindi is intentionally published");
+  assert.equal(report.locales.hi.status, "Published");
+  assert.equal(report.locales.hi.translatedRoutes, 175);
+  assert.equal(report.locales.hi.pdfGuideCoverage.translated, 49);
+
+  for (const locale of ["bn", "ur", "ar", "es", "fr", "de", "pt", "zh", "ja"]) {
     assert.equal(report.locales[locale].published, false, `${locale} must remain unpublished`);
     assert.equal(report.locales[locale].translatedRoutes, 0);
     assert.equal(report.locales[locale].routeCoveragePercent, 0);

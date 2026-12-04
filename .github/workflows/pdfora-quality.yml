@@ -52,7 +52,11 @@ jobs:
         run: node scripts/audit-production-dependencies.mjs
       - name: Read-only production security, privacy and SEO smoke checks
         id: production-smoke
+        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
         continue-on-error: true
+        env:
+          PDFORA_PRODUCTION_URL: https://pdora.tech
+          PDFORA_EXPECT_CANONICAL_ORIGIN: https://pdora.tech
         run: node scripts/production-security-smoke.mjs
       - name: Install headless Chrome
         id: chrome

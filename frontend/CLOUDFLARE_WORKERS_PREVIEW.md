@@ -7,26 +7,26 @@ This is an isolated preview configuration for testing Pdora's Next.js frontend o
 - Repository: `pokhrelniroj94-bot/PDFora`
 - Root directory: `frontend`
 - Worker name: `pdora-preview` (kept separate from any production Worker)
-- Build command: `npm run cf:deploy`
+- Build command: `npm run cf:build` (build only; do not use `cf:deploy` as the dashboard build command)
 - Protect with Cloudflare Access: off for the initial public smoke test; enable if preview access should be restricted.
 - Set the non-secret environment variable `VERCEL_ENV=preview` for this preview project. The existing Next.js headers config uses it to send `X-Robots-Tag: noindex, follow` on preview responses. Do not reuse this setting for a future production Worker.
 
 ## Runtime and commands
 
-The frontend uses Next.js App Router and Next.js 16 `proxy.ts`. The Wrangler config points to the OpenNext Worker output and enables `nodejs_compat`.
+The frontend uses Next.js App Router and Next.js 16 `proxy.ts`. The Wrangler config points to the OpenNext Worker output and enables `nodejs_compat`. `open-next.config.ts` initializes the Cloudflare adapter with `defineCloudflareConfig()`.
 
 The scripts in `package.json` pin the OpenNext Cloudflare adapter to `1.20.19`:
 
-- `npm run cf:build` — build the Next.js app and transform it for Workers.
+- `npm run cf:build` — build the Next.js app and transform it for Workers without deploying.
 - `npm run cf:preview` — build and run locally in the Workers runtime.
-- `npm run cf:deploy` — build and deploy the isolated `pdora-preview` Worker.
+- `npm run cf:deploy` — build and deploy the isolated `pdora-preview` Worker; use only for an intentional deployment.
 - `npm run cf:upload` — build and upload a version without deploying it.
 
-OpenNext documents Next.js 16 support. Its current feature list describes Node.js middleware (the Next.js 16 `proxy.ts` convention) as experimental support since adapter `1.20.3`; therefore Pdora's locale-header proxy must be verified on the deployed preview. The adapter release is pinned rather than using `latest` so Cloudflare builds remain reproducible.
+OpenNext supports Next.js 16. The Next.js 16 `proxy.ts` / Node.js middleware path still needs explicit compatibility testing on Pdora's preview, especially locale-header behavior. The adapter release is pinned rather than using `latest`.
 
 ## Important validation gates
 
-A successful deployment is not approval for production. Verify all of these on the preview URL:
+A successful build or deployment is not approval for production. Verify all of these on the preview URL:
 
 1. Build completes, including the repository's existing `prebuild` checks.
 2. Cloudflare accepts the compressed Worker bundle under the Free plan's 3 MiB limit.

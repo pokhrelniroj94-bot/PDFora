@@ -50,6 +50,8 @@ const nepalBlogCount = (nepalBlogSource.match(/^\s*slug:\s*"/gm) ?? []).length;
 const nepaliLocalizedBlogCount = nepaliBlogArticleCount;
 const nepaliLocalizedStaticCount = routing.nepaliLocalizedNonToolPaths.filter((route) => ["/privacy", "/terms", "/about", "/contact"].includes(route)).length;
 const nepaliPdfRouteSlugs = Object.keys(nepaliRoutesModule.nepaliPdfRoutes);
+const hindiCatalogSlugs = new Set(Object.keys((await import("../lib/i18n/hindi-tool-seo.ts")).hindiToolSeo));
+const hindiPdfGuideModule = await import("../lib/i18n/tool-guides-hi.ts").catch(() => null);
 const nepaliLocalizedRouteCount = routing.nepaliLocalizedRoutePaths.size;
 const sharedUiLeafCount = countLeaves(sharedUi.getSharedUiCopy("en"));
 const nepaliSharedUiLeafCount = countLeaves(sharedUi.getSharedUiCopy("ne"));
@@ -74,6 +76,22 @@ const locales = Object.fromEntries(config.locales.map((locale) => {
       blogCoverage: { translated: editorialBlogCount + nepalBlogCount, total: editorialBlogCount + nepalBlogCount, percent: 100, note: "English source content; editorial review is not independently measured." },
       namespaceFiles: namespaceFiles.length,
       reviewStatus: "Source content; human editorial review not independently measured",
+    }];
+  }
+
+  if (locale === "hi") {
+    const hindiToolCount = hindiCatalogSlugs.size + nepaliPdfRouteSlugs.length;
+    return [locale, {
+      status: "Published",
+      published,
+      sourceRouteFiles: pageSourceFiles.length,
+      translatedRoutes: hindiToolCount,
+      routeCoveragePercent: null,
+      sharedUiModuleCoveragePercent: null,
+      pdfGuideCoverage: { translated: nepaliPdfRouteSlugs.length, total: englishGuideCount, percent: englishGuideCount ? Math.round((nepaliPdfRouteSlugs.length / englishGuideCount) * 10000) / 100 : 0 },
+      blogCoverage: { translated: 0, total: editorialBlogCount + nepalBlogCount, percent: 0, note: "Hindi blog editorial coverage is not measured by this report." },
+      namespaceFiles: namespaceFiles.length,
+      reviewStatus: "Hindi routes are published; native-speaker review is not independently measured",
     }];
   }
 
@@ -157,7 +175,8 @@ fs.writeFileSync(path.join(outputDir, "TRANSLATION_COVERAGE.json"), `${JSON.stri
 const rows = config.locales.map((locale) => {
   const item = locales[locale];
   const routes = item.translatedRoutes === null ? "Source language" : item.translatedRoutes;
-  return `| ${locale} | ${config.localeInfo[locale].englishName} | ${item.status} | ${routes} | ${item.sharedUiModuleCoveragePercent}% | ${item.pdfGuideCoverage.percent}% | ${item.blogCoverage.percent}% |`;
+  const sharedUi = item.sharedUiModuleCoveragePercent === null ? "Not measured" : `${item.sharedUiModuleCoveragePercent}%`;
+  return `| ${locale} | ${config.localeInfo[locale].englishName} | ${item.status} | ${routes} | ${sharedUi} | ${item.pdfGuideCoverage.percent}% | ${item.blogCoverage.percent}% |`;
 });
 const markdown = `# Translation coverage
 
@@ -173,7 +192,7 @@ Inventory: ${pageSourceFiles.length} frontend page source files, ${apiRouteSourc
 |---|---|---|---:|---:|---:|---:|---:|
 ${rows.join("\n")}
 
-Nepali currently has the homepage, 49 localized PDF routes, 117 localized utility routes, seven finance/news routes, two public-information routes, the localized NEPSE market dashboard, a localized Resume Builder, the localized blog index, ${nepaliLocalizedBlogCount} curated editorial articles, four localized legal/static pages and two Nepali-only astrology calculators. The astrology routes do not claim English hreflang equivalents. Generated catalog-tool guides remain noindex and are excluded from the editorial article count. Ten other locales remain unpublished and must stay out of sitemap and hreflang output until their pages and content are genuinely localized and reviewed.
+Nepali currently has the homepage, 49 localized PDF routes, 117 localized utility routes, seven finance/news routes, two public-information routes, the localized NEPSE market dashboard, a localized Resume Builder, the localized blog index, ${nepaliLocalizedBlogCount} curated editorial articles, four localized legal/static pages and two Nepali-only astrology calculators. Hindi is published with 49 PDF routes and its dedicated catalog utility routes; this report does not claim full native-speaker review or complete Hindi editorial blog coverage. The astrology routes do not claim English hreflang equivalents. Generated catalog-tool guides remain noindex and are excluded from the editorial article count. Nine other locales remain unpublished and must stay out of sitemap and hreflang output until their pages and content are genuinely localized and reviewed.
 `;
 fs.writeFileSync(path.join(outputDir, "TRANSLATION_COVERAGE.md"), markdown);
 console.log(markdown);

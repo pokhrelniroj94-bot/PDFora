@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import NepalMarketNews from "./NepalMarketNews";
 
 type ForexRate = { code: string; name: string; unit: number; buy: number; sell: number };
 type ForexResponse = { source: string; requestedDate: string; rateDate: string; publishedOn: string | null; updatedAt?: string; isStale?: boolean; notice?: string; rates: ForexRate[]; error?: string };
@@ -377,6 +376,5 @@ export default function NepalLiveTools({ slug, locale = "en" }: { slug: string; 
   if (slug === "nepal-electricity-bill-calculator") return <ElectricityTool locale={locale}/>;
   if (slug === "nepal-public-holidays-2083") return <HolidayTool locale={locale}/>;
   if (slug === "nepse-dividend-calculator") return <NepseDividendTool locale={locale}/>;
-  if (slug === "nepse-market-news") return <NepalMarketNews locale={locale}/>;
   return <p className="text-sm text-slate-600">Nepal tool not found.</p>;
 }

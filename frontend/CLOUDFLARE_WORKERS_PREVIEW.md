@@ -7,37 +7,33 @@ This is an isolated preview configuration for testing Pdora's Next.js frontend o
 - Repository: `pokhrelniroj94-bot/PDFora`
 - Root directory: `frontend`
 - Worker name: `pdora-preview` (kept separate from any production Worker)
+- Build command: `npm run cf:deploy`
 - Protect with Cloudflare Access: off for the initial public smoke test; enable if preview access should be restricted.
+- Set the non-secret environment variable `VERCEL_ENV=preview` for this preview project. The existing Next.js headers config uses it to send `X-Robots-Tag: noindex, follow` on preview responses. Do not reuse this setting for a future production Worker.
 
-## Runtime
+## Runtime and commands
 
-The frontend uses Next.js App Router. The Wrangler config points to the OpenNext Worker output and enables `nodejs_compat`.
+The frontend uses Next.js App Router and Next.js 16 `proxy.ts`. The Wrangler config points to the OpenNext Worker output and enables `nodejs_compat`.
 
-For a manual deployment from the frontend directory, use the OpenNext Cloudflare adapter's deploy command:
+The scripts in `package.json` pin the OpenNext Cloudflare adapter to `1.20.19`:
 
-```sh
-npx --yes @opennextjs/cloudflare@1.20.19 deploy
-```
+- `npm run cf:build` — build the Next.js app and transform it for Workers.
+- `npm run cf:preview` — build and run locally in the Workers runtime.
+- `npm run cf:deploy` — build and deploy the isolated `pdora-preview` Worker.
+- `npm run cf:upload` — build and upload a version without deploying it.
 
-For a local Workers-runtime preview:
-
-```sh
-npx --yes @opennextjs/cloudflare@1.20.19 build
-npx --yes wrangler@4.68.0 dev
-```
-
-Do not attach `pdora.tech` or change DNS during this preview stage.
+OpenNext documents Next.js 16 support. Its current feature list describes Node.js middleware (the Next.js 16 `proxy.ts` convention) as experimental support since adapter `1.20.3`; therefore Pdora's locale-header proxy must be verified on the deployed preview. The adapter release is pinned rather than using `latest` so Cloudflare builds remain reproducible.
 
 ## Important validation gates
 
-Before considering this preview production-ready, verify:
+A successful deployment is not approval for production. Verify all of these on the preview URL:
 
-1. Build completes with the existing frontend prebuild checks.
-2. English, Nepali, and Hindi home/tool routes render and return correct canonical/hreflang metadata.
-3. Sitemap and robots endpoints are correct.
-4. PDF upload and browser-side PDF tools work.
-5. API calls to the existing Render backend succeed with correct CORS.
-6. Sentry, ads, CSP, redirects, and response headers behave as intended.
-7. Compressed Worker size is within the Cloudflare Workers Free limit.
+1. Build completes, including the repository's existing `prebuild` checks.
+2. Cloudflare accepts the compressed Worker bundle under the Free plan's 3 MiB limit.
+3. English, Nepali, and Hindi home/tool routes render and the proxy adds the expected locale headers.
+4. Canonical, hreflang, sitemap, robots, and `X-Robots-Tag: noindex, follow` are correct.
+5. PDF upload and browser-side PDF tools work.
+6. API calls to the existing Render backend succeed with correct CORS.
+7. Sentry, ads, CSP, redirects, and response headers behave as intended.
 
-Cloudflare Free has a strict compressed Worker size limit. A successful build alone does not prove the app fits the Free plan or that every feature works. Keep Vercel and Render unchanged until all gates pass.
+Do not attach `pdora.tech` or change DNS during this preview stage. Keep Vercel and Render unchanged until every gate passes.

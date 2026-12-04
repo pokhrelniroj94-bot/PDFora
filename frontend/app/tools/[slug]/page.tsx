@@ -86,7 +86,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "hash-generator": { title: "Hash Generator – Create SHA-256 and SHA-1 Digests", description: "Generate SHA-256 or SHA-1 hashes from text in your browser. Learn the difference between hashing, encoding and encryption." },
     "image-compressor": { title: "Image Compressor – Reduce JPG, PNG & WebP File Size", description: "Compress JPEG, PNG and WebP images and review the balance between file size, dimensions and visual quality before download." },
     "image-format-converter": { title: "Image Converter – Convert PNG, JPG & WebP Online", description: "Convert images between PNG, JPEG and WebP formats. Check transparency, image quality and file size after conversion." },
-    "nepse-market-news": { title: "Nepal Stock Market News – NEPSE & IPO Updates", description: "Browse recent Nepal stock market and IPO headlines with publication dates and links to the original publishers. Verify notices with official sources." },
     "nepali-unicode-typing": { title: "Nepali Unicode Typing Tool – Type in Devanagari", description: "Type Nepali on an English keyboard using a Romanized or Traditional layout and get Unicode Devanagari text. Review spelling and conjuncts before use." },
     "currency-converter": { title: "Currency Converter – Convert NPR, USD, INR & More", description: "Convert currencies using the available public exchange-rate source. Check the rate timestamp and compare with bank fees and offered rates." },
     "meta-title-checker": { title: "SEO Title Checker – Meta Title & Google Preview | Pdora", description: "Check an SEO title tag, count characters, compare it with the page H1 and preview a Google search result. Google may rewrite title links." },
@@ -445,11 +444,6 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
       { q: "Where do the exchange rates come from?", a: "The tool requests the latest available published rates from the Nepal Rastra Bank official foreign-exchange API." },
       { q: "Why may the rate date be earlier than today?", a: "NRB may not publish a new rate on weekends or public holidays, so the latest available working-day rate is displayed." },
       { q: "Are these the exact rates at every bank?", a: "No. Individual banks, money changers and remittance providers may offer different rates and fees." }
-    ],
-    "nepse-market-news": [
-      { q: "Where do the market and IPO headlines come from?", a: "The page fetches Google News RSS search results for Nepal stock-market and IPO topics. Each headline links to the publisher; it is not an official NEPSE notice feed." },
-      { q: "Are headlines live NEPSE trading data?", a: "No. Headlines are automatically refreshed search results, not live prices, order-book data or confirmed corporate actions. Check NEPSE, SEBON, CDSC or the issuing company before acting." },
-      { q: "How often is the feed refreshed?", a: "The server caches feed responses for about 15 minutes and serves stale results briefly during provider interruptions." }
     ],
     "nepse-dividend-calculator": [
       { q: "How are cash dividends calculated?", a: "The estimate multiplies your eligible share quantity by the declared cash-dividend percentage and subtracts the editable withholding-tax assumption." },

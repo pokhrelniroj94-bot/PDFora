@@ -51,7 +51,6 @@ const nepaliLocalizedBlogCount = nepaliBlogArticleCount;
 const nepaliLocalizedStaticCount = routing.nepaliLocalizedNonToolPaths.filter((route) => ["/privacy", "/terms", "/about", "/contact"].includes(route)).length;
 const nepaliPdfRouteSlugs = Object.keys(nepaliRoutesModule.nepaliPdfRoutes);
 const hindiCatalogSlugs = new Set(Object.keys((await import("../lib/i18n/hindi-tool-seo.ts")).hindiToolSeo));
-const hindiPdfGuideModule = await import("../lib/i18n/tool-guides-hi.ts").catch(() => null);
 const nepaliLocalizedRouteCount = routing.nepaliLocalizedRoutePaths.size;
 const sharedUiLeafCount = countLeaves(sharedUi.getSharedUiCopy("en"));
 const nepaliSharedUiLeafCount = countLeaves(sharedUi.getSharedUiCopy("ne"));
@@ -80,7 +79,7 @@ const locales = Object.fromEntries(config.locales.map((locale) => {
   }
 
   if (locale === "hi") {
-    const hindiToolCount = hindiCatalogSlugs.size + nepaliPdfRouteSlugs.length;
+    const hindiToolCount = hindiCatalogSlugs.size + 1 + nepaliPdfRouteSlugs.length;
     return [locale, {
       status: "Published",
       published,

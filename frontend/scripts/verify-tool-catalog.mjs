@@ -57,7 +57,7 @@ assert.ok(nepalSlugs.length > 0, "Nepal tool catalog entries were not detected b
 const missingNepalGuides = nepalSlugs.filter((slug) => !nepalBlogPosts.includes('href: "/tools/' + slug + '"'));
 assert.deepEqual(missingNepalGuides, [], "Nepal tools without dedicated guides: " + missingNepalGuides.join(", "));
 assert.ok(blogPostsSource.indexOf("...nepalBlogPosts") < blogPostsSource.indexOf("...catalogGuides"), "Dedicated Nepal guides must take precedence over generated generic guides");
-const nepalSeoSlugs = ["nepali-date-converter","nepali-vat-calculator","nepal-land-area-converter","nepali-number-converter","nepal-phone-validator","gold-tola-gram-converter","nepali-calendar","nepali-digit-converter","loksewa-photo-resizer","neb-gpa-calculator","nepal-share-calculator","preeti-unicode-converter","nepal-forex-rates","nepal-salary-tax-calculator","nepal-electricity-bill-calculator","nepal-public-holidays-2083","nepali-unicode-typing","nepse-market-news","nepse-dividend-calculator"];
+const nepalSeoSlugs = ["nepali-date-converter","nepali-vat-calculator","nepal-land-area-converter","nepali-number-converter","nepal-phone-validator","gold-tola-gram-converter","nepali-calendar","nepali-digit-converter","loksewa-photo-resizer","neb-gpa-calculator","nepal-share-calculator","preeti-unicode-converter","nepal-forex-rates","nepal-salary-tax-calculator","nepal-electricity-bill-calculator","nepal-public-holidays-2083","nepali-unicode-typing","nepse-dividend-calculator"];
 const missingNepalSeo = nepalSeoSlugs.filter((slug) => !seoContent.includes('"'+slug+'"'));
 assert.deepEqual(missingNepalSeo, [], "Nepal tools without tool-specific SEO content: " + missingNepalSeo.join(", "));
 assert.ok(!toolPage.includes('"@type": "FAQPage"'), "Tool pages must not emit deprecated FAQ rich-result markup");
@@ -115,8 +115,6 @@ assert.ok(directoryComponent.includes('if(slug==="notes-to-pdf") return <NotesTo
 const marketApi = read("../app/api/nepse-market/route.ts");
 const marketDashboard = read("../components/NepseMarketDashboard.tsx");
 const marketPage = read("../app/market/page.tsx");
-const newsApi = read("../app/api/nepal-market-news/route.ts");
-const newsComponent = read("../components/NepalMarketNews.tsx");
 const pageImagesToolPage = read("../app/extract-page-images/page.tsx");
 assert.ok(marketApi.includes('read<unknown[]>("/data/market/live.json", 60)'), "NEPSE API must use the latest YONEPSE live quote file with a short cache");
 assert.ok(
@@ -137,9 +135,6 @@ assert.ok(marketDashboard.includes('60*1000'), "NEPSE dashboard must refresh quo
 assert.ok(marketDashboard.includes("not an exchange-authorized tick-by-tick trading terminal"), "NEPSE dashboard must disclose quote-feed limitations");
 assert.ok(marketPage.includes("NepseMarketDashboard"), "Dedicated NEPSE market dashboard route is missing");
 assert.ok(homepage.includes('href="/market"') && homepage.includes("NEPSE Market Dashboard"), "Homepage must link to the dedicated NEPSE market dashboard");
-assert.ok(newsApi.includes('/data/notify/disclosures.json') && newsApi.includes('/data/ipo/upcoming.json'), "News API must include official NEPSE disclosures and IPO data");
-assert.ok(newsApi.includes("Promise.allSettled"), "News API must preserve working feeds when another provider fails");
-assert.ok(newsComponent.includes("10 * 60 * 1000"), "News component must auto-refresh headlines every 10 minutes");
 assert.ok(pageImagesToolPage.includes("Render PDF Pages to PNG") && pageImagesToolPage.includes("Render every PDF page as a PNG image"), "Page-image tool must clearly describe full-page PNG rendering");
 assert.ok(nepalLiveTools.includes("Effective tax rate: {amount > 0 ?") && !nepalLiveTools.includes("Effective tax rate: ${amount > 0 ?"), "Nepal salary tax effective rate must display as a percentage, not currency");
 assert.ok(catalogSource.includes("Explore All PDF Tools") && catalogSource.includes("complete PDF toolkit"), "PDF tool catalogue must use an accurate count-free description of the available PDF tools");
@@ -147,7 +142,7 @@ const resumeTemplateBlock = resumeBuilder.match(/const templates = \[([\s\S]*?)\
 assert.ok(resumeTemplateBlock, "Resume Builder template list is missing");
 assert.equal([...resumeTemplateBlock[1].matchAll(/\bid:\s*"/g)].length, 20, "Resume Builder must expose 20 templates");
 assert.ok(catalogSource.includes("20 professional templates"), "Resume Builder catalogue must advertise the 20 available templates");
-assert.ok(homepage.indexOf("/* ALL TOOLS */") < homepage.indexOf("/* NEPAL MARKET UPDATES */"), "Homepage must put tools before market news");
+assert.ok(!homepage.includes("NEPAL MARKET UPDATES") && !homepage.includes("NepalMarketNews"), "Homepage must not render news feeds");
 assert.ok(homepage.includes('const categories = ["All", ...Array.from(new Set(["PDF", ...allTools.map((tool) => tool.category)]))'), "Homepage category filters must include every tool category");
 assert.ok(homepage.includes("searchResults.map(tool=>"), "Homepage search must show all matching tools");
 assert.ok(blogPostsSource.includes('slug: "qr-code-generator-guide"'), "QR Code Generator must have a dedicated people-first guide");

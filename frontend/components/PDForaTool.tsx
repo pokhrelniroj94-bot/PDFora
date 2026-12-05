@@ -12,6 +12,8 @@ import { hindiToolNames } from "../lib/i18n/pdf-tool-names-hi";
 import { hindiToolGuides } from "../lib/i18n/tool-guides-hi";
 import { getHindiPdfFieldText } from "../lib/i18n/pdf-tool-fields-hi";
 
+import { getPdfBrowserCopy } from "../lib/i18n/pdf-browser-messages";
+import { runPdfWorker, WorkerJobError } from "../lib/pdf-worker-client";
 import { ChangeEvent, DragEvent, useRef, useState } from "react";
 
 const API_URL =
@@ -156,13 +158,15 @@ export default function PDForaTool({
 
     try {
       if (browserOnly) {
-        const worker = new Worker(new URL("../app/tools/pdfWorker.ts", import.meta.url), { type: "module" });
-        const result = await new Promise<{ blob?: Blob; error?: string }>((resolve, reject) => {
-          worker.onmessage = (event: MessageEvent<{ blob?: Blob; error?: string }>) => resolve(event.data);
-          worker.onerror = () => reject(new Error(locale === "ne" ? "ब्राउजर प्रोसेसिङ सुरु हुन सकेन।" : locale === "hi" ? "ब्राउज़र में प्रोसेसिंग शुरू नहीं हो सकी।" : "Browser processing could not start."));
-          worker.postMessage({ cmd: { type: "merge" }, files });
-        }).finally(() => worker.terminate());
-        if (result.error || !result.blob) throw new Error(result.error || ui.processingFailed);
+        let result: { blob: Blob };
+        try {
+          result = await runPdfWorker({ type: "merge" }, files);
+        } catch (error) {
+          const copy = getPdfBrowserCopy(locale);
+          const code = error instanceof WorkerJobError ? error.code : "UNKNOWN";
+          // Report the browser failure; merge never falls back to an upload automatically.
+          throw new Error(locale === "en" && error instanceof Error && code === "INVALID_PDF" ? error.message : copy.errors[code] ?? copy.errors.UNKNOWN);
+        }
         const localUrl = window.URL.createObjectURL(result.blob);
         const link = document.createElement("a");
         link.href = localUrl;
@@ -254,7 +258,9 @@ export default function PDForaTool({
       setMessage(
         timedOut
           ? ui.serverTimeout
-          : error instanceof TypeError
+          : browserOnly && error instanceof Error
+            ? error.message
+            : error instanceof TypeError
             ? ui.connectionFailed
             : locale === "ne" || locale === "hi"
               ? ui.processingFailed

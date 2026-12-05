@@ -419,7 +419,10 @@ async function imagesToPdf(files: File[], onProgress?: (p: PdfProgress) => void)
 async function loadPdf(file: File, options: { updateMetadata: boolean }): Promise<PDFDocument> {
   const bytes = await readFileBytes(file);
   try {
-    return await PDFDocument.load(bytes, { updateMetadata: options.updateMetadata });
+    const doc = await PDFDocument.load(bytes, { updateMetadata: options.updateMetadata });
+    // pdf-lib is lenient while parsing; touching the page tree surfaces broken files here.
+    doc.getPages();
+    return doc;
   } catch (err) {
     const message = err instanceof Error ? err.message : "";
     if (/encrypted/i.test(message)) throw new PdfProcessingError("ENCRYPTED", `${file.name} is password-protected. Unlock it first, then try again.`);

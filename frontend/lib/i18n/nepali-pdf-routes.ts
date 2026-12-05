@@ -76,6 +76,8 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "description": "Convert JPG, PNG and WebP images into a single PDF document.",
     "downloadName": "Pdora-Images.pdf",
     "component": "niroj",
+    "multiple": true,
+    "fieldName": "files",
     "accept": "image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp"
   },
   "pdf-to-excel": {

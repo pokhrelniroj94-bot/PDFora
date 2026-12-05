@@ -1,5 +1,8 @@
 const nepaliFieldCopy: Record<string, string> = {
   "Page ranges (e.g. 1-3,4-6)": "पृष्ठ दायरा (जस्तै: 1-3,4-6)",
+  // Text drawn into the PDF must stay Latin: the PDF standard fonts cannot render Devanagari.
+  "DRAFT": "DRAFT",
+  "CASE-": "CASE-",
   "Background text": "पृष्ठभूमिको पाठ",
   "Background color (preset)": "पृष्ठभूमिको रङ (पूर्वनिर्धारित)",
   "Number of blank pages to add": "थप्नुपर्ने खाली पृष्ठ संख्या",

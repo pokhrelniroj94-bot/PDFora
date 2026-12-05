@@ -19,9 +19,9 @@ I </div>
 
         <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
           Convert JPG, JPEG, PNG and WebP images into a single PDF
-          document online. JPG, JPEG and PNG files are processed in your
-          browser; WebP files may use the Pdora processing service. Check
-          the tool&apos;s notice for the selected formats.
+          document online. JPG, JPEG, PNG and WebP images are processed in
+          your browser and are not uploaded to Pdora&apos;s processing server.
+          Very large images may be slow on phones with little memory.
         </p>
       </div>
 
@@ -69,8 +69,8 @@ I </div>
           </h2>
 
           <p className="mt-2 text-sm leading-6 text-slate-600">
-            Select your images and create a PDF. JPG, JPEG and PNG are processed
-            in your browser; WebP may use the Pdora processing service.
+            Select your images and create a PDF. All supported formats,
+            including WebP, are processed in your browser.
           </p>
         </div>
 
@@ -126,9 +126,9 @@ I </div>
           </h3>
 
           <p className="mt-2 text-sm leading-6 text-slate-600">
-            JPG, JPEG and PNG stay in your browser for processing. WebP
-            files use the compatible processing-service path; check the
-            privacy notice before selecting them.
+            JPG, JPEG, PNG and WebP images stay on your device. WebP images
+            are converted to PNG in your browser before the PDF is built, and
+            phone photos keep their camera orientation.
           </p>
         </div>
 
@@ -185,7 +185,7 @@ I </div>
         Select one or more PNG images using the Pdora Images to PDF tool.
         Select the images and process them to create a PDF document that
         can be downloaded to your device. JPG, JPEG and PNG files are handled
-        locally in your browser; WebP may use the processing service.
+        locally in your browser, including WebP.
       </p>
 
       <h2 className="mt-10 text-2xl font-black">

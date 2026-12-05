@@ -17,7 +17,7 @@ export default function PrivacyPage() {
         <h1 className="mb-4 text-4xl font-bold">Privacy Policy</h1>
 
         <p className="mb-8 text-gray-600">
-          Last updated: November 15, 2026
+          Last updated: December 5, 2026
         </p>
 
         <section className="space-y-6 leading-7">
@@ -39,9 +39,14 @@ export default function PrivacyPage() {
               Pdora uses different processing methods depending on the tool and the
               selected format or options. Tools explicitly marked as browser-based process
               files on your device and do not send those files to Pdora&apos;s processing server
-              for that operation. Other tools, or unsupported options within a tool, may send
-              selected files to Pdora&apos;s processing service. Always read the processing and
-              privacy notice shown on the individual tool before choosing a file.
+              for that operation. Tools that need server-side libraries (for example compression,
+              PDF-to-Word or PDF-to-image conversion, password protection and repair) send the
+              selected files to Pdora&apos;s processing service. If a browser-based tool cannot
+              process a file, Pdora does not upload it automatically; the tool explains the problem
+              and only sends the file to the processing service if you choose that option. Tools that
+              show live rates or market data request that data from external sources without sending
+              your files. Always read the processing and privacy notice shown on the individual tool
+              before choosing a file.
             </p>
             <p className="mt-2">
               For requests handled by the processing service, request-scoped temporary

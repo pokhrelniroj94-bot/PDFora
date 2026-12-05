@@ -1,3 +1,7 @@
+/**
+ * @jest-environment node
+ */
+// Node 22 provides File, Blob, TextEncoder and Buffer natively; jsdom does not expose all of them.
 import {
   PDFArray,
   PDFDict,

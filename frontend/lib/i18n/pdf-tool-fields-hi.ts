@@ -6,6 +6,9 @@
  */
 const hindiFieldCopy: Record<string, string> = {
   "Page ranges (e.g. 1-3,4-6)": "पृष्ठ सीमा (जैसे: 1-3,4-6)",
+  // Text drawn into the PDF must stay Latin: the PDF standard fonts cannot render Devanagari.
+  "DRAFT": "DRAFT",
+  "CASE-": "CASE-",
   "Background text": "पृष्ठभूमि का टेक्स्ट",
   "Background color (preset)": "पृष्ठभूमि का रंग (पहले से तय)",
   "Number of blank pages to add": "जोड़ने के लिए खाली पृष्ठों की संख्या",

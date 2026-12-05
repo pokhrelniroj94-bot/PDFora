@@ -86,16 +86,16 @@ assert.ok(niroj.includes('imageUpload ? "Choose image files" : "Choose PDF files
 assert.ok(niroj.includes('(endpoint === "/api/images-to-pdf" || browserOnly)') && niroj.includes("The combined size of all selected images must not exceed 50 MB."), "Images to PDF must enforce the 50 MB combined limit for both browser and service paths");
 
 const imagesToPdfPage = read("../app/images-to-pdf/page.tsx");
-assert.ok(imagesToPdfPage.includes("JPG, JPEG and PNG files are processed in your") && imagesToPdfPage.includes("WebP files may use the Pdora processing service"), "Images to PDF must distinguish browser-supported formats from WebP service fallback");
+assert.ok(imagesToPdfPage.includes("WebP images are processed in") && !/WebP[^.]*(may use|use the) (the )?(Pdora )?processing.service/i.test(imagesToPdfPage), "Images to PDF must describe WebP as browser-processed, not as a service fallback");
 const watermarkPage = read("../app/watermark/page.tsx");
-assert.ok(watermarkPage.includes("compatible ASCII watermark text") && watermarkPage.includes("Nepali characters") && watermarkPage.includes("may not render correctly"), "Watermark must disclose ASCII browser processing and the limitations of service fallback text");
+assert.ok(watermarkPage.includes("not supported yet") && !watermarkPage.includes("is sent to the processing"), "Watermark must disclose the Latin-only limitation without claiming a server fallback");
 const signPage = read("../app/sign-pdf/page.tsx");
 assert.ok(signPage.includes("basic English/ASCII characters") && signPage.includes("not a certificate-based digital signature"), "Typed signature must disclose its character and signature-type limitations");
-assert.ok(niroj.includes("Processing depends on image format") && niroj.includes("WebP files use the Pdora processing service"), "Images to PDF must explain its format-dependent processing before file selection");
-assert.ok(niroj.includes('file.type ? file.type === "image/jpeg" || file.type === "image/png"'), "Images to PDF must not treat a WebP MIME file with a JPG filename as a local JPEG");
-assert.ok(niroj.includes("Processing depends on watermark text") && niroj.includes("Local typed-signature processing"), "Conditional text-based PDF tools must not show a blanket server-processing claim before input");
-assert.ok(niroj.includes(String.raw`endpoint === "/api/sign" && !/^[\x20-\x7E]+$/.test(value.trim())`) && niroj.includes("the PDF will not be uploaded"), "Unsupported typed-signature characters must be rejected before any file upload");
-assert.ok(niroj.includes('case "/api/delete-pages": return { type: "deletePages", pages: value } as const;'), "Delete Pages must be wired to the browser worker when local processing is advertised");
+const modes = read("../lib/pdf-processing-modes.ts");
+assert.ok(niroj.includes('processingModeFor(endpoint) === "browser"') && niroj.includes("buildBrowserCommand(endpoint, value, extraValues)"), "Niroj77Tool must derive routing and notices from the shared processing-mode registry");
+assert.ok(!/fetch\(/.test(niroj.slice(niroj.indexOf("async function runBrowserJob"), niroj.indexOf("async function runServerJob"))), "The browser job path must never call fetch");
+assert.ok(niroj.includes("setServerOffer(") && niroj.includes("onClick={runServerJob}"), "A server retry after a browser failure must require an explicit user click");
+assert.ok(modes.includes('"/api/delete-pages"') && modes.includes('case "/api/delete-pages":'), "Delete Pages must be wired to the browser worker when local processing is advertised");
 const pdfWorker = read("../app/tools/pdfWorkerImpl.ts");
 assert.ok(pdfWorker.includes('case "deletePages":'), "Delete Pages browser processing must have a matching worker implementation");
 

@@ -37,3 +37,8 @@ A successful build or deployment is not approval for production. Verify all of t
 7. Sentry, ads, CSP, redirects, and response headers behave as intended.
 
 Do not attach `pdora.tech` or change DNS during this preview stage. Keep Vercel and Render unchanged until every gate passes.
+
+
+## Git-connected build trigger
+
+Cloudflare Workers Builds runs a new build when a commit is pushed to the configured Production branch (`cloudflare-workers-setup`). Confirm the deployment's source branch and commit before diagnosing a missing npm script; older deployments may still show `master` even after the Production branch setting is changed.

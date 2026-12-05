@@ -20,6 +20,14 @@
       "service": "pdfora-preview"
     }
   ],
+  "previews": {
+    "services": [
+      {
+        "binding": "WORKER_SELF_REFERENCE",
+        "service": "pdfora-preview-staging"
+      }
+    ]
+  },
   "env": {
     "staging": {
       "workers_dev": true,

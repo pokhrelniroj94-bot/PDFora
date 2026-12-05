@@ -22,7 +22,7 @@
     "i18n:nepali-audit": "node scripts/nepali-source-audit.mjs",
     "cf:build": "npm install --no-save --package-lock=false @opennextjs/cloudflare@1.20.19 && npx --yes @opennextjs/cloudflare@1.20.19 build",
     "cf:preview": "npm install --no-save --package-lock=false @opennextjs/cloudflare@1.20.19 && npx --yes @opennextjs/cloudflare@1.20.19 build && npx --yes @opennextjs/cloudflare@1.20.19 preview",
-    "cf:preview:deploy": "npx wrangler deploy --env staging && npx wrangler preview",
+    "cf:preview:deploy": "npx wrangler preview",
     "cf:deploy": "npm install --no-save --package-lock=false @opennextjs/cloudflare@1.20.19 && npx --yes @opennextjs/cloudflare@1.20.19 build && npx --yes @opennextjs/cloudflare@1.20.19 deploy",
     "cf:upload": "npm install --no-save --package-lock=false @opennextjs/cloudflare@1.20.19 && npx --yes @opennextjs/cloudflare@1.20.19 build && npx --yes @opennextjs/cloudflare@1.20.19 upload"
   },

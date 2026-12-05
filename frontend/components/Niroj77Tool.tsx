@@ -31,7 +31,7 @@ type Props = {
   formPlaceholder?: string;
   queryField?: string;
   queryDefault?: string;
-  extraFields?: { name: string; label: string; placeholder?: string; defaultValue?: string; multiline?: boolean }[];
+  extraFields?: { name: string; label: string; placeholder?: string; defaultValue?: string; multiline?: boolean; options?: { value: string; label: string }[] }[];
   showSeoContent?: boolean;
 };
 
@@ -350,6 +350,28 @@ export default function NirojToolsTool({
 
       const blob = await response.blob();
 
+      let completionMessage = ui.completed;
+      if (endpoint === "/api/compress") {
+        const originalBytes = Number(response.headers.get("X-Original-Size")) || files[0]?.size || 0;
+        const finalBytes = Number(response.headers.get("X-Compressed-Size")) || blob.size;
+        const reduced = response.headers.get("X-Compression-Reduced") === "true";
+        const percent = Number(response.headers.get("X-Compression-Percent")) || 0;
+        const formatSize = (bytes: number) => bytes >= 1024 * 1024
+          ? `${(bytes / (1024 * 1024)).toFixed(2)} MB`
+          : `${(bytes / 1024).toFixed(1)} KB`;
+        completionMessage = reduced
+          ? (locale === "ne"
+            ? `कम्प्रेस सफल: ${formatSize(originalBytes)} → ${formatSize(finalBytes)} (${percent.toFixed(1)}% घट्यो)।`
+            : locale === "hi"
+              ? `कम्प्रेशन सफल: ${formatSize(originalBytes)} → ${formatSize(finalBytes)} (${percent.toFixed(1)}% कम)।`
+              : `Compression complete: ${formatSize(originalBytes)} → ${formatSize(finalBytes)} (${percent.toFixed(1)}% smaller).`)
+          : (locale === "ne"
+            ? `फाइल प्रक्रिया भयो, तर आकार घटेन। मूल आकार ${formatSize(originalBytes)} नै डाउनलोड गरिएको छ।`
+            : locale === "hi"
+              ? `फ़ाइल प्रोसेस हुई, लेकिन आकार कम नहीं हुआ। मूल ${formatSize(originalBytes)} फ़ाइल डाउनलोड की गई है।`
+              : `Compression ran, but this PDF could not be made smaller. The original (${formatSize(originalBytes)}) was downloaded.`);
+      }
+
       const downloadURL = window.URL.createObjectURL(blob);
 
       const link = document.createElement("a");
@@ -365,7 +387,7 @@ export default function NirojToolsTool({
 
       setFiles([]);
       if (inputRef.current) inputRef.current.value = "";
-      setMessage(ui.completed);
+      setMessage(completionMessage);
       trackConsentAwareEvent("tool_complete", { tool_slug: currentSlug, tool_category: "pdf", processing_mode: "server" });
     } catch (error) {
       trackConsentAwareEvent("tool_error", { tool_slug: currentSlug, tool_category: "pdf", processing_mode: browserOnly ? "browser" : "server" });
@@ -389,7 +411,7 @@ export default function NirojToolsTool({
   }
 
   const success =
-    message === ui.completed || (browserOnly && (message.startsWith("फाइल ब्राउजरमै") || message.startsWith("Processed locally") || message.startsWith("PDF parts were created locally") || message.startsWith("PDF भागहरू ब्राउजरमै")));
+    (message === ui.completed || message.startsWith("Compression complete:") || message.startsWith("कम्प्रेस सफल:") || message.startsWith("कम्प्रेशन सफल:")) || (browserOnly && (message.startsWith("फाइल ब्राउजरमै") || message.startsWith("Processed locally") || message.startsWith("PDF parts were created locally") || message.startsWith("PDF भागहरू ब्राउजरमै")));
 
   return (
     <div className="pdfora-workspace min-h-screen text-slate-950">
@@ -555,7 +577,11 @@ export default function NirojToolsTool({
           {localizedExtraFields.map((field) => (
             <div key={field.name} className="mt-4">
               <label className="mb-2 block text-sm font-bold" htmlFor={field.name}>{field.label}</label>
-              {field.multiline ? (
+              {field.options ? (
+                <select id={field.name} value={extraValues[field.name] || field.defaultValue || ""} onChange={(event) => setExtraValues((current) => ({ ...current, [field.name]: event.target.value }))} className="min-h-12 w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none focus:border-teal-500 focus:ring-4 focus:ring-teal-100">
+                  {field.options.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}
+                </select>
+              ) : field.multiline ? (
                 <textarea id={field.name} value={extraValues[field.name] || ""} onChange={(event) => setExtraValues((current) => ({ ...current, [field.name]: event.target.value }))} placeholder={field.placeholder || field.label} rows={5} className="w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none focus:border-teal-500 focus:ring-4 focus:ring-teal-100" />
               ) : (
                 <input id={field.name} value={extraValues[field.name] || ""} onChange={(event) => setExtraValues((current) => ({ ...current, [field.name]: event.target.value }))} placeholder={field.placeholder || field.label} className="min-h-12 w-full rounded-xl border border-slate-200 bg-white px-4 text-sm outline-none focus:border-teal-500 focus:ring-4 focus:ring-teal-100" />

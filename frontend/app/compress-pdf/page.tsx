@@ -39,6 +39,18 @@ export default function Page() {
               description="Reduce PDF file size for easier sharing, uploading and storage."
               multiple={false}
               downloadName="Pdora-Compressed.pdf"
+              extraFields={[
+                {
+                  name: "level",
+                  label: "Compression strength",
+                  defaultValue: "recommended",
+                  options: [
+                    { value: "low", label: "Low — better image quality" },
+                    { value: "recommended", label: "Recommended — balanced" },
+                    { value: "strong", label: "Strong — smaller file, lower image quality" },
+                  ],
+                },
+              ]}
             />
           </div>
         </div>

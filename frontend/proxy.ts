@@ -8,7 +8,11 @@ export function proxy(request: NextRequest) {
   requestHeaders.set("x-pdfora-locale", locale);
   requestHeaders.set("x-pdfora-lang", localeInfo[locale].htmlLang);
   requestHeaders.set("x-pdfora-dir", localeInfo[locale].dir);
-  return NextResponse.next({ request: { headers: requestHeaders } });
+  const response = NextResponse.next({ request: { headers: requestHeaders } });
+  if (request.nextUrl.hostname.endsWith(".workers.dev")) {
+    response.headers.set("X-Robots-Tag", "noindex, nofollow");
+  }
+  return response;
 }
 
 export const config = {

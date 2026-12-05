@@ -2,9 +2,11 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import test from "node:test";
+import { fileURLToPath } from "node:url";
 
-const matrixPath = path.resolve(new URL("../../docs/i18n/TOOL_LANGUAGE_COVERAGE_MATRIX.json", import.meta.url).pathname);
+const matrixPath = path.resolve(fileURLToPath(new URL("../../docs/i18n/TOOL_LANGUAGE_COVERAGE_MATRIX.json", import.meta.url)));
 const report = JSON.parse(fs.readFileSync(matrixPath, "utf8"));
+const resolveScriptPath = (relative) => path.resolve(fileURLToPath(new URL(relative, import.meta.url)));
 
 test("tool-language matrix accounts for every configured locale and unique tool", () => {
   assert.equal(report.counts.locales, 12);
@@ -52,19 +54,19 @@ test("tool-language matrix accounts for every configured locale and unique tool"
     assert.equal(row?.humanReview, "native-review-not-assessed");
   }
 
-  const englishCatalog = fs.readFileSync(path.resolve(new URL("../components/toolCatalog.ts", import.meta.url).pathname), "utf8");
-  const englishWorkspace = fs.readFileSync(path.resolve(new URL("../components/AllTools.tsx", import.meta.url).pathname), "utf8");
-  const browserOnlyWorkspacePath = path.resolve(new URL("../components/BrowserOnlyGrowthTools.tsx", import.meta.url).pathname);
+  const englishCatalog = fs.readFileSync(resolveScriptPath("../components/toolCatalog.ts"), "utf8");
+  const englishWorkspace = fs.readFileSync(resolveScriptPath("../components/AllTools.tsx"), "utf8");
+  const browserOnlyWorkspacePath = resolveScriptPath("../components/BrowserOnlyGrowthTools.tsx");
   for (const slug of ["email-signature-generator","timezone-meeting-planner","image-dpi-calculator","video-bitrate-calculator","markdown-table-generator"]) {
     assert.ok(englishCatalog.includes(`slug:"${slug}"`), `${slug} must remain in the English catalog`);
   }
   assert.ok(englishWorkspace.includes("BrowserOnlyGrowthTools"), "Restored browser-only utilities must be routed to their workspace");
-  const qrWorkspace = fs.readFileSync(path.resolve(new URL("../components/QRCodeGenerator.tsx", import.meta.url).pathname), "utf8");
+  const qrWorkspace = fs.readFileSync(resolveScriptPath("../components/QRCodeGenerator.tsx"), "utf8");
   for (const locale of ["en","ne","hi","bn","ur","ar","es","fr","de","pt","zh","ja"]) assert.ok(qrWorkspace.includes(locale+":"), `QR interface must include ${locale}`);
   assert.ok(qrWorkspace.includes("QRCodeGenerator") && qrWorkspace.includes("whatsapp") && qrWorkspace.includes("vcard") && qrWorkspace.includes("event"), "QR workspace must support the full content formats");
   assert.equal(fs.existsSync(browserOnlyWorkspacePath), true, "Restored browser-only workspace source must exist");
 
-  const localizedToolPage = fs.readFileSync(path.resolve(new URL("../app/[locale]/tools/[slug]/page.tsx", import.meta.url).pathname), "utf8");
+  const localizedToolPage = fs.readFileSync(resolveScriptPath("../app/[locale]/tools/[slug]/page.tsx"), "utf8");
   for (const slug of ["currency-converter","image-compressor","image-format-converter","password-generator","uuid-generator","regex-tester","jwt-decoder","color-picker-palette","color-contrast-checker","css-minifier","meta-title-checker","meta-description-checker","keyword-density-checker","robots-txt-generator","sitemap-generator","open-graph-preview","preeti-unicode-converter","nepali-unicode-typing"]) {
     const metadataKeys = localizedToolPage.match(new RegExp(`"${slug}"\\s*:`, "g")) ?? [];
     assert.ok(metadataKeys.length >= 2, `${slug} must have both a Nepali title and description`);
@@ -73,7 +75,7 @@ test("tool-language matrix accounts for every configured locale and unique tool"
   assert.ok(localizedToolPage.includes('NepaliRemainingToolsWorkspace slug={toolSlug}'));
   assert.ok(localizedToolPage.includes('<NepaliTypingTool locale="ne" />'));
   assert.ok(localizedToolPage.includes("<NepaliBrowserOnlyGrowthTools"));
-  const nepaliBrowserWorkspace = fs.readFileSync(path.resolve(new URL("../components/NepaliBrowserOnlyGrowthTools.tsx", import.meta.url).pathname), "utf8");
+  const nepaliBrowserWorkspace = fs.readFileSync(resolveScriptPath("../components/NepaliBrowserOnlyGrowthTools.tsx"), "utf8");
   assert.ok(nepaliBrowserWorkspace.includes('locale="ne"'));
   const browserToolSource = fs.readFileSync(browserOnlyWorkspacePath, "utf8");
   for (const translatedLabel of ["पूरा नाम", "बैठकको मिति", "तस्बिरको चौडाइ (पिक्सेल)", "भिडियो अवधि (मिनेट)", "Markdown नतिजा"]) assert.ok(browserToolSource.includes(translatedLabel), `Missing Nepali copy: ${translatedLabel}`);

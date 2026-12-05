@@ -129,6 +129,9 @@ app.add_middleware(
         "Content-Disposition",
         "X-Original-Size",
         "X-Compressed-Size",
+        "X-Compression-Reduced",
+        "X-Compression-Percent",
+        "X-Compression-Level",
     ],
 )
 

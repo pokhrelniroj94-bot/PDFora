@@ -29,7 +29,7 @@ if (forexResponse.status === 502) {
   check("NRB forex endpoint responds HTTP 200", forexResponse.status === 200, String(forexResponse.status));
 }
 check("NEPSE endpoint responds HTTP 200", nepseResponse.status === 200, String(nepseResponse.status));
-check("Nepal market news endpoint responds HTTP 200", newsResponse.status === 200, String(newsResponse.status));
+check("Nepal market news endpoint is disabled", newsResponse.status === 410, String(newsResponse.status));
 check("NRB rejects invalid dates", invalidForex.status === 400, String(invalidForex.status));
 check("NEPSE rejects malformed symbols", invalidNepse.status === 400, String(invalidNepse.status));
 
@@ -66,17 +66,6 @@ if (nepseResponse.ok) {
   check("NEPSE output contains real stock/index rows", (Array.isArray(nepse.stocks) && nepse.stocks.length > 0) ||
     (Array.isArray(nepse.indices) && nepse.indices.length > 0),
     JSON.stringify({ stocks: nepse.stocks?.length || 0, indices: nepse.indices?.length || 0, partial: nepse.partial }));
-}
-
-if (newsResponse.ok) {
-  const news = await newsResponse.json();
-  const stories = [...(Array.isArray(news.market) ? news.market : []), ...(Array.isArray(news.ipo) ? news.ipo : [])];
-  check("Nepal news has dated source-linked items", stories.length > 0 && stories.every((item) =>
-    item.title && /^https:\/\//.test(item.link || "") && Number.isFinite(Date.parse(item.publishedAt || ""))),
-    "items=" + stories.length);
-  check("Nepal news items are not future-dated", stories.every((item) => Date.parse(item.publishedAt) <= Date.now() + 120000));
-  check("Nepal news source freshness is bounded", news.maxAgeDays === 30,
-    "maxAgeDays=" + news.maxAgeDays);
 }
 
 const report = {

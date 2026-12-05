@@ -231,7 +231,6 @@ test("Nepali utility workspace contains real localized calculator surfaces", () 
 test("Nepali market and finance surfaces contain localized rendered UI", () => {
   const dashboard = fs.readFileSync(path.join(frontendRoot, "components", "NepseMarketDashboard.tsx"), "utf8");
   const finance = fs.readFileSync(path.join(frontendRoot, "components", "NepalLiveTools.tsx"), "utf8");
-  const news = fs.readFileSync(path.join(frontendRoot, "components", "NepalMarketNews.tsx"), "utf8");
   for (const phrase of ["NEPSE बजार ड्यासबोर्ड", "बजार डेटा अद्यावधिक गर्नुहोस्", "उच्च माग", "सूचीबद्ध कम्पनीहरू"]) {
     assert.ok(dashboard.includes(phrase), `Nepali dashboard must include: ${phrase}`);
   }
@@ -242,9 +241,7 @@ test("Nepali market and finance surfaces contain localized rendered UI", () => {
   for (const phrase of ["ऋण EMI क्याल्कुलेटर", "चक्रवृद्धि ब्याज तथा SIP क्याल्कुलेटर", "छुट प्रतिशत क्याल्कुलेटर"]) {
     assert.ok(calculators.includes(phrase), `Nepali financial calculator must include: ${phrase}`);
   }
-  for (const phrase of ["विश्व समाचार र नेपाल बजार समाचार", "समाचार अद्यावधिक गर्नुहोस्", "NEPSE तथा बजार अद्यावधिक"]) {
-    assert.ok(news.includes(phrase), `Nepali market news UI must include: ${phrase}`);
-  }
+  assert.ok(!dashboard.includes("NepalMarketNews") && !dashboard.includes("बजार अद्यावधिक"), "NEPSE dashboard must not render news feeds");
 });
 
 test("all localized Nepali catalog tools have localized metadata", () => {

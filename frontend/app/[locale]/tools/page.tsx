@@ -61,7 +61,7 @@ const names: Record<string, string> = {
   "text-to-slug":"पाठबाट URL Slug बनाउने","nepal-phone-validator":"नेपाल मोबाइल नम्बर जाँच","gold-tola-gram-converter":"तोला र ग्राम रूपान्तरण",
   "nepali-calendar":"नेपाली पात्रो","loksewa-photo-resizer":"लोकसेवा फोटो आकार मिलाउने","nepse-technical-analysis":"NEPSE प्राविधिक विश्लेषण",
   "nepal-forex-rates":"नेपाल राष्ट्र बैंक विनिमय दर","nepal-salary-tax-calculator":"नेपाल तलब तथा आयकर हिसाब",
-  "nepse-dividend-calculator":"NEPSE लाभांश तथा बोनस शेयर हिसाब","nepse-market-news":"NEPSE तथा बजार समाचार",
+  "nepse-dividend-calculator":"NEPSE लाभांश तथा बोनस शेयर हिसाब",
   "loan-emi-calculator":"ऋण EMI हिसाब","compound-interest-sip-calculator":"चक्रवृद्धि ब्याज तथा SIP हिसाब","discount-percentage-calculator":"छुट प्रतिशत हिसाब",
   "nepal-electricity-bill-calculator":"विद्युत् बिल क्याल्कुलेटर","nepal-public-holidays-2083":"नेपालका सार्वजनिक बिदा २०८३",
 };

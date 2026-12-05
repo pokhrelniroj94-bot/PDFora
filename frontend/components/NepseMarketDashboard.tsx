@@ -2,7 +2,6 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import NepalMarketNews from "./NepalMarketNews";
 
 type Stock = { symbol: string; name: string; ltp: number; previous_close: number; change: number; percent_change: number; high: number; low: number; volume: number; turnover: number; trades: number; last_updated?: string };
 type Index = { index: string; currentValue?: number; close: number; high: number; low: number; previousClose: number; change: number; perChange: number; generatedTime?: string };
@@ -223,7 +222,7 @@ export default function NepseMarketDashboard({ locale = "en" }: { locale?: "en" 
           <Link href="/nepse-lab" className="shrink-0 rounded-xl bg-teal-800 px-5 py-3 text-sm font-bold text-white hover:bg-teal-900">{ne ? "विश्लेषण खोल्नुहोस्" : "Open Stock Analyzer"} →</Link>
         </div>
       </section>
-      <section className={card}><h2 className="text-xl font-black">{ne ? "नेपाल बजार अद्यावधिक" : "Nepal market updates"}</h2><div className="mt-4"><NepalMarketNews locale={locale}/></div><div className="mt-5 flex flex-wrap gap-4 text-sm font-semibold"><Link href={ne ? "/ne/tools/nepse-market-news" : "/tools/nepse-market-news"} className="text-teal-700 underline">{ne ? "NEPSE तथा IPO समाचार" : "NEPSE & IPO news"}</Link><Link href={ne ? "/ne/tools/nepse-dividend-calculator" : "/tools/nepse-dividend-calculator"} className="text-teal-700 underline">{ne ? "लाभांश क्याल्कुलेटर" : "Dividend calculator"}</Link><Link href={ne ? "/ne/tools/nepal-share-calculator" : "/tools/nepal-share-calculator"} className="text-teal-700 underline">{ne ? "शेयर नाफा क्याल्कुलेटर" : "Share profit calculator"}</Link><a href="https://www.nepalstock.com.np/" target="_blank" rel="noreferrer" className="text-teal-700 underline">{ne ? "आधिकारिक NEPSE" : "Official NEPSE"}</a></div></section>
+      <section className={card}><h2 className="text-xl font-black">{ne ? "नेपाल बजारका उपयोगी लिङ्क" : "Nepal market resources"}</h2><div className="mt-5 flex flex-wrap gap-4 text-sm font-semibold"><Link href={ne ? "/ne/tools/nepse-dividend-calculator" : "/tools/nepse-dividend-calculator"} className="text-teal-700 underline">{ne ? "लाभांश क्याल्कुलेटर" : "Dividend calculator"}</Link><Link href={ne ? "/ne/tools/nepal-share-calculator" : "/tools/nepal-share-calculator"} className="text-teal-700 underline">{ne ? "शेयर नाफा क्याल्कुलेटर" : "Share profit calculator"}</Link><a href="https://www.nepalstock.com.np/" target="_blank" rel="noreferrer" className="text-teal-700 underline">{ne ? "आधिकारिक NEPSE" : "Official NEPSE"}</a></div></section>
       <p className="pb-8 text-xs leading-5 text-slate-500">Data source: YONEPSE public dataset, which republishes exchange and community data. Verify prices, notices and corporate actions with NEPSE before making investment decisions. Pdora does not provide investment advice.</p>
     </div>
   </main>;

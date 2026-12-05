@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "pdora-preview",
+  "name": "pdfora-preview",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-12-04",
   "compatibility_flags": [
@@ -17,7 +17,7 @@
   "services": [
     {
       "binding": "WORKER_SELF_REFERENCE",
-      "service": "pdora-preview"
+      "service": "pdfora-preview"
     }
   ]
 }

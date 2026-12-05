@@ -31,6 +31,8 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     title: "Split PDF",
     description: "Split a PDF or extract selected pages into a new PDF document.",
     downloadName: "Pdora-Split.pdf",
+    formField: "pages",
+    formPlaceholder: "Page ranges (e.g. 1-3,4-6)",
     component: "niroj",
   },
   "compress-pdf": {

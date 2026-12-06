@@ -119,6 +119,8 @@ app.add_middleware(
         # Production frontend. The retired pd-fora.vercel.app hostname redirects at the
         # Vercel edge, so browsers never call this API from it.
         "https://pdora.tech",
+        # Cloudflare Workers preview used to validate the migrated frontend.
+        "https://pdfora-preview.pokhrelniroj94.workers.dev",
     ],
     allow_credentials=False,
     allow_methods=["GET", "POST"],

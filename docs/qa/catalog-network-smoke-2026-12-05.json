@@ -1,0 +1,1518 @@
+[
+  {
+    "slug": "qr-code-generator",
+    "name": "QR Code Generator",
+    "category": "Utilities",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "resume-builder",
+    "name": "Professional Resume & CV Builder",
+    "category": "Career Tools",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 8,
+    "clicked": 11,
+    "rendered": true
+  },
+  {
+    "slug": "loan-emi-calculator",
+    "name": "Loan & EMI Calculator",
+    "category": "Finance",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 3,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "compound-interest-sip-calculator",
+    "name": "Compound Interest & SIP Calculator",
+    "category": "Finance",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 4,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "discount-percentage-calculator",
+    "name": "Discount & Percentage Calculator",
+    "category": "Finance",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 4,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "currency-converter",
+    "name": "Currency Converter",
+    "category": "Finance",
+    "requests": [
+      "/api/consent-region",
+      "/api/currency-rates"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "word-character-counter",
+    "name": "Word & Character Counter",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "case-converter",
+    "name": "Case Converter",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 4,
+    "rendered": true
+  },
+  {
+    "slug": "lorem-ipsum-generator",
+    "name": "Lorem Ipsum Generator",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "text-diff-checker",
+    "name": "Text Diff Checker",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "json-formatter-validator",
+    "name": "JSON Formatter & Validator",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "base64-encoder-decoder",
+    "name": "Base64 Encoder & Decoder",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "url-encoder-decoder",
+    "name": "URL Encoder & Decoder",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "hash-generator",
+    "name": "Hash Generator",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "image-compressor",
+    "name": "Image Compressor",
+    "category": "Image",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "image-format-converter",
+    "name": "Image Format Converter",
+    "category": "Image",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 0,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "color-picker-palette",
+    "name": "Color Picker & Palette Generator",
+    "category": "Image",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 0,
+    "clicked": 5,
+    "rendered": true
+  },
+  {
+    "slug": "percentage-change-calculator",
+    "name": "Percentage Change Calculator",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "average-calculator",
+    "name": "Average Calculator",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "ratio-simplifier",
+    "name": "Ratio Simplifier",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "fraction-calculator",
+    "name": "Fraction Calculator",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 5,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "unit-converter",
+    "name": "Unit Converter",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 3,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "age-calculator",
+    "name": "Age Calculator",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "date-difference-calculator",
+    "name": "Date Difference Calculator",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "time-duration-calculator",
+    "name": "Time Duration Calculator",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "remove-duplicate-lines",
+    "name": "Remove Duplicate Lines",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "sort-lines",
+    "name": "Sort Text Lines",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "reverse-text",
+    "name": "Reverse Text Generator",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "text-to-slug",
+    "name": "Text to URL Slug Converter",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "whitespace-cleaner",
+    "name": "Whitespace Cleaner",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "character-frequency",
+    "name": "Character Frequency Counter",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "password-generator",
+    "name": "Password Generator",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "uuid-generator",
+    "name": "UUID Generator",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 0,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "html-encoder-decoder",
+    "name": "HTML Encoder & Decoder",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "regex-tester",
+    "name": "Regex Tester",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 3,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "jwt-decoder",
+    "name": "JWT Decoder",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "color-contrast-checker",
+    "name": "Color Contrast Checker",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 0,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "css-minifier",
+    "name": "CSS Minifier",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "json-to-csv",
+    "name": "JSON to CSV Converter",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "meta-title-checker",
+    "name": "SEO Meta Title Checker",
+    "category": "SEO",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 4,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "meta-description-checker",
+    "name": "Meta Description Checker",
+    "category": "SEO",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 3,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "keyword-density-checker",
+    "name": "Keyword Density Checker",
+    "category": "SEO",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "robots-txt-generator",
+    "name": "Robots.txt Generator",
+    "category": "SEO",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "sitemap-generator",
+    "name": "XML Sitemap Generator",
+    "category": "SEO",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "open-graph-preview",
+    "name": "Open Graph Preview Tool",
+    "category": "SEO",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 4,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "profit-margin-calculator",
+    "name": "Profit Margin Calculator",
+    "category": "Business",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "markup-calculator",
+    "name": "Markup Calculator",
+    "category": "Business",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "break-even-calculator",
+    "name": "Break-even Calculator",
+    "category": "Business",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 3,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "sales-tax-calculator",
+    "name": "Sales Tax Calculator",
+    "category": "Business",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 3,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "salary-breakdown-calculator",
+    "name": "Salary Breakdown Calculator",
+    "category": "Business",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "savings-goal-calculator",
+    "name": "Savings Goal Calculator",
+    "category": "Business",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 4,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "url-query-parser",
+    "name": "URL Query String Parser",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "xml-formatter-validator",
+    "name": "XML Formatter & Validator",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "notes-to-pdf",
+    "name": "Notes to PDF",
+    "category": "PDF",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "word-frequency-counter",
+    "name": "Word Frequency Counter",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "reading-time-calculator",
+    "name": "Reading Time Calculator",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 3,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "line-counter",
+    "name": "Line Counter",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "sentence-counter",
+    "name": "Sentence Counter",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "email-extractor",
+    "name": "Email Extractor",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "url-extractor",
+    "name": "URL Extractor",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "phone-number-extractor",
+    "name": "Phone Number Extractor",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "number-extractor",
+    "name": "Number Extractor",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "hashtag-extractor",
+    "name": "Hashtag Extractor",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "remove-duplicate-words",
+    "name": "Remove Duplicate Words",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "find-replace-text",
+    "name": "Find and Replace Text",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 3,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "text-to-binary",
+    "name": "Text to Binary Converter",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "binary-to-text",
+    "name": "Binary to Text Converter",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "text-to-hex",
+    "name": "Text to Hex Converter",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "hex-to-text",
+    "name": "Hex to Text Converter",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "morse-code-translator",
+    "name": "Morse Code Translator",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "palindrome-checker",
+    "name": "Palindrome Checker",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "acronym-generator",
+    "name": "Acronym Generator",
+    "category": "Text",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "camel-case-converter",
+    "name": "Camel Case Converter",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "snake-case-converter",
+    "name": "Snake Case Converter",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "kebab-case-converter",
+    "name": "Kebab Case Converter",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "html-tag-stripper",
+    "name": "HTML Tag Stripper",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "csv-to-json",
+    "name": "CSV to JSON Converter",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "json-to-yaml",
+    "name": "JSON to YAML Converter",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "json-escape-unescape",
+    "name": "JSON Escape and Unescape Tool",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "url-validator",
+    "name": "URL Validator",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "email-validator",
+    "name": "Email Validator",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "password-strength-checker",
+    "name": "Password Strength Checker",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "bmi-calculator",
+    "name": "BMI Calculator",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "bmr-calculator",
+    "name": "BMR Calculator",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 4,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "tip-calculator",
+    "name": "Tip Calculator",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 3,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "split-bill-calculator",
+    "name": "Split Bill Calculator",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 3,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "simple-interest-calculator",
+    "name": "Simple Interest Calculator",
+    "category": "Finance",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 3,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "commission-calculator",
+    "name": "Commission Calculator",
+    "category": "Business",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "hourly-to-salary-calculator",
+    "name": "Hourly to Salary Calculator",
+    "category": "Business",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "percentage-of-number-calculator",
+    "name": "Percentage of a Number Calculator",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "gcd-lcm-calculator",
+    "name": "GCD and LCM Calculator",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "prime-number-checker",
+    "name": "Prime Number Checker",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "random-number-generator",
+    "name": "Random Number Generator",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 3,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "dice-roller",
+    "name": "Dice Roller",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "unix-timestamp-converter",
+    "name": "Unix Timestamp Converter",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "date-add-subtract-calculator",
+    "name": "Date Add or Subtract Calculator",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "business-days-calculator",
+    "name": "Business Days Calculator",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "px-rem-converter",
+    "name": "PX to REM Converter",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 3,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "aspect-ratio-calculator",
+    "name": "Aspect Ratio Calculator",
+    "category": "Image",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "color-converter",
+    "name": "HEX RGB HSL Color Converter",
+    "category": "Image",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "css-gradient-generator",
+    "name": "CSS Gradient Generator",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "roman-numeral-converter",
+    "name": "Roman Numeral Converter",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "nepali-date-converter",
+    "name": "Nepali Date Converter (BS ↔ AD)",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "nepali-vat-calculator",
+    "name": "Nepal VAT Calculator (13%)",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "nepal-land-area-converter",
+    "name": "Ropani Aana Paisa Daam Converter",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 8,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "nepali-number-converter",
+    "name": "Nepali Number to Words Converter",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "nepal-phone-validator",
+    "name": "Nepal Mobile Number Checker",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "gold-tola-gram-converter",
+    "name": "Tola to Gram Converter",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "nepali-calendar",
+    "name": "Nepali Calendar (BS Patro)",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 1,
+    "rendered": true
+  },
+  {
+    "slug": "nepali-digit-converter",
+    "name": "Nepali Unicode Digit Converter",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "loksewa-photo-resizer",
+    "name": "Loksewa & Online Form Photo Resizer",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 0,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "neb-gpa-calculator",
+    "name": "NEB GPA Calculator",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 8,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "nepal-share-calculator",
+    "name": "NEPSE Share Buy/Sell Profit Calculator",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 7,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "preeti-unicode-converter",
+    "name": "Preeti ↔ Nepali Unicode Converter",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "nepal-forex-rates",
+    "name": "Nepal Rastra Bank Exchange Rates",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region",
+      "/api/nepal-forex"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "nepal-salary-tax-calculator",
+    "name": "Nepal Salary Tax Calculator FY 2083/84",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "nepal-electricity-bill-calculator",
+    "name": "Official ERC Electricity Bill Calculator – Nepal",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 0,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "nepal-public-holidays-2083",
+    "name": "Nepal Public Holidays Calendar 2083",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 5,
+    "rendered": true
+  },
+  {
+    "slug": "nepali-unicode-typing",
+    "name": "Nepali Unicode Typing Tool",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 2,
+    "rendered": true
+  },
+  {
+    "slug": "nepse-market-news",
+    "name": "NEPSE Market & IPO News",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region",
+      "/api/nepal-market-news",
+      "/api/global-news"
+    ],
+    "errors": [],
+    "inputs": 0,
+    "clicked": 3,
+    "rendered": true
+  },
+  {
+    "slug": "nepse-dividend-calculator",
+    "name": "NEPSE Dividend & Bonus Share Calculator",
+    "category": "Nepal",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 5,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "email-signature-generator",
+    "name": "Email Signature Generator",
+    "category": "Business",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 6,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "timezone-meeting-planner",
+    "name": "Time Zone Meeting Planner",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 2,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "image-dpi-calculator",
+    "name": "Image DPI & PPI Calculator",
+    "category": "Image",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 4,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "video-bitrate-calculator",
+    "name": "Video Bitrate Calculator",
+    "category": "Math",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 5,
+    "clicked": 0,
+    "rendered": true
+  },
+  {
+    "slug": "markdown-table-generator",
+    "name": "Markdown Table Generator",
+    "category": "Developer",
+    "requests": [
+      "/api/consent-region"
+    ],
+    "errors": [],
+    "inputs": 1,
+    "clicked": 0,
+    "rendered": true
+  }
+]

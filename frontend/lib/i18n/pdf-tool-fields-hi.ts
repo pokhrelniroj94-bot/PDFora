@@ -5,8 +5,11 @@
  * they remain fully editable by the user.
  */
 const hindiFieldCopy: Record<string, string> = {
+  "Page ranges (e.g. 1-3,4-6)": "पृष्ठ सीमा (जैसे: 1-3,4-6)",
+  // Text drawn into the PDF must stay Latin: the PDF standard fonts cannot render Devanagari.
+  "DRAFT": "DRAFT",
+  "CASE-": "CASE-",
   "Background text": "पृष्ठभूमि का टेक्स्ट",
-  "DRAFT": "मसौदा",
   "Background color (preset)": "पृष्ठभूमि का रंग (पहले से तय)",
   "Number of blank pages to add": "जोड़ने के लिए खाली पृष्ठों की संख्या",
   "Bookmarks (one per line: page:title)": "बुकमार्क (हर पंक्ति में: पृष्ठ:शीर्षक)",
@@ -17,7 +20,6 @@ const hindiFieldCopy: Record<string, string> = {
   "Skip first page (true/false)": "पहला पृष्ठ छोड़ें (true/false)",
   "Font size": "फ़ॉन्ट आकार",
   "Prefix (optional)": "उपसर्ग (वैकल्पिक)",
-  "CASE-": "केस-",
   "Number of digits": "अंकों की संख्या",
   "Margin in points (default 36)": "हाशिया (पॉइंट में, डिफ़ॉल्ट 36)",
   "Pages (all or e.g. 1,3,5)": "पृष्ठ (सभी या जैसे: 1,3,5)",

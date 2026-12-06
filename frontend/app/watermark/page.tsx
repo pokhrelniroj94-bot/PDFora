@@ -23,10 +23,10 @@ export default function Page() {
 
             <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
               Add a custom text watermark to your PDF document online.
-              Pdora supports browser processing for compatible ASCII watermark text.
-              Other text, including Nepali characters, is sent to the processing
-              service and may not render correctly with every font. Test with a
-              small sample and check the processing notice before using it.
+              The watermark is added in your browser and your PDF is not
+              uploaded to Pdora&apos;s processing server. Watermark text can use
+              Latin letters, numbers and common symbols; Nepali characters and
+              other scripts are not supported yet and are rejected before processing.
             </p>
           </div>
 
@@ -68,7 +68,7 @@ export default function Page() {
                 Easy to Use
               </h2>
               <p className="mt-2 text-sm leading-6 text-slate-600">
-                Upload a PDF, enter your watermark and process the file.
+                Choose a PDF, enter your watermark and process the file.
               </p>
             </div>
 
@@ -102,7 +102,7 @@ export default function Page() {
             <div className="rounded-3xl border border-slate-200 bg-white p-6">
               <span className="text-xs font-black text-blue-600">01</span>
               <h3 className="mt-3 text-base font-black">
-                Upload your PDF
+                Choose your PDF
               </h3>
               <p className="mt-2 text-sm leading-6 text-slate-600">
                 Select the PDF document you want to watermark.
@@ -140,16 +140,15 @@ export default function Page() {
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
             Pdora provides an online PDF watermark tool that lets you add
-            custom text to a PDF document. Compatible ASCII text can be
-            processed in your browser; unsupported text, including Nepali
-            characters, may use the processing service. Watermarks can help
+            custom text to a PDF document. Processing happens in your browser.
+            Nepali characters and other non-Latin scripts are not supported for
+            watermark text yet. Watermarks can help
             identify documents or mark files for a particular purpose.
           </p>
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
-            Select your PDF and enter the watermark text. Compatible ASCII text is
-            processed in your browser; other text may be sent to the Pdora
-            processing service. Check the tool&apos;s privacy notice before starting.
+            Select your PDF and enter the watermark text. The PDF is processed in
+            your browser and is not sent to the Pdora processing server.
           </p>
 
           <h2 className="mt-10 text-2xl font-black">
@@ -216,7 +215,7 @@ export default function Page() {
                 How do I add a watermark to a PDF?
               </summary>
               <p className="mt-3 text-sm leading-6 text-slate-600">
-                Upload your PDF, enter the watermark text and process the
+                Choose your PDF, enter the watermark text and process the
                 document using the Pdora Watermark tool.
               </p>
             </details>

@@ -1,6 +1,9 @@
 const nepaliFieldCopy: Record<string, string> = {
+  "Page ranges (e.g. 1-3,4-6)": "पृष्ठ दायरा (जस्तै: 1-3,4-6)",
+  // Text drawn into the PDF must stay Latin: the PDF standard fonts cannot render Devanagari.
+  "DRAFT": "DRAFT",
+  "CASE-": "CASE-",
   "Background text": "पृष्ठभूमिको पाठ",
-  "DRAFT": "मस्यौदा",
   "Background color (preset)": "पृष्ठभूमिको रङ (पूर्वनिर्धारित)",
   "Number of blank pages to add": "थप्नुपर्ने खाली पृष्ठ संख्या",
   "Bookmarks (one per line: page:title)": "बुकमार्क (प्रत्येक लाइनमा: पृष्ठ:शीर्षक)",
@@ -10,7 +13,6 @@ const nepaliFieldCopy: Record<string, string> = {
   "Skip first page (true/false)": "पहिलो पृष्ठ छोड्ने (true/false)",
   "Font size": "फन्ट आकार",
   "Prefix (optional)": "उपसर्ग (वैकल्पिक)",
-  "CASE-": "मुद्दा-",
   "Number of digits": "अङ्कको संख्या",
   "Margin in points (default 36)": "मार्जिन (पोइन्टमा, पूर्वनिर्धारित ३६)",
   "Pages (all or e.g. 1,3,5)": "पृष्ठ (सबै वा उदाहरण: १,३,५)",

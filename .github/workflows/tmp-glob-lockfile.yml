@@ -1,0 +1,19 @@
+name: tmp-glob-lockfile
+on:
+  push:
+    paths: [".github/workflows/tmp-glob-lockfile.yml"]
+jobs:
+  lock:
+    runs-on: ubuntu-latest
+    permissions: { contents: read }
+    defaults: { run: { working-directory: frontend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ls glob --all || true
+      - run: npm update glob --package-lock-only --ignore-scripts
+      - run: git diff --stat; git diff -U0 package-lock.json | grep -E '^[+-].*("version"|node_modules/)' | head -40
+      - run: npm ls glob --all || true
+      - uses: actions/upload-artifact@v4
+        with: { name: lock, path: frontend/package-lock.json }

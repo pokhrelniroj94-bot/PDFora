@@ -9,8 +9,16 @@ const CONSENT_REQUIRED = new Set([
 ]);
 
 export function GET(request: Request) {
-  const country = (request.headers.get("x-vercel-ip-country") || "").toUpperCase();
-  // Unknown country => stay on the safe side and ask for consent.
-  const required = !country || CONSENT_REQUIRED.has(country);
+  // Cloudflare is the production edge; retain Vercel's header for deployments there.
+  const country = (
+    request.headers.get("cf-ipcountry") ||
+    request.headers.get("x-vercel-ip-country") ||
+    ""
+  ).trim().toUpperCase();
+
+  // Unknown/special Cloudflare values (for example XX or T1) fail closed.
+  const knownCountry = /^[A-Z]{2}$/.test(country) && country !== "XX";
+  const required = !knownCountry || CONSENT_REQUIRED.has(country);
+
   return NextResponse.json({ required }, { headers: { "Cache-Control": "private, no-store" } });
 }

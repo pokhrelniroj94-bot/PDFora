@@ -10,6 +10,4 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: |
-          for v in 14.0.7 14.0.6; do echo "== glob@$v"; npm view glob@$v version dist.integrity dist.tarball dependencies engines license funding --json; done
-          npm view glob@14.0.7 time --json | grep -E '"14.0.[67]"'
-          npm view minimatch@11.0.4 version; npm view minimatch versions --json | tr -d '\n ' | grep -oE '"11\.[0-9]+\.[0-9]+"' | tail -3
+          npm view minimatch@11.0.10 version dist.integrity dist.tarball dependencies engines license funding --json

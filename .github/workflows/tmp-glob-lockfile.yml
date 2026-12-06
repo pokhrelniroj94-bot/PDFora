@@ -12,8 +12,14 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm ls glob --all || true
-      - run: npm update glob --package-lock-only --ignore-scripts
-      - run: git diff --stat; git diff -U0 package-lock.json | grep -E '^[+-].*("version"|node_modules/)' | head -40
-      - run: npm ls glob --all || true
+      - run: |
+          node -e '
+          const fs=require("fs");const l=JSON.parse(fs.readFileSync("package-lock.json"));
+          const k="node_modules/@sentry/bundler-plugins/node_modules/glob";
+          console.log("before",l.packages[k].version);delete l.packages[k];
+          fs.writeFileSync("package-lock.json",JSON.stringify(l,null,2)+"\n");'
+      - run: npm install --package-lock-only --ignore-scripts
+      - run: git diff --stat; git diff -U0 package-lock.json | grep -E '^[+-]' | head -60
+      - run: npm audit --omit=dev --json | grep -E 'GHSA|"name"' | sort -u | head -20 || true
       - uses: actions/upload-artifact@v4
         with: { name: lock, path: frontend/package-lock.json }

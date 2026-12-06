@@ -1,0 +1,358 @@
+[
+  {
+    "name": "en/merge-pdf",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/split-pdf",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "ne/split-pdf (Devanagari digits)",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/crop-pdf",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/add-blank-pages",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/sign-pdf",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/page-counter",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/pdf-information",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/edit-pdf-metadata",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/remove-pdf-metadata",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/flatten-pdf",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/remove-annotations",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/remove-pdf-links",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/remove-attachments",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/add-background",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "hi/add-background (default text)",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/rotate-pdf",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/rotate-selected-pages",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/extract-pages",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/delete-pages",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/reorder-pdf",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/watermark",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/bates-numbering",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "ne/bates-numbering (default prefix)",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/add-page-numbers",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/header-footer",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/add-bookmarks",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/extract-bookmarks",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/split-by-bookmarks",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "en/images-to-pdf",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "watermark rejects Devanagari without upload",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "extract-pages out-of-range page",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "extract-bookmarks on PDF without bookmarks",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "corrupt PDF → explained failure, upload only after consent",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "ne/rotate-pdf (Nepali UI)",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "merge-pdf desktop Chrome",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "header-footer desktop Chrome",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "large file: warning shown, cancel works, nothing uploaded",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "size warning ✓",
+      "cancelled ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "hi/images-to-pdf (multiple images)",
+    "status": "PASS",
+    "notes": [
+      "browser notice ✓",
+      "0 external requests ✓"
+    ]
+  },
+  {
+    "name": "compress-pdf (server, mocked backend)",
+    "status": "PASS",
+    "notes": [
+      "server notice ✓"
+    ]
+  },
+  {
+    "name": "pdf-to-word (server, mocked backend)",
+    "status": "PASS",
+    "notes": [
+      "server notice ✓"
+    ]
+  },
+  {
+    "name": "protect-pdf (server, mocked backend)",
+    "status": "PASS",
+    "notes": [
+      "server notice ✓"
+    ]
+  },
+  {
+    "name": "pdf-to-jpg (server, mocked backend)",
+    "status": "PASS",
+    "notes": [
+      "server notice ✓"
+    ]
+  },
+  {
+    "name": "remove-blank-pages (server, mocked backend)",
+    "status": "PASS",
+    "notes": [
+      "server notice ✓"
+    ]
+  },
+  {
+    "name": "hi/pdf-to-text (server notice)",
+    "status": "PASS",
+    "notes": [
+      "server notice ✓"
+    ]
+  }
+]

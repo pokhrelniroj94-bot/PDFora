@@ -19,13 +19,5 @@
       "binding": "WORKER_SELF_REFERENCE",
       "service": "pdfora-preview"
     }
-  ],
-  "previews": {
-    "services": [
-      {
-        "binding": "WORKER_SELF_REFERENCE",
-        "service": "pdfora-preview"
-      }
-    ]
-  }
+  ]
 }

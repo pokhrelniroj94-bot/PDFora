@@ -45,3 +45,6 @@ next-env.d.ts
 
 # Generated audit output
 /seo-audit-report.json
+
+# Cloudflare OpenNext build output
+/.open-next/

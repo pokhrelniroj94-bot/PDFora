@@ -31,6 +31,8 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     title: "Split PDF",
     description: "Split a PDF or extract selected pages into a new PDF document.",
     downloadName: "Pdora-Split.pdf",
+    formField: "pages",
+    formPlaceholder: "Page ranges (e.g. 1-3,4-6)",
     component: "niroj",
   },
   "compress-pdf": {
@@ -74,6 +76,8 @@ export const nepaliPdfRoutes: Record<string, NepaliPdfRoute> = {
     "description": "Convert JPG, PNG and WebP images into a single PDF document.",
     "downloadName": "Pdora-Images.pdf",
     "component": "niroj",
+    "multiple": true,
+    "fieldName": "files",
     "accept": "image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp"
   },
   "pdf-to-excel": {

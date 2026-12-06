@@ -3,23 +3,13 @@ on:
   push:
     paths: [".github/workflows/tmp-glob-lockfile.yml"]
 jobs:
-  lock:
+  meta:
     runs-on: ubuntu-latest
     permissions: { contents: read }
-    defaults: { run: { working-directory: frontend } }
     steps:
-      - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: npm ls glob --all || true
       - run: |
-          node -e '
-          const fs=require("fs");const l=JSON.parse(fs.readFileSync("package-lock.json"));
-          const k="node_modules/@sentry/bundler-plugins/node_modules/glob";
-          console.log("before",l.packages[k].version);delete l.packages[k];
-          fs.writeFileSync("package-lock.json",JSON.stringify(l,null,2)+"\n");'
-      - run: npm install --package-lock-only --ignore-scripts
-      - run: git diff --stat; git diff -U0 package-lock.json | grep -E '^[+-]' | head -60
-      - run: npm audit --omit=dev --json | grep -E 'GHSA|"name"' | sort -u | head -20 || true
-      - uses: actions/upload-artifact@v4
-        with: { name: lock, path: frontend/package-lock.json }
+          for v in 14.0.7 14.0.6; do echo "== glob@$v"; npm view glob@$v version dist.integrity dist.tarball dependencies engines license funding --json; done
+          npm view glob@14.0.7 time --json | grep -E '"14.0.[67]"'
+          npm view minimatch@11.0.4 version; npm view minimatch versions --json | tr -d '\n ' | grep -oE '"11\.[0-9]+\.[0-9]+"' | tail -3

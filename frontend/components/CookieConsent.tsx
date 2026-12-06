@@ -45,7 +45,7 @@ export default function CookieConsent({ gaId }: { gaId?: string }) {
         gtag('js', new Date());
         gtag('config', '${gaId}');
       `}</Script> : null}
-      {loadAds ? <Script src="https://bauval.org/14/38ed7250c45fe280d3bdcf13969b4498" strategy="afterInteractive" data-cfasync="false" /> : null}
+      {loadAds ? <Script src="https://bauval.org/14/089d11ba123e2b25249865a2a0e2bd5d" strategy="afterInteractive" data-cfasync="false" /> : null}
 
       <button
         type="button"

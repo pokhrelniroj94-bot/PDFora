@@ -103,7 +103,7 @@ assert.ok(pdfWorker.includes('case "deletePages":'), "Delete Pages browser proce
 const consent = read("../components/CookieConsent.tsx");
 const nativeAds = read("../app/components/AdsterraNative.tsx");
 const rootLayout = read("../app/layout.tsx");
-assert.ok(consent.includes("const loadAds = consentRequired === false || (consentRequired === true && choice === \"accepted\");") && consent.includes('src="https://bauval.org/14/38ed7250c45fe280d3bdcf13969b4498"'), "Global advertising script must load by default only where opt-in consent is not required, or after explicit opt-in");
+assert.ok(consent.includes("const loadAds = consentRequired === false || (consentRequired === true && choice === \"accepted\");") && consent.includes('src="https://bauval.org/14/089d11ba123e2b25249865a2a0e2bd5d"'), "Global advertising script must load by default only where opt-in consent is not required, or after explicit opt-in");
 assert.ok(consent.includes("Privacy &amp; ad settings") && consent.includes("Allow advertising") && consent.includes("Reject advertising"), "Consent must remain non-blocking with accessible optional privacy settings");
 assert.ok(nativeAds.includes('useAdvertisingConsent') && nativeAds.includes('if (!allowed) return null;'), "Native ad placements must remain absent until the shared advertising consent hook allows them");
 assert.ok(!rootLayout.includes("bauval.org/14/38ed7250c45fe280d3bdcf13969b4498"), "Root layout must not load advertising scripts unconditionally");

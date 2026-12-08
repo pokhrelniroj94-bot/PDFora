@@ -6,7 +6,6 @@ const config = read("../next.config.ts");
 const consentHook = read("../app/components/useAdvertisingConsent.ts");
 const popunder = read("../app/components/BlogPopunder.tsx");
 const skyscraper = read("../app/components/AdsterraSkyscraper.tsx");
-const banner = read("../app/components/Adsterra160x600.tsx");
 const native = read("../app/components/AdsterraNative.tsx");
 const region = read("../app/api/consent-region/route.ts");
 const cookieConsent = read("../components/CookieConsent.tsx");
@@ -26,9 +25,12 @@ const checks = [
   ["ads are enabled by default outside opt-in regions and after explicit opt-in inside them", /consentRequired === false \|\| \(consentRequired === true && accepted\)/.test(consentHook)],
   ["blog popunder is fully disabled", /return null/.test(popunder) && !/next\/script|abscloud\.org/.test(popunder)],
   ["skyscraper uses shared consent before loading", /useAdvertisingConsent/.test(skyscraper) && /!allowed/.test(skyscraper)],
-  ["160x600 banner uses shared consent before loading", /useAdvertisingConsent/.test(banner) && /if \(!allowed\) return null/.test(banner)],
-  ["native ad uses shared consent hook", /useAdvertisingConsent/.test(native) && /if \(!allowed\) return null/.test(native)],
-  ["global ad script loads by default where allowed and after consent elsewhere", /consentRequired === false \|\| \(consentRequired === true && choice === "accepted"\)/.test(cookieConsent) && /bauval\.org\/14\//.test(cookieConsent)],
+  ["retired 160x600 ad component is removed", !fs.existsSync(new URL("../app/components/Adsterra160x600.tsx", import.meta.url))],
+  ["native ad uses shared consent hook and the new publisher key", /useAdvertisingConsent/.test(native) && /if \(!allowed\) return null/.test(native) && /e5eb2bd8b19a67996e6ef084b169ea5a/.test(native)],
+  ["new social bar script loads only when ads are allowed", /consentRequired === false \|\| \(consentRequired === true && choice === "accepted"\)/.test(cookieConsent) && /bauval\.org\/14\/089d11ba123e2b25249865a2a0e2bd5d/.test(cookieConsent)],
+  ["obsolete social bar publisher key is removed", !/38ed7250c45fe280d3bdcf13969b4498/.test(cookieConsent)],
+  ["smartlink uses the supplied sponsored URL", /araplhn\.org\/4\/baf6c2eee57bbbb207023764af5a9212/.test(read("../components/SiteFooter.tsx"))],
+  ["300x250 banner retains the supplied publisher key", /b5621ae74e6ef5fce838d2720e042d9d/.test(skyscraper)],
   ["consent is optional to open and no blocking consent popup is rendered", /Privacy &amp; ad settings/.test(cookieConsent) && /settingsOpen \?/.test(cookieConsent) && !/choice === null \|\| settingsOpen/.test(cookieConsent)],
   ["visitors can reopen privacy and advertising settings at any time", /onClick=\{\(\) => setSettingsOpen\(true\)\}/.test(cookieConsent)],
 ];

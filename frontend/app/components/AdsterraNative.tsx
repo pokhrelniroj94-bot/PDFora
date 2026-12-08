@@ -19,12 +19,13 @@ export default function AdsterraNative() {
 
       <div className="min-h-[100px] overflow-hidden rounded-xl border border-slate-100 bg-white p-2">
         <Script
-          src="https://bauval.org/21/bbb2fb9fcb838f327d814f02841f42be"
+          src="https://bauval.org/21/e5eb2bd8b19a67996e6ef084b169ea5a"
           strategy="afterInteractive"
           data-cfasync="false"
+          fetchPriority="high"
         />
 
-        <div id="container-bbb2fb9fcb838f327d814f02841f42be" />
+        <div id="container-e5eb2bd8b19a67996e6ef084b169ea5a" />
       </div>
     </section>
   );

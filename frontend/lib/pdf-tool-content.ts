@@ -182,14 +182,14 @@ export const pdfToolContent: Record<string, PdfToolContentEntry> = {
     ],
     limits: [
       "It reports the number of pages in the file, not the page numbers printed on them.",
-      "For dimensions, metadata and encryption status use PDF Information.",
+      "For page dimensions and document metadata use PDF Information.",
     ],
     faqs: [
       { q: "Why is the count different from the last printed page number?", a: "Covers, blank pages and front matter are counted as pages in the file even when they carry no printed number." },
       { q: "What if the file is too large for an upload form?", a: "Try Compress PDF, then count and check the size again." },
     ],
     related: [
-      { slug: "pdf-information", label: "PDF information", why: "for dimensions, metadata and encryption status" },
+      { slug: "pdf-information", label: "PDF information", why: "for page dimensions and document metadata" },
       { slug: "compress-pdf", label: "Compress PDF", why: "when the file size is the problem" },
       { slug: "delete-pages", label: "Delete PDF pages", why: "to cut the document down to a page limit" },
     ],
@@ -246,7 +246,7 @@ export const pdfToolContent: Record<string, PdfToolContentEntry> = {
       "Getting a lossless raster copy of a page for further editing.",
     ],
     limits: [
-      "BMP files are not compressed and can be very large for long documents.",
+      "BMP files are not compressed and can be very large; conversion is limited to 200 pages per file.",
       "For sharing or the web, PDF to JPG or PDF to PNG gives much smaller files.",
       "The pages become images; the text is no longer selectable.",
     ],
@@ -265,7 +265,7 @@ export const pdfToolContent: Record<string, PdfToolContentEntry> = {
     endpoint: "/api/pdf-to-csv",
     name: "PDF to CSV",
     intro:
-      "Looks for tables in a PDF and writes the detected rows to a CSV file you can open in Excel, Google Sheets or import into other software. It works best on PDFs with selectable text and clearly structured tables.",
+      "Looks for tables in a PDF and writes every detected cell to a CSV file you can open in Excel, Google Sheets or import into other software. Each line holds one cell with its page, table, row and column number, so you may need to pivot it back into a grid. It works best on PDFs with selectable text and clearly structured tables.",
     steps: [
       "Choose a PDF that contains a table of selectable text.",
       "Run the conversion.",
@@ -273,13 +273,13 @@ export const pdfToolContent: Record<string, PdfToolContentEntry> = {
       "Check column alignment, dates, decimals and totals against the PDF before relying on the data.",
     ],
     input: "One PDF with selectable text and clearly separated rows and columns.",
-    output: "A CSV file containing the detected table data.",
+    output: "A CSV file with the columns page, table, row, column and value, one line per non-empty cell.",
     useCases: [
       "Moving a statement or report table into a spreadsheet for analysis.",
       "Preparing table data for import into another system.",
     ],
     limits: [
-      "Scanned pages are images, so no table text can be detected.",
+      "Scanned pages are images, so no table text can be detected. If no tables are found you get an error message instead of a file.",
       "Merged cells, multi-line cells and tables without clear gridlines may be split incorrectly.",
       "CSV holds plain values only; formatting and formulas are not kept.",
     ],
@@ -289,7 +289,7 @@ export const pdfToolContent: Record<string, PdfToolContentEntry> = {
     ],
     related: [
       { slug: "pdf-to-excel", label: "PDF to Excel", why: "for an .xlsx workbook instead of CSV" },
-      { slug: "pdf-to-text", label: "PDF to text", why: "when there is no table to extract" },
+      { slug: "pdf-to-text", label: "PDF to text", why: "when the content is not in a table" },
       { slug: "pdf-to-json", label: "PDF to JSON", why: "for text blocks with positions" },
     ],
   },
@@ -377,7 +377,7 @@ export const pdfToolContent: Record<string, PdfToolContentEntry> = {
       "Keeping a raster copy of pages for archiving.",
     ],
     limits: [
-      "TIFF files can be large.",
+      "TIFF files can be large, and conversion is limited to 200 pages per file.",
       "The pages become images; text is no longer selectable.",
       "The output is one TIFF per page, not a single multi-page TIFF.",
     ],

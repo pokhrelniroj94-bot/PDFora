@@ -5,7 +5,7 @@ import { hreflangMap } from "../lib/i18n/routing";
 const site = "https://pdora.tech";
 
 export const metadata: Metadata = {
-  title: "Free Online PDF, Finance & Text Tools | Pdora",
+  title: "Free Online PDF, Finance, Text & Utility Tools | PDora",
   description:
     "Explore free online PDF, finance, math, text, developer, image, SEO and Nepal tools. Merge PDFs, calculate, format text and more with Pdora.",
   alternates: {
@@ -16,14 +16,14 @@ export const metadata: Metadata = {
     type: "website",
     url: site,
     siteName: "Pdora",
-    title: "Free Online PDF, Finance & Text Tools | Pdora",
+    title: "Free Online PDF, Finance, Text & Utility Tools | PDora",
     description:
       "Free online tools for PDF documents, finance, text, code, images, SEO and everyday Nepal utilities.",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Pdora online tools" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Free Online PDF, Finance & Text Tools | Pdora",
+    title: "Free Online PDF, Finance, Text & Utility Tools | PDora",
     description:
       "Free online PDF, finance, text, developer, image, SEO and Nepal tools in one simple workspace.",
     images: ["/opengraph-image"],

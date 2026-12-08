@@ -2,6 +2,7 @@ import { getPdfToolMetadata } from "../../lib/i18n/pdf-tool-seo";
 
 export const metadata = getPdfToolMetadata("extract-pages");
 
+import PageToolsCompare from "../../components/PageToolsCompare";
 import Niroj77Tool from "../../components/Niroj77Tool";
 
 export default function Page() {
@@ -245,6 +246,7 @@ export default function Page() {
         </div>
       </section>
       
+      <PageToolsCompare current="extract-pages" />
     </main>
   );
 }

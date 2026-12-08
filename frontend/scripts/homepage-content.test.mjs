@@ -28,8 +28,10 @@ for (const slug of ["loan-emi-calculator", "notes-to-pdf", "nepal-share-calculat
 assert.ok(homepage.includes('const [category, setCategory] = useState("All")'), "Homepage should show all tool categories by default");
 assert.ok(homepage.includes("const [visibleCount, setVisibleCount] = useState(12)"), "Homepage should render a compact initial tool list");
 assert.ok(homepage.includes("const visibleTools = homepageTools.slice(0, visibleCount)"), "Homepage should paginate the mixed-category featured catalogue");
-assert.ok(homepage.includes("Free Online Tools for"), "Homepage hero must present PDFora as a multi-category tool platform");
-assert.ok(homepage.includes('Free Online Tools for{" "}'), "Homepage H1 must retain a semantic space between the lead-in and its highlighted phrase");
+assert.ok(homepage.includes("Pdora — Free Online"), "Homepage hero must present Pdora as a PDF and utility tool platform");
+assert.ok(homepage.includes('Pdora — Free Online{" "}'), "Homepage H1 must retain a semantic space between the lead-in and its highlighted phrase");
+assert.ok(homepage.includes("PDF &amp; Nepal Utility Tools"), "Homepage H1 must name PDF and Nepal utility tools");
+assert.ok(homepage.indexOf('id="tools"') < homepage.indexOf("Nepal Market News (Aggregated Headlines)"), "Tools directory must come before the aggregated news section");
 assert.ok(homepage.includes("Merge, split, compress and convert PDF files online. Use calculators to plan costs and savings."), "Homepage lead copy should use short, clear task-focused sentences");
 assert.ok(!homepage.includes("use Nepal-focused utilities—all in one free online workspace"), "Homepage lead copy should avoid the previous long compound sentence");
 for (const phrase of ["Finance & math", "Text tools", "Developer tools", "Image tools", "Nepal tools"]) {

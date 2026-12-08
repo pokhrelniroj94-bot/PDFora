@@ -19,7 +19,7 @@ export function buildPdfToolMetadata(guide: ToolGuide | undefined, slug: string)
   const url = `${SITE}/${slug}`;
   const overrides: Record<string,{title:string;description:string}> = {
     "merge-pdf": { title: "Merge PDF Files Online – Combine Multiple PDFs", description: "Combine 2–20 PDF files into one document. Reorder files, merge and download a single PDF. Combined size limit: 50 MB." },
-    "split-pdf": { title: "Split PDF Online Free – Extract Selected Pages", description: "Choose page numbers or ranges to create a separate PDF. Download the extracted pages and check page order and readability before sharing." },
+    "split-pdf": { title: "Split PDF Online Free – Separate Files by Page Range", description: "Enter page ranges such as 1-5,6-10 and get a separate PDF for each range. To keep pages together in one file, use Extract Pages." },
     "extract-pages": { title: "Extract PDF Pages Online Free – Save Selected", description: "Extract pages from PDF by entering page numbers or ranges (1, 3, 5–8). Download a separate PDF and check the extracted pages and order." },
     "delete-pages": { title: "Delete PDF Pages Online Free – Remove Selected Pages", description: "Delete PDF pages by entering page numbers or ranges (2, 4, 6–8). Download a new PDF with the remaining pages in order, then review it before sharing." },
     "rotate-pdf": { title: "Rotate PDF Online Free – Turn Pages 90°, 180° or 270°", description: "Rotate a PDF online by 90°, 180° or 270° to fix sideways or upside-down pages. Download the corrected file and check each page orientation." },

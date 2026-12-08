@@ -1,5 +1,12 @@
 import Link from "next/link";
 import type { ToolInfo } from "./toolCatalog";
+import { primaryHubFor } from "../lib/related-tools";
+
+function HubBackLink({ slug }: { slug: string }) {
+  const hub = primaryHubFor(slug);
+  if (!hub) return null;
+  return <p className="mt-4 text-sm leading-7 text-slate-600">More in <Link href={`/tools/category/${hub.slug}`} className="font-semibold text-teal-800 underline">{hub.name}</Link>.</p>;
+}
 
 type Question = { q: string; a: string };
 
@@ -116,6 +123,7 @@ export default function CatalogToolSEOContent({
         <h2 className="text-xl font-black text-slate-950">Related maths tools</h2>
         <div className="mt-4 flex flex-wrap gap-3">{related.map((item) => <Link key={item.slug} href={`/tools/${item.slug}`} className="rounded-lg border border-teal-200 px-3 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-50">{item.name}</Link>)}</div>
       </section>
+      <HubBackLink slug={tool.slug} />
     </div></article>;
   }
   if (tool.slug === "unix-timestamp-converter") {
@@ -160,6 +168,7 @@ export default function CatalogToolSEOContent({
         <h2 className="text-xl font-black text-slate-950">Related developer tools</h2>
         <div className="mt-4 flex flex-wrap gap-3">{related.map((item) => <Link key={item.slug} href={`/tools/${item.slug}`} className="rounded-lg border border-teal-200 px-3 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-50">{item.name}</Link>)}</div>
       </section>
+      <HubBackLink slug={tool.slug} />
     </div></article>;
   }
   if (tool.slug === "random-number-generator") {
@@ -203,6 +212,7 @@ export default function CatalogToolSEOContent({
         <h2 className="text-xl font-black text-slate-950">Related maths tools</h2>
         <div className="mt-4 flex flex-wrap gap-3">{related.map((item) => <Link key={item.slug} href={`/tools/${item.slug}`} className="rounded-lg border border-teal-200 px-3 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-50">{item.name}</Link>)}</div>
       </section>
+      <HubBackLink slug={tool.slug} />
     </div></article>;
   }
 
@@ -212,6 +222,7 @@ export default function CatalogToolSEOContent({
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8"><h2 className="text-xl font-black text-slate-950">Reading time formula and example</h2><p className="mt-3 rounded-xl bg-slate-50 p-4 font-semibold leading-7 text-slate-900">Reading time (minutes) = word count ÷ reading speed (words per minute).</p><p className="mt-4 leading-8 text-slate-700">A 1,200-word article at 200 words per minute takes about 6 minutes. At 150 words per minute, the same article takes about 8 minutes. Choose a speed that reflects the audience and type of writing.</p></section>
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8"><h2 className="text-xl font-black text-slate-950">Why actual reading time varies</h2><p className="mt-3 leading-8 text-slate-700">Readers move at different speeds depending on language, familiarity, sentence complexity, layout and purpose. Studying a technical guide is slower than skimming a familiar update. Tables, diagrams, code, note-taking and rereading can add time that a simple word-count estimate does not capture.</p><p className="mt-3 leading-8 text-slate-700">Word-count conventions differ across writing systems. Do not assume one English WPM setting accurately predicts reading time in every language.</p></section>
       <section className="rounded-2xl border border-amber-200 bg-amber-50 p-6 sm:p-8"><h2 className="text-xl font-black text-slate-950">Frequently asked questions</h2><div className="mt-4 space-y-4"><div><h3 className="font-bold">What does WPM mean?</h3><p className="mt-1 leading-7">WPM means words per minute, or the number of words read in one minute.</p></div><div><h3 className="font-bold">Is the result exact?</h3><p className="mt-1 leading-7">No. It is a planning estimate based on word count and chosen speed; individual reading habits and content difficulty change the actual time.</p></div></div></section>
+      <HubBackLink slug={tool.slug} />
     </div></article>;
   }
   if (tool.slug === "savings-goal-calculator") {
@@ -220,6 +231,7 @@ export default function CatalogToolSEOContent({
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8"><h2 className="text-xl font-black text-slate-950">Savings formula without interest</h2><p className="mt-3 rounded-xl bg-slate-50 p-4 font-semibold leading-7 text-slate-900">Required monthly saving = (target amount − current savings) ÷ months remaining.</p><p className="mt-4 leading-8 text-slate-700">For a target of 120,000, a starting balance of 30,000 and 10 months remaining, the gap is 90,000. Saving 9,000 each month reaches the target before fees or interest are considered.</p></section>
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8"><h2 className="text-xl font-black text-slate-950">Build a realistic savings plan</h2><ol className="mt-4 list-decimal space-y-3 pl-5 leading-8 text-slate-700"><li>Choose a specific target amount and date.</li><li>Count only savings already set aside for this goal.</li><li>Choose a contribution frequency that matches your income.</li><li>Check that the contribution is affordable after essential expenses.</li><li>Review the plan when your balance, income or deadline changes.</li></ol></section>
       <section className="rounded-2xl border border-amber-200 bg-amber-50 p-6 sm:p-8"><h2 className="text-xl font-black text-slate-950">Interest and limitations</h2><p className="mt-3 leading-8 text-slate-700">An interest-based projection depends on the rate, compounding frequency, deposit timing, taxes and fees. Actual bank products may calculate interest differently and rates can change. Confirm product terms with the provider; do not treat an assumed return as guaranteed.</p></section>
+      <HubBackLink slug={tool.slug} />
     </div></article>;
   }
   if (tool.slug === "percentage-change-calculator") {
@@ -228,6 +240,7 @@ export default function CatalogToolSEOContent({
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8"><h2 className="text-xl font-black text-slate-950">Percentage change formula and example</h2><p className="mt-3 rounded-xl bg-slate-50 p-4 font-semibold leading-7 text-slate-900">Percentage change = ((new value − original value) ÷ original value) × 100.</p><p className="mt-4 leading-8 text-slate-700">If a price rises from 800 to 1,000, the difference is 200. Divide 200 by the original 800 and multiply by 100: the increase is 25%. A negative result indicates a decrease.</p></section>
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8"><h2 className="text-xl font-black text-slate-950">Percentage change versus percentage points</h2><p className="mt-3 leading-8 text-slate-700">If a rate moves from 20% to 25%, the difference is 5 percentage points. Relative to the original 20%, that is a 25% increase. These measures are not interchangeable, so label the result clearly.</p></section>
       <section className="rounded-2xl border border-amber-200 bg-amber-50 p-6 sm:p-8"><h2 className="text-xl font-black text-slate-950">Zero values and fair comparisons</h2><p className="mt-3 leading-8 text-slate-700">The standard formula cannot calculate a percentage change from an original value of zero because division by zero is undefined. Compare values with matching units, periods and scope, and show the original and new amounts when context matters.</p></section>
+      <HubBackLink slug={tool.slug} />
     </div></article>;
   }
   if (tool.slug === "text-to-binary") {
@@ -268,6 +281,7 @@ export default function CatalogToolSEOContent({
         <h2 className="text-xl font-black text-slate-950">Related tools</h2>
         <div className="mt-4 flex flex-wrap gap-3">{related.map((item) => <Link key={item.slug} href={`/tools/${item.slug}`} className="rounded-lg border border-teal-200 px-3 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-50">{item.name}</Link>)}</div>
       </section>
+      <HubBackLink slug={tool.slug} />
     </div></article>;
   }
   if (tool.slug === "password-strength-checker") {
@@ -307,6 +321,7 @@ export default function CatalogToolSEOContent({
         <h2 className="text-xl font-black text-slate-950">Related tools</h2>
         <div className="mt-4 flex flex-wrap gap-3">{related.map((item) => <Link key={item.slug} href={`/tools/${item.slug}`} className="rounded-lg border border-teal-200 px-3 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-50">{item.name}</Link>)}</div>
       </section>
+      <HubBackLink slug={tool.slug} />
     </div></article>;
   }
   if (tool.slug === "prime-number-checker") {
@@ -355,6 +370,7 @@ export default function CatalogToolSEOContent({
         <p className="mt-2 leading-7 text-slate-700">For the square-root method with worked examples, read <Link href="/blog/prime-number-checker-guide" className="font-semibold text-teal-800 underline">how to check whether any number is prime</Link>.</p>
         <div className="mt-4 flex flex-wrap gap-3">{related.map((item) => <Link key={item.slug} href={`/tools/${item.slug}`} className="rounded-lg border border-teal-200 px-3 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-50">{item.name}</Link>)}</div>
       </section>
+      <HubBackLink slug={tool.slug} />
     </div></article>;
   }
   if (tool.slug === "tip-calculator") {
@@ -398,6 +414,7 @@ export default function CatalogToolSEOContent({
         <p className="mt-2 leading-7 text-slate-700">For a worked explanation of the percentage formula, bill total and equal split, read the <Link href="/blog/tip-calculator-guide" className="font-semibold text-teal-800 underline">step-by-step tip calculation guide</Link>.</p>
         <div className="mt-4 flex flex-wrap gap-3">{related.map((item) => <Link key={item.slug} href={`/tools/${item.slug}`} className="rounded-lg border border-teal-200 px-3 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-50">{item.name}</Link>)}</div>
       </section>
+      <HubBackLink slug={tool.slug} />
     </div></article>;
   }
   if (tool.slug === "meta-title-checker") {
@@ -439,6 +456,7 @@ export default function CatalogToolSEOContent({
         <p className="mt-2 leading-7 text-slate-700">For Google’s explanation of how snippets are selected and why the displayed text can vary by query, read the <Link href="https://developers.google.com/search/docs/appearance/snippet" className="font-semibold text-teal-800 underline">Google Search Central snippet documentation</Link>.</p>
         <div className="mt-4 flex flex-wrap gap-3">{related.map((item) => <Link key={item.slug} href={`/tools/${item.slug}`} className="rounded-lg border border-teal-200 px-3 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-50">{item.name}</Link>)}</div>
       </section>
+      <HubBackLink slug={tool.slug} />
     </div></article>;
   }
   if (tool.slug === "meta-description-checker") {
@@ -479,6 +497,7 @@ export default function CatalogToolSEOContent({
         <h2 className="text-xl font-black text-slate-950">Related SEO tools</h2>
         <div className="mt-4 flex flex-wrap gap-3">{related.map((item) => <Link key={item.slug} href={`/tools/${item.slug}`} className="rounded-lg border border-teal-200 px-3 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-50">{item.name}</Link>)}</div>
       </section>
+      <HubBackLink slug={tool.slug} />
     </div></article>;
   }
   if (tool.slug === "nepali-date-converter") {
@@ -511,6 +530,7 @@ export default function CatalogToolSEOContent({
         <h2 className="text-xl font-black text-slate-950">Related Nepal tools</h2>
         <div className="mt-4 flex flex-wrap gap-3">{related.map((item) => <Link key={item.slug} href={`/tools/${item.slug}`} className="rounded-lg border border-teal-200 px-3 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-50">{item.name}</Link>)}</div>
       </section>
+      <HubBackLink slug={tool.slug} />
     </div></article>;
   }
   if (["neb-gpa-calculator","nepal-land-area-converter","nepali-vat-calculator","nepal-share-calculator"].includes(tool.slug)) {
@@ -560,6 +580,7 @@ export default function CatalogToolSEOContent({
       <section className="rounded-2xl border border-amber-200 bg-amber-50 p-6 sm:p-8"><h2 className="text-xl font-black text-slate-950">Accuracy and important limitations</h2><p className="mt-3 leading-8 text-slate-700">{guide.caution}</p></section>
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8"><h2 className="text-xl font-black text-slate-950">Frequently asked questions</h2><div className="mt-4 space-y-4">{uniqueFaqItems.map((item) => <div key={item.q}><h3 className="font-bold text-slate-900">{item.q}</h3><p className="mt-1 leading-7 text-slate-700">{item.a}</p></div>)}</div></section>
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8"><h2 className="text-xl font-black text-slate-950">Related tools</h2><div className="mt-4 flex flex-wrap gap-3">{related.map((item) => <Link key={item.slug} href={`/tools/${item.slug}`} className="rounded-lg border border-teal-200 px-3 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-50">{item.name}</Link>)}{guideSlug && <Link href={`/blog/${guideSlug}`} className="rounded-lg bg-teal-700 px-3 py-2 text-sm font-semibold text-white hover:bg-teal-800">Read related guide</Link>}</div></section>
+      <HubBackLink slug={tool.slug} />
     </div></article>;
   }
   const nepalGuides: Record<string, { heading: string; intro: string; steps: string[]; example: string; note: string }> = {
@@ -664,6 +685,7 @@ export default function CatalogToolSEOContent({
       <section className="rounded-2xl border border-amber-200 bg-amber-50 p-6 sm:p-8"><h2 className="text-xl font-black text-slate-950">Accuracy and limitations</h2><p className="mt-3 leading-8 text-slate-700">{guide.note}</p></section>
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8"><h2 className="text-xl font-black text-slate-950">Frequently asked questions</h2><div className="mt-4 space-y-4">{uniqueFaqItems.map((item) => <div key={item.q}><h3 className="font-bold text-slate-900">{item.q}</h3><p className="mt-1 leading-7 text-slate-700">{item.a}</p></div>)}</div></section>
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8"><h2 className="text-xl font-black text-slate-950">Related Nepal tools</h2><div className="mt-4 flex flex-wrap gap-3">{related.map((item) => <Link key={item.slug} href={`/tools/${item.slug}`} className="rounded-lg border border-teal-200 px-3 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-50">{item.name}</Link>)}{guideSlug && <Link href={`/blog/${guideSlug}`} className="rounded-lg bg-teal-700 px-3 py-2 text-sm font-semibold text-white hover:bg-teal-800">Read related guide</Link>}</div></section>
+      <HubBackLink slug={tool.slug} />
     </div></article>;
   }
 
@@ -679,6 +701,7 @@ export default function CatalogToolSEOContent({
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8"><h2 className="text-xl font-black text-slate-950">Official sources and limitations</h2><p className="mt-4 leading-8 text-slate-700">{news ? "Search feeds can contain duplicate stories, delayed coverage or results that mention a keyword without confirming an event. Headlines are not official notices, verified live prices, investment advice or a recommendation to buy or sell." : "The calculator does not connect to a Demat account, verify book-closure eligibility, determine fractional entitlements or calculate every investor's tax situation. Company resolutions and current law determine the final amount."}</p><div className="mt-4 flex flex-wrap gap-4 text-sm font-semibold"><a className="text-teal-700 underline" href="https://www.nepalstock.com/" target="_blank" rel="noreferrer">NEPSE</a><a className="text-teal-700 underline" href="https://www.sebon.gov.np/" target="_blank" rel="noreferrer">SEBON</a><a className="text-teal-700 underline" href="https://meroshare.cdsc.com.np/" target="_blank" rel="noreferrer">CDSC Mero Share</a></div></section>
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8"><h2 className="text-xl font-black text-slate-950">Frequently asked questions</h2><div className="mt-5 space-y-5">{uniqueFaqItems.map((item) => <div key={item.q}><h3 className="font-bold text-slate-950">{item.q}</h3><p className="mt-2 leading-7 text-slate-600">{item.a}</p></div>)}</div></section>
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8"><h2 className="text-xl font-black text-slate-950">Related Nepal tools and guides</h2><div className="mt-4 flex flex-wrap gap-3">{related.map((item) => <Link key={item.slug} href={`/tools/${item.slug}`} className="rounded-lg border border-slate-200 px-3 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-50">{item.name}</Link>)}{guideSlug && <Link href={`/blog/${guideSlug}`} className="rounded-lg bg-teal-700 px-3 py-2 text-sm font-semibold text-white">Read the detailed guide</Link>}</div></section>
+      <HubBackLink slug={tool.slug} />
     </div></article>;
   }
   if (tool.slug === "nepal-forex-rates") {
@@ -1049,6 +1072,7 @@ export default function CatalogToolSEOContent({
           <p className="mt-3 leading-7 text-slate-700">You may also find these related utilities useful for the next step in your workflow. Choose the tool that matches the task rather than repeating the same operation unnecessarily.</p>
           <div className="mt-4 flex flex-wrap gap-3">{related.map((item) => <Link key={item.slug} href={`/tools/${item.slug}`} className="rounded-lg border border-teal-200 bg-white px-3 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-100">{item.name}</Link>)}{guideSlug && <Link href={`/blog/${guideSlug}`} className="rounded-lg bg-teal-700 px-3 py-2 text-sm font-semibold text-white hover:bg-teal-800">Read the detailed guide</Link>}</div>
           <p className="mt-4 text-sm leading-7 text-slate-600">For the best result, read the instructions on the tool page, test a small input and verify the final output before using it in an important task.</p>
+          <HubBackLink slug={tool.slug} />
         </section>
       </div>
     </article>

@@ -11,10 +11,10 @@ import { PRODUCTION_ORIGIN, isVercelPreview } from "../lib/seo";
 export const metadata: Metadata = {
   metadataBase: new URL(PRODUCTION_ORIGIN),
   icons: { icon: [{ url: "/pdora-logo", type: "image/png", sizes: "512x512" }], shortcut: "/pdora-logo", apple: "/pdora-logo" },
-  title: { default: "Free Online PDF Tools & Nepal Utilities | Pdora", template: "%s" },
+  title: { default: "Free Online PDF, Finance & Text Tools | Pdora", template: "%s" },
   description: "Use free online PDF tools to merge, split, compress and convert documents, plus practical calculators and utilities for Nepal.",
-  openGraph: { type: "website", siteName: "Pdora", title: "Free Online PDF Tools & Nepal Utilities | Pdora", description: "Merge, split, compress and convert PDF files online. Explore practical calculators and useful Nepal utilities with Pdora.", images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Pdora free online tools" }] },
-  twitter: { card: "summary_large_image", title: "Free Online PDF Tools & Nepal Utilities | Pdora", description: "Merge, split, compress and convert PDF files online, plus practical Nepal calculators and utilities.", images: ["/opengraph-image"] },
+  openGraph: { type: "website", siteName: "Pdora", title: "Free Online PDF, Finance & Text Tools | Pdora", description: "Merge, split, compress and convert PDF files online. Explore practical calculators and useful Nepal utilities with Pdora.", images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Pdora free online tools" }] },
+  twitter: { card: "summary_large_image", title: "Free Online PDF, Finance & Text Tools | Pdora", description: "Merge, split, compress and convert PDF files online, plus practical Nepal calculators and utilities.", images: ["/opengraph-image"] },
   robots: isVercelPreview() ? { index: false, follow: true } : { index: true, follow: true },
   verification: { google: "GtdQoYWrmiW3s7JYZ52_yBiif43rr3WU2QRaLErnE0k" },
 };

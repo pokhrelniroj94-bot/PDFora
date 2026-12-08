@@ -11,6 +11,7 @@ import { hindiToolSeo } from "../lib/i18n/hindi-tool-seo";
 import { hindiBlogGuideSlugs } from "../lib/i18n/hindi-blog-slugs";
 
 import { PRODUCTION_ORIGIN } from "../lib/seo";
+import { hubSlugs } from "../lib/tool-hubs";
 
 const baseUrl = PRODUCTION_ORIGIN;
 const prioritySlugs = new Set<string>(["merge-pdf", "split-pdf", "compress-pdf", "pdf-to-word"]);
@@ -116,6 +117,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.65,
     })),
     { url: `${baseUrl}/tools`, changeFrequency: "weekly", priority: 0.9 },
+    ...hubSlugs.map((hub) => ({ url: `${baseUrl}/tools/category/${hub}`, changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${baseUrl}/market`, changeFrequency: "daily", priority: 0.85 },
     { url: `${baseUrl}/nepse-lab`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${baseUrl}/resume-builder`, changeFrequency: "monthly", priority: 0.75 },

@@ -38,7 +38,7 @@ export default function Page() {
           <section>
             <h2 className="text-2xl font-black">How to rotate a PDF online</h2>
             <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm leading-7 text-slate-700">
-              <li>Choose a PDF file from your device and upload it to the Rotate PDF tool above.</li>
+              <li>Choose a PDF file from your device and open it in the Rotate PDF tool above.</li>
               <li>Select the angle that corrects the current page orientation.</li>
               <li>Run the rotation and download the processed PDF.</li>
               <li>Open the result in a PDF reader and check the first, middle and last pages, including any pages that were already landscape.</li>
@@ -46,7 +46,7 @@ export default function Page() {
           </section>
           <section>
             <h2 className="text-2xl font-black">Rotate every page or only selected pages?</h2>
-            <p className="mt-3 text-sm leading-7 text-slate-700">Rotate PDF applies the selected angle across the document. This is useful when every scanned page was saved in the wrong orientation. If a report contains a mixture of correctly oriented pages and a few sideways pages, use <Link className="font-semibold text-teal-700 underline" href="/rotate-selected-pages">Rotate Selected Pages</Link> instead, then verify that unchanged pages keep their original orientation. For a step-by-step walkthrough, see the <Link className="font-semibold text-teal-700 underline" href="/blog/rotate-pdf-guide-online">Rotate PDF guide</Link>.</p>
+            <p className="mt-3 text-sm leading-7 text-slate-700">Rotate PDF applies the selected angle across the document. This is useful when every scanned page was saved in the wrong orientation. If a report contains a mixture of correctly oriented pages and a few sideways pages, use <Link className="font-semibold text-teal-700 underline" href="/rotate-selected-pages">Rotate Selected Pages</Link> instead, then verify that unchanged pages keep their original orientation. See all page-editing options in the <Link className="font-semibold text-teal-700 underline" href="/tools/category/pdf">PDF tools hub</Link>.</p>
           </section>
           <section>
             <h2 className="text-2xl font-black">PDF rotation: common questions</h2>

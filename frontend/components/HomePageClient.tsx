@@ -214,8 +214,8 @@ export default function HomePageClient() {
               Your everyday digital workspace
             </div>
             <h1 className="mt-5 w-full max-w-full break-words text-[2.15rem] font-black leading-[1.08] tracking-[-.045em] min-[400px]:text-[2.35rem] md:mt-7 md:text-6xl lg:text-[4.35rem]">
-              Free Online Tools for{" "}
-              <span className="mt-1 block bg-gradient-to-r from-teal-200 via-emerald-300 to-cyan-200 bg-clip-text text-transparent">PDF, Finance, Text & More.</span>
+              Pdora — Free Online{" "}
+              <span className="mt-1 block bg-gradient-to-r from-teal-200 via-emerald-300 to-cyan-200 bg-clip-text text-transparent">PDF &amp; Nepal Utility Tools</span>
             </h1>
             <p className="mt-5 block w-full max-w-[58ch] whitespace-normal [overflow-wrap:anywhere] text-[14px] leading-6 text-slate-300 md:mt-6 md:text-base md:leading-8">
               Merge, split, compress and convert PDF files online. Use calculators to plan costs and savings. Format text and code, edit images, and check SEO. Explore tools for Nepali dates, local measurements and other everyday tasks in Nepal—all in one free workspace.
@@ -399,7 +399,7 @@ export default function HomePageClient() {
       <section className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
         <div className="mb-5">
           <p className="text-xs font-black uppercase tracking-widest text-rose-600">Nepal market desk</p>
-          <h2 className="mt-1 text-2xl font-black">NEPSE, IPO &amp; Nepal market news</h2>
+          <h2 className="mt-1 text-2xl font-black">Nepal Market News (Aggregated Headlines)</h2>
           <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600">Automatically refreshed market headlines, IPO updates and practical Nepal finance tools. Verify market-sensitive information with the official source.</p>
         </div>
         <div className="mb-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">

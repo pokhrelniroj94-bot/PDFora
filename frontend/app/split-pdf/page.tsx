@@ -2,6 +2,7 @@ import { getPdfToolMetadata } from "../../lib/i18n/pdf-tool-seo";
 
 export const metadata = getPdfToolMetadata("split-pdf");
 
+import PageToolsCompare from "../../components/PageToolsCompare";
 import Niroj77Tool from "../../components/Niroj77Tool";
 
 export default function Page() {
@@ -20,13 +21,14 @@ export default function Page() {
             </p>
 
             <h1 className="mt-3 text-4xl font-black tracking-tight sm:text-5xl">
-              Split PDF Online – Extract Selected Pages
+              Split PDF Online – Separate Files by Page Range
             </h1>
 
             <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
-              Upload a PDF, choose individual pages or ranges, and create a
-              separate PDF containing only the pages you select. Download the
-              result and check page order and readability before sharing.
+              Upload a PDF and enter page ranges such as 1-5,6-10. Each range
+              becomes its own PDF, so one report can be divided into chapters or
+              sections. To keep several pages together in one new file, use
+              Extract Pages instead. Check each downloaded file before sharing.
             </p>
           </div>
 
@@ -56,12 +58,12 @@ export default function Page() {
               </div>
 
               <h2 className="mt-4 text-base font-black">
-                Extract PDF Pages
+                One File per Range
               </h2>
 
               <p className="mt-2 text-sm leading-6 text-slate-600">
-                Separate the pages you need from a PDF and create a new
-                document.
+                Every page range you enter is saved as a separate PDF, up to
+                100 parts at a time.
               </p>
             </div>
 
@@ -306,6 +308,7 @@ export default function Page() {
         </div>
       </section>
       <section className="mx-auto max-w-4xl px-4 pb-10 sm:px-6"><h2 className="text-xl font-black">PDF splitting reference</h2><p className="mt-2 text-sm leading-6 text-slate-600">Adobe’s <a className="font-semibold text-blue-700 underline" href="https://helpx.adobe.com/acrobat/desktop/edit-documents/organize-pages/split-pdfs.html" target="_blank" rel="noopener noreferrer">PDF splitting guide</a> describes splitting by page count, file size or top-level bookmarks in Acrobat. Pdora’s available options may differ, so use the controls shown above and verify the downloaded files.</p></section>
+      <PageToolsCompare current="split-pdf" />
     </main>
   );
 }

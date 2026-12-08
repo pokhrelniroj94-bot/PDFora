@@ -34,6 +34,18 @@ export default function PdfToolContent({ slug }: { slug: string }) {
     ],
   };
 
+  // Same shape as the shared ToolSEOContent schema, so these pages match the other PDF tool pages.
+  const software = {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    name: entry.name,
+    applicationCategory: "UtilitiesApplication",
+    operatingSystem: "Any",
+    description: entry.intro,
+    url,
+    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+  };
+
   return (
     <article className="mx-auto mt-12 max-w-3xl space-y-6">
       <nav aria-label="Breadcrumb" className="text-sm text-slate-500">
@@ -91,6 +103,7 @@ export default function PdfToolContent({ slug }: { slug: string }) {
         </p>
       </section>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(breadcrumb) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(software) }} />
     </article>
   );
 }

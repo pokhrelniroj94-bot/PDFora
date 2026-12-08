@@ -6,7 +6,8 @@ import ToolWorkspace from "../../../components/AllTools";
 import CatalogToolSEOContent from "../../../components/CatalogToolSEOContent";
 import ToolViewAnalytics from "../../../components/ToolViewAnalytics";
 import { toolCatalog } from "../../../components/toolCatalog";
-import { blogPosts } from "../../../lib/blog-posts";
+import { blogPosts, isGeneratedGuide } from "../../../lib/blog-posts";
+import { getRelatedTools } from "../../../lib/related-tools";
 import { legacyToolSlugSet } from "../../../lib/legacy-tool-slugs";
 import { hreflangMap } from "../../../lib/i18n/routing";
 import { isLocalizedToolIndexable } from "../../../lib/tools/localized-verification";
@@ -124,8 +125,15 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
   const tool = toolCatalog.find((item) => item.slug === slug);
   if (!tool || slug === "pdf-tools") notFound();
   if (legacyToolSlugSet.has(slug)) permanentRedirect(`/${slug}`);
-  const related = toolCatalog.filter((item) => item.category === tool.category && item.slug !== slug && item.slug !== "pdf-tools").slice(0, 4);
-  const guide = blogPosts.find((post) => post.toolLinks.some((link) => link.href === `/tools/${slug}`));
+  // Related tools come from curated relationships and hub groups (lib/related-tools), not from
+  // "the first four tools in the same category". Fall back to same-category siblings only if needed.
+  const relatedSlugs = getRelatedTools(slug, 4).map((item) => item.slug);
+  const related = [
+    ...relatedSlugs.map((s) => toolCatalog.find((item) => item.slug === s)).filter((item): item is (typeof toolCatalog)[number] => Boolean(item)),
+    ...toolCatalog.filter((item) => item.category === tool.category && item.slug !== slug && item.slug !== "pdf-tools" && !relatedSlugs.includes(item.slug)),
+  ].slice(0, 4);
+  // Never point visitors at a noindex generated guide.
+  const guide = blogPosts.find((post) => !isGeneratedGuide(post.slug) && post.toolLinks.some((link) => link.href === `/tools/${slug}`));
   const categoryChecks: Record<string, string> = {
     PDF: "Check page order, layout, selectable text, links, forms and signatures in the exported file. Keep the original document until you have verified the result.",
     Finance: "Check the currency, time period, rate, fees and assumptions. Compare the estimate with an official statement or provider quote before making a financial decision.",

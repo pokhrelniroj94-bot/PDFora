@@ -17,7 +17,7 @@ export default function Page() {
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
             Combine 2–20 PDF files into one document. Set the file order with the
             up and down controls, merge your documents and download one PDF.
-            The combined upload limit is 50 MB.
+            The combined size limit is 50 MB.
           </p>
         </div>
 
@@ -56,7 +56,7 @@ export default function Page() {
                 <p className="mt-2 text-sm leading-6 text-slate-600">Combine two or more documents in one merge. The tool accepts up to 20 PDF files at a time.</p>
               </div>
               <div className="rounded-2xl bg-slate-50 p-4">
-                <h3 className="font-black text-slate-950">50 MB combined upload</h3>
+                <h3 className="font-black text-slate-950">50 MB combined size</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-600">The total size of all selected PDFs must stay within 50 MB, not 50 MB per file.</p>
               </div>
               <div className="rounded-2xl bg-slate-50 p-4">
@@ -114,7 +114,7 @@ export default function Page() {
             <div className="mt-6 space-y-5">
               <div>
                 <h3 className="font-black text-slate-950">How many PDF files can I merge?</h3>
-                <p className="mt-2 text-sm leading-7 text-slate-600">Select at least two and up to 20 PDF files. Their combined upload size must not exceed 50 MB.</p>
+                <p className="mt-2 text-sm leading-7 text-slate-600">Select at least two and up to 20 PDF files. Their combined file size must not exceed 50 MB.</p>
               </div>
               <div>
                 <h3 className="font-black text-slate-950">Can I change the order before merging?</h3>
@@ -130,7 +130,7 @@ export default function Page() {
               </div>
               <div>
                 <h3 className="font-black text-slate-950">What if my merged PDF is too large?</h3>
-                <p className="mt-2 text-sm leading-7 text-slate-600">Keep the combined upload within 50 MB. If the output is too large for a destination, compress it after merging and verify the result.</p>
+                <p className="mt-2 text-sm leading-7 text-slate-600">Keep the combined file size within 50 MB. If the output is too large for a destination, compress it after merging and verify the result.</p>
               </div>
             </div>
           </section>

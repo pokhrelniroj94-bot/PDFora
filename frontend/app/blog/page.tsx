@@ -5,7 +5,6 @@ import { hreflangMap } from "../../lib/i18n/routing";
 import { blogPosts, isGeneratedGuide } from "../../lib/blog-posts";
 import AdsterraNative from "../components/AdsterraNative";
 import AdsterraSkyscraper from "../components/AdsterraSkyscraper";
-import BlogPopunder from "../components/BlogPopunder";
 
 const localizedAlternates = hreflangMap("/blog");
 
@@ -25,7 +24,6 @@ export const metadata: Metadata = {
 export default function BlogIndexPage() {
   return (
     <>
-    <BlogPopunder />
     <main className="pdfora-blog-page min-h-screen bg-slate-50 px-4 py-8 sm:px-6 sm:py-12">
       <div className="mx-auto max-w-5xl">
         <p className="text-xs font-black uppercase tracking-[0.2em] text-teal-700">Pdora Learning Centre</p>

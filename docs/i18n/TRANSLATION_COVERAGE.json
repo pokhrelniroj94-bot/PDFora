@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T02:06:55.001Z",
-  "sourceCommit": "8c899661bacb99d7fa2ebfe9d9f54ae4d9ebc965",
+  "generatedAt": "2026-12-08T00:12:43.855Z",
+  "sourceCommit": "6d6253e27826c911a69085ee8f5a13657c86e5ce",
   "methodology": {
     "pageSourceFiles": "Count of app/page.tsx source files; this is not a claim about all runtime URLs or indexable routes.",
     "routeCoverage": "Dynamic route handlers serve multiple slugs; localized route equivalents are reported as counts only, not percentages of page source files.",
@@ -10,7 +10,7 @@
     "review": "Automation cannot certify native-speaker or human editorial review."
   },
   "inventory": {
-    "frontendPageSourceFiles": 76,
+    "frontendPageSourceFiles": 77,
     "apiRouteSourceFiles": 7,
     "pdfGuides": 49,
     "nepaliPdfGuides": 49,
@@ -31,7 +31,7 @@
     "en": {
       "status": "Source language; translation review not assessed",
       "published": true,
-      "sourceRouteFiles": 76,
+      "sourceRouteFiles": 77,
       "translatedRoutes": null,
       "routeCoveragePercent": null,
       "sharedUiModuleCoveragePercent": 100,
@@ -52,7 +52,7 @@
     "ne": {
       "status": "Partially translated",
       "published": true,
-      "sourceRouteFiles": 76,
+      "sourceRouteFiles": 77,
       "translatedRoutes": 229,
       "routeCoveragePercent": null,
       "sharedUiModuleCoveragePercent": 100,
@@ -73,7 +73,7 @@
     "hi": {
       "status": "Not published",
       "published": false,
-      "sourceRouteFiles": 76,
+      "sourceRouteFiles": 77,
       "translatedRoutes": 0,
       "routeCoveragePercent": 0,
       "sharedUiModuleCoveragePercent": 0,
@@ -93,7 +93,7 @@
     "bn": {
       "status": "Not published",
       "published": false,
-      "sourceRouteFiles": 76,
+      "sourceRouteFiles": 77,
       "translatedRoutes": 0,
       "routeCoveragePercent": 0,
       "sharedUiModuleCoveragePercent": 0,
@@ -113,7 +113,7 @@
     "ur": {
       "status": "Not published",
       "published": false,
-      "sourceRouteFiles": 76,
+      "sourceRouteFiles": 77,
       "translatedRoutes": 0,
       "routeCoveragePercent": 0,
       "sharedUiModuleCoveragePercent": 0,
@@ -133,7 +133,7 @@
     "ar": {
       "status": "Not published",
       "published": false,
-      "sourceRouteFiles": 76,
+      "sourceRouteFiles": 77,
       "translatedRoutes": 0,
       "routeCoveragePercent": 0,
       "sharedUiModuleCoveragePercent": 0,
@@ -153,7 +153,7 @@
     "es": {
       "status": "Not published",
       "published": false,
-      "sourceRouteFiles": 76,
+      "sourceRouteFiles": 77,
       "translatedRoutes": 0,
       "routeCoveragePercent": 0,
       "sharedUiModuleCoveragePercent": 0,
@@ -173,7 +173,7 @@
     "fr": {
       "status": "Not published",
       "published": false,
-      "sourceRouteFiles": 76,
+      "sourceRouteFiles": 77,
       "translatedRoutes": 0,
       "routeCoveragePercent": 0,
       "sharedUiModuleCoveragePercent": 0,
@@ -193,7 +193,7 @@
     "de": {
       "status": "Not published",
       "published": false,
-      "sourceRouteFiles": 76,
+      "sourceRouteFiles": 77,
       "translatedRoutes": 0,
       "routeCoveragePercent": 0,
       "sharedUiModuleCoveragePercent": 0,
@@ -213,7 +213,7 @@
     "pt": {
       "status": "Not published",
       "published": false,
-      "sourceRouteFiles": 76,
+      "sourceRouteFiles": 77,
       "translatedRoutes": 0,
       "routeCoveragePercent": 0,
       "sharedUiModuleCoveragePercent": 0,
@@ -233,7 +233,7 @@
     "zh": {
       "status": "Not published",
       "published": false,
-      "sourceRouteFiles": 76,
+      "sourceRouteFiles": 77,
       "translatedRoutes": 0,
       "routeCoveragePercent": 0,
       "sharedUiModuleCoveragePercent": 0,
@@ -253,7 +253,7 @@
     "ja": {
       "status": "Not published",
       "published": false,
-      "sourceRouteFiles": 76,
+      "sourceRouteFiles": 77,
       "translatedRoutes": 0,
       "routeCoveragePercent": 0,
       "sharedUiModuleCoveragePercent": 0,

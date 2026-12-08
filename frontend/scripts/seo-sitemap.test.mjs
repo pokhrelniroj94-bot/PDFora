@@ -183,7 +183,7 @@ assert.ok(!read("app/[locale]/tools/page.tsx").includes("nepali-janma-kundali") 
 
 assert.match(robotsSource, /disallow:\s*\["\/api\/"\]/, "API endpoints should stay excluded from crawling");
 assert.match(layoutSource, /inLanguage:\s*htmlLang/, "Structured data must reflect the server-rendered page language");
-assert.match(layoutSource, /title:\s*\{\s*default:[^,]+,\s*template:\s*"%s"\s*\}/, "Page titles must not append a second Pdora brand suffix");
+assert.match(layoutSource, /title:\s*\{\s*default:\s*"[^"]+",\s*template:\s*"%s"\s*\}/, "Page titles must not append a second Pdora brand suffix");
 assert.ok((read("app/tools/page.tsx").match(/description:\s*"([^"]+)"/)?.[1]?.length ?? 999) <= 160, "Tool directory meta description must stay within 160 characters");
 assert.ok(layoutSource.includes('publisher: { "@id": \`${PRODUCTION_ORIGIN}/#organization\` }') || layoutSource.includes('publisher: { "@id": "https://pdora.tech/#organization" }'), "WebSite structured data should reference the canonical publisher entity");
 assert.doesNotMatch(layoutSource, /SoftwareApplication/, "SoftwareApplication schema must not be injected into unrelated blog, legal and utility pages");

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T02:06:55.243Z",
-  "sourceCommit": "8c899661bacb99d7fa2ebfe9d9f54ae4d9ebc965",
+  "generatedAt": "2026-12-08T00:12:44.069Z",
+  "sourceCommit": "6d6253e27826c911a69085ee8f5a13657c86e5ce",
   "methodology": {
     "sourceOfTruth": "legacy-tool-slugs.ts plus toolCatalog.ts, excluding the pdf-tools collection entry",
     "expectedUniqueTools": 175,
@@ -608,19 +608,19 @@
     {
       "slug": "sales-tax-calculator",
       "name": "Sales Tax Calculator",
-      "category": "Business",
+      "category": "Finance",
       "kind": "utility"
     },
     {
       "slug": "salary-breakdown-calculator",
       "name": "Salary Breakdown Calculator",
-      "category": "Business",
+      "category": "Finance",
       "kind": "utility"
     },
     {
       "slug": "savings-goal-calculator",
       "name": "Savings Goal Calculator",
-      "category": "Business",
+      "category": "Finance",
       "kind": "utility"
     },
     {
@@ -824,13 +824,13 @@
     {
       "slug": "tip-calculator",
       "name": "Tip Calculator",
-      "category": "Math",
+      "category": "Finance",
       "kind": "utility"
     },
     {
       "slug": "split-bill-calculator",
       "name": "Split Bill Calculator",
-      "category": "Math",
+      "category": "Finance",
       "kind": "utility"
     },
     {
@@ -842,13 +842,13 @@
     {
       "slug": "commission-calculator",
       "name": "Commission Calculator",
-      "category": "Business",
+      "category": "Finance",
       "kind": "utility"
     },
     {
       "slug": "hourly-to-salary-calculator",
       "name": "Hourly to Salary Calculator",
-      "category": "Business",
+      "category": "Finance",
       "kind": "utility"
     },
     {

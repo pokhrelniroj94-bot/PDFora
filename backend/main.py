@@ -129,6 +129,9 @@ app.add_middleware(
         "Content-Disposition",
         "X-Original-Size",
         "X-Compressed-Size",
+        "X-Compression-Reduced",
+        "X-Compression-Percent",
+        "X-Compression-Level",
     ],
 )
 
@@ -868,69 +871,96 @@ async def split_pdf(
 
 @app.post("/api/compress")
 async def compress_pdf(
-    file: UploadFile = File(...)
+    file: UploadFile = File(...),
+    level: str = Form("recommended"),
 ):
-
+    """Compress PDF streams and downsample/re-encode oversized embedded images."""
     validate_pdf_upload(file)
 
+    profiles = {
+        # Keep images sharper while still removing excess resolution.
+        "low": {"dpi_threshold": 240, "dpi_target": 200, "quality": 82},
+        # Balanced default for ordinary scans and image-heavy documents.
+        "recommended": {"dpi_threshold": 180, "dpi_target": 144, "quality": 75},
+        # Smaller output; image quality may visibly decrease.
+        "strong": {"dpi_threshold": 150, "dpi_target": 110, "quality": 60},
+    }
+    selected_level = (level or "recommended").strip().lower()
+    if selected_level not in profiles:
+        raise HTTPException(
+            status_code=400,
+            detail="Choose low, recommended or strong compression.",
+        )
+
     job = create_job()
-
     input_file = job / "input.pdf"
-
-    output = job / "NIROJ-Compressed.pdf"
+    output = job / "Pdora-Compressed.pdf"
 
     try:
+        original_size = await save_upload(file, input_file)
 
-        original_size = await save_upload(
-            file,
-            input_file
-        )
+        try:
+            document = fitz.open(str(input_file))
+        except Exception:
+            raise HTTPException(status_code=400, detail="The uploaded PDF could not be opened.")
 
-        reader = read_pdf(
-            input_file
-        )
+        try:
+            if not hasattr(document, "rewrite_images"):
+                raise HTTPException(
+                    status_code=503,
+                    detail="Image compression is unavailable on the processing server. Please retry later.",
+                )
 
-        writer = PdfWriter()
-
-        for page in reader.pages:
-
-            try:
-                page.compress_content_streams()
-            except Exception:
-                pass
-
-            writer.add_page(page)
-
-        with open(output, "wb") as output_file:
-
-            writer.write(
-                output_file
+            profile = profiles[selected_level]
+            # Re-encode oversized embedded raster images. Vector text and paths
+            # remain vector-based; PyMuPDF skips images that do not need rewriting.
+            document.rewrite_images(
+                dpi_threshold=profile["dpi_threshold"],
+                dpi_target=profile["dpi_target"],
+                quality=profile["quality"],
+                lossy=True,
+                lossless=True,
+                bitonal=True,
+                color=True,
+                gray=True,
             )
+            document.save(
+                str(output),
+                garbage=4,
+                deflate=True,
+                deflate_images=True,
+                deflate_fonts=True,
+                clean=True,
+            )
+        except HTTPException:
+            raise
+        except Exception:
+            raise HTTPException(
+                status_code=422,
+                detail="This PDF could not be compressed safely. Try another PDF or a lower compression level.",
+            )
+        finally:
+            document.close()
 
         compressed_size = output.stat().st_size
-
-        if compressed_size >= original_size:
-
-            response_path = input_file
-
-        else:
-
-            response_path = output
-
+        reduced = compressed_size < original_size
+        response_path = output if reduced else input_file
         final_size = response_path.stat().st_size
+        reduction_percent = max(0.0, (original_size - final_size) * 100 / original_size) if original_size else 0.0
 
         return FileResponse(
             path=str(response_path),
             media_type="application/pdf",
-            filename="NIROJ-Compressed.pdf",
+            filename="Pdora-Compressed.pdf",
             headers={
                 "X-Original-Size": str(original_size),
-                "X-Compressed-Size": str(final_size)
-            }
+                "X-Compressed-Size": str(final_size),
+                "X-Compression-Reduced": "true" if reduced else "false",
+                "X-Compression-Percent": f"{reduction_percent:.2f}",
+                "X-Compression-Level": selected_level,
+            },
         )
-
     finally:
-
         try:
             await file.close()
         except Exception:

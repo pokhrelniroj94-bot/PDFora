@@ -122,6 +122,9 @@ app.add_middleware(
         # Cloudflare Workers preview used to validate the migrated frontend.
         "https://pdfora-preview.pokhrelniroj94.workers.dev",
     ],
+    # Allow only this Pdora Netlify site and its generated deploy-preview subdomains.
+    # Do not allow every *.netlify.app origin.
+    allow_origin_regex=r"https://(?:[a-z0-9-]+--)?pdfora-f8i9\.netlify\.app",
     allow_credentials=False,
     allow_methods=["GET", "POST"],
     allow_headers=["Content-Type"],

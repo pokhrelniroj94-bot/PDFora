@@ -64,9 +64,19 @@ for (const locale of locales) {
   }
 }
 
+function currentCommit() {
+  if (process.env.GITHUB_SHA) return process.env.GITHUB_SHA;
+  if (process.env.COMMIT_REF) return process.env.COMMIT_REF;
+  try {
+    return execFileSync("git", ["rev-parse", "HEAD"], { cwd: repoRoot, encoding: "utf8" }).trim();
+  } catch {
+    return "unknown (git metadata unavailable)";
+  }
+}
+
 const inventory = {
   generatedAt: new Date().toISOString(),
-  sourceCommit: execFileSync("git", ["-C", repoRoot, "rev-parse", "HEAD"], { encoding: "utf8" }).trim(),
+  sourceCommit: currentCommit(),
   methodology: {
     sourceOfTruth: "legacy-tool-slugs.ts plus toolCatalog.ts, excluding the pdf-tools collection entry",
     expectedUniqueTools: 175,

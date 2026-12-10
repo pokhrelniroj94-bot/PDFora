@@ -46,7 +46,7 @@ const dispatch = [
   "business-days-calculator", "random-number-generator", "dice-roller", "email-signature-generator",
   "timezone-meeting-planner", "image-dpi-calculator", "video-bitrate-calculator", "markdown-table-generator",
   "nepal-electricity-bill-calculator", "nepal-public-holidays-2083", "nepal-forex-rates",
-  "nepal-salary-tax-calculator", "nepse-dividend-calculator", "nepse-market-news",
+  "nepal-salary-tax-calculator", "nepse-dividend-calculator",
   "loan-emi-calculator", "compound-interest-sip-calculator", "discount-percentage-calculator",
   "nepali-digit-converter", "nepali-number-converter", "nepali-date-converter", "nepal-land-area-converter",
   "nepali-vat-calculator", "neb-gpa-calculator", "nepse-technical-analysis"

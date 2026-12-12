@@ -9,6 +9,7 @@ const read = (relative) => fs.readFileSync(path.join(frontendRoot, relative), "u
 const sitemapSource = read("app/sitemap.ts");
 const legacyToolSlugsSource = read("lib/legacy-tool-slugs.ts");
 const nextConfigSource = read("next.config.ts");
+const proxySource = read("proxy.ts");
 const nepaliPdfPageSource = read("app/[locale]/[slug]/page.tsx");
 const catalogToolSeoSource = read("components/CatalogToolSEOContent.tsx");
 const toolGuidesSource = read("lib/tool-guides.ts");
@@ -319,6 +320,8 @@ for (const slug of ["pdf-information", "pdf-to-png", "pdf-to-html", "pdf-to-exce
 }
 assert.match(nepaliPdfPageSource, /Object\.keys\(nepaliPdfRoutes\)/, "All registered Nepali PDF routes must be generated so legacy URLs resolve");
 assert.ok(nextConfigSource.includes('{ source: "/nepali-date-converter", destination: "/tools/nepali-date-converter", permanent: true }'), "Legacy /nepali-date-converter must permanently redirect to the catalog canonical URL");
+assert.ok(nextConfigSource.includes('{ source: "/categories", destination: "/tools", permanent: true }'), "The English categories fallback must redirect to the live tools directory");
+assert.match(proxySource, /hostname\.endsWith\("\.workers\.dev"\)[\s\S]*X-Robots-Tag.*noindex, nofollow/, "Cloudflare workers.dev preview pages must not be indexable");
 assert.doesNotMatch(legacyToolSlugsSource, /"nepali-date-converter"/, "Redirect-only Nepali date URL must not enter the canonical legacy PDF route registry");
 assert.match(sitemapSource, /\$\{baseUrl\}\/tools\/\$\{tool\.slug\}/, "The canonical catalog URL must remain in the sitemap");
 assert.ok(robotsSource.includes('disallow: ["/api/"]'), "The 27 API endpoints in the Search Console robots export must remain intentionally blocked");

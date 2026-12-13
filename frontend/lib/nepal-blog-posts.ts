@@ -81,12 +81,14 @@ export const nepalBlogPosts: BlogPost[] = [
     title: "Tola to Gram Conversion in Nepal: Gold and Silver Weight",
     description: "Find how many grams are in one tola, convert grams to tola and understand the difference between weight conversion and gold pricing.",
     keyword: "tola to gram converter Nepal",
-    updated: "2026-11-01",
+    updated: "2026-12-13",
     readTime: "4 min read",
     intro: "Gold and silver weights in Nepal are often discussed in tola, while international jewellery specifications and digital scales commonly show grams. A tola-to-gram converter makes it easier to compare the same weight in both units.",
     sections: [
       { heading: "How many grams are in one tola?", paragraphs: ["One tola is approximately 11.6638038 grams. To convert tola into grams, multiply the tola value by 11.6638038. To convert grams into tola, divide the gram value by the same factor.", "For example, 1 tola is about 11.664 grams and 5 tola is about 58.319 grams. The converter displays additional decimal places for convenience."] },
       { heading: "Convert tola into grams", bullets: ["Open the Tola to Gram Converter.", "Choose Tola to grams.", "Enter the weight in tola.", "Read the result in grams and check the decimal precision required."], paragraphs: ["For the reverse calculation, select Grams to tola and enter the gram value."] },
+      { heading: "Tola to lal: the smaller unit used for gold", paragraphs: ["In Nepal, one tola of gold is divided into 100 lal. One lal is therefore about 0.11664 grams. To convert tola into lal, multiply by 100; to convert lal into tola, divide by 100.", "For example, 0.25 tola is 25 lal (about 2.916 grams) and 2.5 tola is 250 lal (about 29.160 grams). The Pdora converter works in tola and grams, so divide a lal figure by 100 before entering it."] },
+      { heading: "Common tola to gram values", paragraphs: [], bullets: ["1 tola = 11.664 grams", "2 tola = 23.328 grams", "5 tola = 58.319 grams", "10 tola = 116.638 grams"] },
       { heading: "Weight is not the same as gold price", paragraphs: ["This tool converts weight only. It does not provide a live gold rate, purity assessment, jewellery making charge, tax, buyback price or final shop quotation.", "The value of jewellery can depend on purity, market rate, workmanship and seller terms. Confirm the weight and price with the jeweller before making a purchase or sale."] },
       { heading: "More examples", paragraphs: ["1 tola is about 11.664 g, so half a tola is about 5.832 g and 2.5 tola is about 29.160 g. Going the other way, 10 g is about 0.857 tola and 20 g is about 1.715 tola.", "If a jewellery bill lists the weight in grams, divide by 11.6638038 to see the tola equivalent and compare it with the weight quoted in tola."] },
       { heading: "Common mistakes", paragraphs: [], bullets: ["Comparing a weight in tola with a weight in grams without converting first.", "Rounding too early. For small items or when comparing two quotations, keep at least three decimal places until the final step.", "Assuming the conversion tells you the price. Gold price depends on the day’s rate, purity and making charge, which this tool does not know.", "Forgetting that a shop scale may round differently. Ask the jeweller for the scale reading in grams if you need to be precise."] },
@@ -95,6 +97,8 @@ export const nepalBlogPosts: BlogPost[] = [
     ],
     faqs: [
       { question: "How many grams is 1 tola?", answer: "One tola is approximately 11.6638038 grams." },
+      { question: "How many lal are in 1 tola?", answer: "In Nepal, 1 tola of gold is 100 lal, so 1 lal is about 0.11664 grams." },
+      { question: "How many grams is 10 tola?", answer: "10 tola is about 116.638 grams." },
       { question: "How do I convert grams to tola?", answer: "Divide the gram weight by 11.6638038." },
       { question: "Does the converter show today's gold price?", answer: "No. It converts weight only and does not fetch live gold prices." }
     , { question: "How many grams is half a tola?", answer: "About 5.832 grams, which is half of 11.6638038 grams." }, { question: "How many tola is 10 grams?", answer: "About 0.857 tola, calculated as 10 ÷ 11.6638038." }],

@@ -491,7 +491,7 @@ const priorityEditorialBlogPosts: BlogPost[] = [
       { question: "Is 91 a prime number?", answer: "No. 91 = 7 × 13, so it is composite even though it is not divisible by 2, 3 or 5." },
       { question: "Can the checker test decimals or negative numbers?", answer: "No. Primes are defined for whole numbers greater than 1, so decimals and negative values show an input error." }
     ],
-    toolLinks: [{ label: "Prime Number Checker", href: "/tools/prime-number-checker" }, { label: "GCD and LCM Calculator", href: "/tools/gcd-lcm-calculator" }, { label: "Ratio Simplifier", href: "/tools/ratio-simplifier" }],
+    toolLinks: [{ label: "Prime Number Checker", href: "/tools/prime-number-checker" }, { label: "GCD and LCM Calculator", href: "/tools/gcd-lcm-calculator" }, { label: "Ratio Simplifier", href: "/tools/ratio-simplifier" }, { label: "Random Number Generator", href: "/tools/random-number-generator" }, { label: "Dice Roller", href: "/tools/dice-roller" }],
     sources: [{ label: "Wikipedia: Prime number", url: "https://en.wikipedia.org/wiki/Prime_number" }]
   },
   {

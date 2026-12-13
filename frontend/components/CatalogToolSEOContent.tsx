@@ -394,6 +394,7 @@ export default function CatalogToolSEOContent({
         <h2 className="text-xl font-black text-slate-950">Tip calculator formula and worked examples</h2>
         <p className="mt-3 rounded-xl bg-slate-50 p-4 font-semibold leading-7 text-slate-900">Tip = bill amount × tip percentage ÷ 100. Total = bill amount + tip. Per-person share = total ÷ number of people.</p>
         <p className="mt-4 leading-8 text-slate-700">For a bill of 2,000 and a 10% tip, the tip is 200 and the total is 2,200. If four people split the total equally, each person pays 550. For a $60 bill, a 15% tip is $9, an 18% tip is $10.80 and a 20% tip is $12. Split three ways, the final totals are $23, $23.60 and $24 per person. These are examples only; local tipping customs vary.</p>
+        <p className="mt-4 leading-8 text-slate-700">On a bill of 30, a 15% tip is 4.50 (total 34.50), an 18% tip is 5.40 (total 35.40) and a 20% tip is 6 (total 36).</p>
       </section>
       <section className="rounded-2xl border border-amber-200 bg-amber-50 p-6 sm:p-8">
         <h2 className="text-xl font-black text-slate-950">Service charges, unequal splits and limitations</h2>

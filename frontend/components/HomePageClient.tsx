@@ -667,6 +667,26 @@ export default function HomePageClient() {
                 <FooterLink href="/tools/percentage-change-calculator">
                   Percentage Change Calculator
                 </FooterLink>
+
+                <FooterLink href="/tools/gold-tola-gram-converter">
+                  Tola to Gram Converter
+                </FooterLink>
+
+                <FooterLink href="/tools/discount-percentage-calculator">
+                  Discount Calculator
+                </FooterLink>
+
+                <FooterLink href="/tools/sentence-counter">
+                  Sentence Counter
+                </FooterLink>
+
+                <FooterLink href="/tools/dice-roller">
+                  Dice Roller
+                </FooterLink>
+
+                <FooterLink href="/crop-pdf">
+                  Crop PDF
+                </FooterLink>
               </div>
             </div>
 

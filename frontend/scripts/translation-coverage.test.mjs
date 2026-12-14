@@ -18,6 +18,8 @@ const report = JSON.parse(fs.readFileSync(reportPath, "utf8"));
 
 test("translation coverage report is conservative and tied to the current commit", () => {
   assert.match(report.sourceCommit, /^[0-9a-f]{40}$/i, "report must identify the current Git commit");
+  assert.ok(report.inventory.frontendPageSourceFiles > 0, "report must count App Router pages on every platform");
+  assert.ok(report.inventory.apiRouteSourceFiles > 0, "report must count API routes on every platform");
   assert.equal(report.locales.en.status, "Source language; translation review not assessed");
   assert.equal(report.locales.en.routeCoveragePercent, null, "source language must not be misreported as translated/reviewed");
   assert.equal(report.locales.ne.status, "Partially translated");

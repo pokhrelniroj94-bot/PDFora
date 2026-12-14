@@ -1,8 +1,9 @@
 import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 
-const frontendRoot = path.resolve(new URL("..", import.meta.url).pathname);
+const frontendRoot = path.resolve(fileURLToPath(new URL("..", import.meta.url)));
 const repoRoot = path.resolve(frontendRoot, "..");
 const read = (relative) => fs.readFileSync(path.join(frontendRoot, relative), "utf8");
 const parseSlugs = (source, pattern) => [...source.matchAll(pattern)].map((match) => match[1]);

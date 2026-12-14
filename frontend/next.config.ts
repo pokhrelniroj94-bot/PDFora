@@ -26,6 +26,8 @@ const nextConfig: NextConfig = {
         destination: `/${slug}`,
         permanent: true,
       })),
+      // The Hindi categories page links English visitors to the tool directory.
+      { source: "/categories", destination: "/tools", permanent: true },
       // Retire the old unprefixed Nepali-date URL in favour of the catalog canonical.
       { source: "/nepali-date-converter", destination: "/tools/nepali-date-converter", permanent: true },
       // English is served from the unprefixed URLs and never under /en.

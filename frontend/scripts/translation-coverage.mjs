@@ -43,8 +43,8 @@ function currentCommit() {
   }
 }
 
-const pageSourceFiles = walk(appRoot).filter((file) => file.endsWith("/page.tsx"));
-const apiRouteSourceFiles = walk(appRoot).filter((file) => file.endsWith("/route.ts"));
+const pageSourceFiles = walk(appRoot).filter((file) => path.basename(file) === "page.tsx");
+const apiRouteSourceFiles = walk(appRoot).filter((file) => path.basename(file) === "route.ts");
 const editorialBlogCount = (blogSource.match(/^\s*slug:\s*"/gm) ?? []).length;
 const nepalBlogCount = (nepalBlogSource.match(/^\s*slug:\s*"/gm) ?? []).length;
 const nepaliLocalizedBlogCount = nepaliBlogArticleCount;

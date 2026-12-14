@@ -109,10 +109,10 @@ export default async function NepaliPdfToolPage({ params }: Props) {
     return <ResumeBuilder locale="ne" />;
   }
   if (locale === "ne" && slug === "nepali-guna-milan") {
-    return <main lang="ne" className="min-h-screen bg-slate-50 px-4 py-8 sm:px-6"><div className="mx-auto max-w-5xl"><GunaMilanTool /></div></main>;
+    return <main lang="ne" className="min-h-screen bg-slate-50 px-4 py-8 sm:px-6"><div className="mx-auto max-w-5xl"><h1 className="mb-6 text-center text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">नेपाली गुण मिलान क्याल्कुलेटर</h1><GunaMilanTool /></div></main>;
   }
   if (locale === "ne" && slug === "nepali-janma-kundali") {
-    return <main lang="ne" className="min-h-screen bg-slate-50 px-4 py-8 sm:px-6"><div className="mx-auto max-w-5xl"><KundaliTool /></div></main>;
+    return <main lang="ne" className="min-h-screen bg-slate-50 px-4 py-8 sm:px-6"><div className="mx-auto max-w-5xl"><h1 className="mb-6 text-center text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">नेपाली जन्मकुण्डली</h1><KundaliTool /></div></main>;
   }
   if (locale === "hi" && isRoutable("hi") && ["privacy", "terms", "about", "contact"].includes(slug)) {
     return <HindiStaticPage page={slug as "privacy" | "terms" | "about" | "contact"} />;

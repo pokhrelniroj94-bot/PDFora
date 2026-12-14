@@ -325,6 +325,10 @@ assert.ok(robotsSource.includes('disallow: ["/api/"]'), "The 27 API endpoints in
 
 console.log(`SEO sitemap/indexing regression checks passed: ${approvedNepali.length} Nepali tool URLs are indexable; ${toolRoutes.length} catalog and ${pdfRoutes.length} PDF tools are included.`);
 
+// Indexable Nepali astrology pages must expose a visible primary heading in server-rendered markup.
+assert.match(nepaliPdfPageSource, /नेपाली गुण मिलान क्याल्कुलेटर/, "Nepali Guna Milan page must include a visible H1");
+assert.match(nepaliPdfPageSource, /नेपाली जन्मकुण्डली/, "Nepali Janma Kundali page must include a visible H1");
+
 // Domain migration guard: https://pdora.tech is the only canonical production origin.
 assert.equal(modules.config.SITE_URL, "https://pdora.tech", "SITE_URL must be the canonical production origin");
 assert.doesNotMatch(robotsSource, /\bhost\s*:/, "robots.txt must not emit the non-standard Host directive");

@@ -329,7 +329,7 @@ export default function CatalogToolSEOContent({
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
         <p className="text-xs font-bold uppercase tracking-widest text-teal-700">Math utility</p>
         <h2 className="mt-2 text-2xl font-black text-slate-950">Check whether a whole number is prime or composite</h2>
-        <p className="mt-4 leading-8 text-slate-700">A prime number is an integer greater than 1 that has exactly two positive factors: 1 and itself. A composite number is greater than 1 and has additional positive factors. Enter a whole number to test its classification. The checker reports prime or not prime; to see factors of a composite number, divide it by small primes up to its square root.</p>
+        <p className="mt-4 leading-8 text-slate-700">A prime number is an integer greater than 1 that has exactly two positive factors: 1 and itself. A composite number is greater than 1 and has additional positive factors. Enter a whole number to test its classification. The checker reports prime or not prime and, for a composite number, shows its smallest factor, such as 91 = 7 × 13.</p>
       </section>
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
         <h2 className="text-xl font-black text-slate-950">How to use the prime number checker</h2>
@@ -344,6 +344,11 @@ export default function CatalogToolSEOContent({
         <h2 className="text-xl font-black text-slate-950">Prime number examples and rules</h2>
         <p className="mt-3 leading-8 text-slate-700">The numbers 2, 3, 5, 7, 11 and 13 are prime. The number 2 is the only even prime; every other even integer greater than 2 is composite. For example, 21 is composite because it can be divided evenly by 3 and 7.</p>
         <p className="mt-3 leading-8 text-slate-700">Zero and 1 are not prime numbers. Negative integers are not classified as prime numbers under the standard positive-prime definition. A prime number must be greater than 1 and have no positive divisors other than 1 and itself.</p>
+      </section>
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h2 className="text-xl font-black text-slate-950">How this prime number test works</h2>
+        <p className="mt-3 leading-8 text-slate-700">The tool uses trial division: it tries each divisor from 2 up to the square root of your number and stops at the first one that divides it evenly. If one is found, the number is not prime and the page shows that factor, for example 91 = 7 × 13. If none is found, the number is prime. Use it as a quick way to check if a number is prime, or to test several numbers in a row, such as 97, 91 and 221.</p>
+        <p className="mt-3 leading-8 text-slate-700">It accepts whole numbers up to JavaScript&apos;s safe integer limit (9,007,199,254,740,991). It is not a prime number finder that lists every prime in a range; for the primes below 100, use the list further down this page.</p>
       </section>
       <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
         <h2 className="text-xl font-black text-slate-950">How to test divisibility efficiently</h2>

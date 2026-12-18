@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Legacy PDF slugs are canonical root routes only. Redirect-only routes such as
   // /nepali-date-converter are intentionally absent from this registry.
   const updatedPdfSlugs = new Set(["rotate-pdf", "pdf-to-excel"]);
-  const updatedCatalogSlugs = new Set(["reading-time-calculator", "savings-goal-calculator", "percentage-change-calculator"]);
+  const updatedCatalogSlugs = new Set(["reading-time-calculator", "savings-goal-calculator", "percentage-change-calculator", "prime-number-checker"]);
   const updateDate = new Date("2026-11-13T00:00:00Z");
   const legacyPdfEntries: MetadataRoute.Sitemap = legacyToolSlugs.map((slug) => ({
     url: `${baseUrl}/${slug}`,

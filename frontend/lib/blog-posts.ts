@@ -473,8 +473,8 @@ const priorityEditorialBlogPosts: BlogPost[] = [
   },
   {
     slug: "prime-number-checker-guide",
-    title: "Prime Number Checker: Check If a Number Is Prime (Free)",
-    description: "Check if a number is prime with the free Prime Number Checker. Learn the square-root test with worked examples like 97 and 91, and why 1 is not prime.",
+    title: "Is It a Prime Number? How to Check Any Number",
+    description: "Learn how to check whether a number is prime or composite, why 1 is not prime and how the square-root test works, with worked examples.",
     keyword: "prime number checker how to check if a number is prime",
     updated: "2026-11-17",
     readTime: "5 min read",

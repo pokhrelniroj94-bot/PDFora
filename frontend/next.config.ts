@@ -14,6 +14,8 @@ const nextConfig: NextConfig = {
         destination: "https://pdora.tech/:path*",
         permanent: true,
       },
+      // The logo used to be a runtime image route that returned 5xx on Cloudflare Workers.
+      { source: "/pdora-logo", destination: "/pdora-logo.png", permanent: true },
       // Search Console found old /ne/tools/<pdf-slug> URLs returning 404.
       // The canonical localized PDF routes live at /ne/<pdf-slug>.
       ...Object.keys(nepaliPdfRoutes).map((slug) => ({

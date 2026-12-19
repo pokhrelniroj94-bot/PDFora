@@ -1,4 +1,5 @@
 import { getPdfToolMetadata } from "../../lib/i18n/pdf-tool-seo";
+import PdfToolSchema from "../../components/PdfToolSchema";
 
 export const metadata = getPdfToolMetadata("images-to-pdf");
 
@@ -6,6 +7,7 @@ import Niroj77Tool from "../../components/Niroj77Tool";
 
 export default function Page() {
 return ( <main className="min-h-screen bg-slate-50 text-slate-950">
+      <PdfToolSchema slug="images-to-pdf" />
 {/* HERO */} <section className="border-b border-slate-200 bg-white px-4 py-12 sm:px-6 sm:py-16"> <div className="mx-auto max-w-5xl"> <div className="mx-auto max-w-3xl text-center"> <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-blue-100 text-lg font-black text-blue-600">
 I </div>
 

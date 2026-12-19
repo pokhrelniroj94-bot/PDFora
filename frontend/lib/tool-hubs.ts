@@ -31,7 +31,7 @@ export const hubs: Record<HubSlug, Hub> = {
   pdf: {
     slug: "pdf",
     name: "PDF Tools",
-    title: "Free Online PDF Tools – Merge, Split, Compress & Convert | Pdora",
+    title: "Free PDF Tools – Merge, Split, Compress | Pdora",
     description: "All Pdora PDF tools in one place: merge, split, compress, rotate, convert PDF to Word, Excel or images, protect and clean PDF files.",
     h1: "Free Online PDF Tools",
     intro: [
@@ -63,7 +63,7 @@ export const hubs: Record<HubSlug, Hub> = {
   finance: {
     slug: "finance",
     name: "Finance Tools",
-    title: "Free Finance Calculators – Loan EMI, SIP, Savings, Tax & Pay | Pdora",
+    title: "Free Finance Calculators – EMI, SIP, Tax | Pdora",
     description: "Free finance calculators: loan EMI, SIP and compound interest, savings goals, discounts, sales tax and VAT, salary and Nepal tax and share tools.",
     h1: "Free Finance Calculators",
     intro: [
@@ -90,7 +90,7 @@ export const hubs: Record<HubSlug, Hub> = {
   text: {
     slug: "text",
     name: "Text Tools",
-    title: "Free Online Text Tools – Word Counter, Case Converter & Cleaners | Pdora",
+    title: "Free Text Tools – Word Counter, Case Converter | Pdora",
     description: "Free text tools: count words and characters, estimate reading time, change case, clean and sort lines, extract emails and links, and compare text.",
     h1: "Free Online Text Tools",
     intro: [
@@ -114,7 +114,7 @@ export const hubs: Record<HubSlug, Hub> = {
   business: {
     slug: "business",
     name: "Business Tools",
-    title: "Free Business Tools – Margin, Markup, Break-even, Pay & Planning | Pdora",
+    title: "Free Business Tools – Margin, Markup, Break-even | Pdora",
     description: "Free business tools: profit margin, markup, break-even, sales tax, commission, pay conversion, CV builder, email signature and meeting planner.",
     h1: "Free Business Tools",
     intro: [
@@ -136,7 +136,7 @@ export const hubs: Record<HubSlug, Hub> = {
   math: {
     slug: "math",
     name: "Math Tools",
-    title: "Free Math & Date Calculators – Percentage, Fractions, Age & More | Pdora",
+    title: "Free Math & Date Calculators – Percentage, Age | Pdora",
     description: "Free math tools: percentage, average, ratio and fraction calculators, prime and GCD checkers, date and age calculators, BMI and unit conversion.",
     h1: "Free Math and Everyday Calculators",
     intro: [
@@ -160,7 +160,7 @@ export const hubs: Record<HubSlug, Hub> = {
   developer: {
     slug: "developer",
     name: "Developer Tools",
-    title: "Free Developer Tools – JSON, Base64, Regex, JWT, Hash & More | Pdora",
+    title: "Free Developer Tools – JSON, Base64, Regex | Pdora",
     description: "Free developer tools: format JSON and XML, encode and decode Base64 and URLs, test regex, decode JWTs, generate hashes and check SEO metadata.",
     h1: "Free Developer Tools",
     intro: [
@@ -185,7 +185,7 @@ export const hubs: Record<HubSlug, Hub> = {
   image: {
     slug: "image",
     name: "Image Tools",
-    title: "Free Image Tools – Compress, Convert, Resize Calculators & QR Codes | Pdora",
+    title: "Free Image Tools – Compress, Resize, QR Codes | Pdora",
     description: "Free image tools: compress and convert JPG, PNG and WebP, calculate aspect ratio and print DPI, convert colour codes and create QR codes.",
     h1: "Free Image and Design Tools",
     intro: [
@@ -209,7 +209,7 @@ export const hubs: Record<HubSlug, Hub> = {
   nepal: {
     slug: "nepal",
     name: "Nepal Tools",
-    title: "Nepal Tools – BS/AD Date Converter, Tax, NEPSE, Unicode & More | Pdora",
+    title: "Nepal Tools – BS/AD Date Converter, Tax, NEPSE | Pdora",
     description: "Free Nepal tools: Nepali date converter and calendar, salary tax, VAT, NRB exchange rates, NEPSE tools, Unicode typing, Preeti converter and land units.",
     h1: "Free Online Tools for Nepal",
     intro: [

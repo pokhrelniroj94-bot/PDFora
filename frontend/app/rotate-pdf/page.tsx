@@ -1,4 +1,5 @@
 import Link from "next/link";
+import PdfToolSchema from "../../components/PdfToolSchema";
 import { getPdfToolMetadata } from "../../lib/i18n/pdf-tool-seo";
 import Niroj77Tool from "../../components/Niroj77Tool";
 
@@ -7,6 +8,7 @@ export const metadata = getPdfToolMetadata("rotate-pdf");
 export default function Page() {
   return (
     <main className="min-h-screen bg-slate-50 text-slate-950">
+      <PdfToolSchema slug="rotate-pdf" />
       <section className="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16">
         <header className="mx-auto mb-8 max-w-3xl text-center">
           <h1 className="text-4xl font-black tracking-tight sm:text-5xl">Rotate PDF Online Free</h1>

@@ -37,7 +37,7 @@ const nepaliMetadata: Metadata = {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
-  if (locale === "hi") return buildLocaleMetadata({ locale: "hi", path: "/tools", title: "हिंदी ऑनलाइन टूल और कैलकुलेटर | Pdora", description: "हिंदी में गणित, वित्त, तारीख, टेक्स्ट, डेवलपर और नेपाल उपयोगिता टूल इस्तेमाल करें।" });
+  if (locale === "hi") return buildLocaleMetadata({ locale: "hi", path: "/tools", title: "हिंदी टूल डायरेक्टरी – कैलकुलेटर और टेक्स्ट टूल | Pdora", description: "हिंदी में गणित, वित्त, तारीख, टेक्स्ट, डेवलपर और नेपाल उपयोगिता टूल इस्तेमाल करें।" });
   return nepaliMetadata;
 }
 

@@ -567,6 +567,30 @@ const priorityEditorialBlogPosts: BlogPost[] = [
     sources: [{ label: "Mifflin et al. (1990): A new predictive equation for resting energy expenditure", url: "https://pubmed.ncbi.nlm.nih.gov/2305711/" }]
   },
   {
+    slug: "hex-to-text-guide",
+    title: "Hex to Text: How to Decode Hexadecimal Bytes",
+    description: "Decode hex bytes such as 48 65 6c 6c 6f into text. Accepted formats, a worked Nepali UTF-8 example and why decoding fails.",
+    keyword: "hex to text converter decode hexadecimal",
+    updated: "2026-12-28",
+    readTime: "5 min read",
+    intro: "Hexadecimal is a compact way to write bytes: each byte is two characters from 0–9 and a–f. The Hex to Text tool turns a list of those byte pairs back into readable text using UTF-8. This guide shows the input format the tool accepts, two worked examples and the usual reasons a decode fails.",
+    sections: [
+      { heading: "How to convert hex to text", paragraphs: ["Paste the bytes into the Hex to Text tool with one pair per group, for example 48 65 6c 6c 6f, and run it. The tool reads 48 as H, 65 as e, 6c as l, 6c as l and 6f as o, so the result is Hello.", "Pairs can be separated by spaces, commas, colons or hyphens, and upper or lower case both work, so 48:65:6C:6C:6F gives the same text."] },
+      { heading: "Format the tool accepts", paragraphs: ["Every group must be exactly two hexadecimal digits. A prefix such as 0x48, a single digit such as 8, or a run with no separators such as 48656c6c6f is rejected with a message asking for byte pairs. If your data is one long string, split it into pairs first, for example 48 65 6c 6c 6f.", "Useful reference values: 41 is A, 61 is a, 20 is a space and 0a is a line break."] },
+      { heading: "Worked example with Nepali text", paragraphs: ["Characters outside basic English use more than one byte in UTF-8. The Devanagari word नमस्ते is the 18 bytes e0 a4 a8 e0 a4 ae e0 a4 b8 e0 a5 8d e0 a4 a4 e0 a5 87, which is six characters of three bytes each.", "Decoding only part of such a sequence, for example the first two bytes of a character, does not give a valid character. Keep every byte of a character together."] },
+      { heading: "Why a decode fails or looks wrong", paragraphs: ["An error usually means one of three things: a group is not two hex digits, the data has a prefix or stray characters, or the bytes are not valid UTF-8. A lone ff byte, for example, is never valid UTF-8.", "Valid UTF-8 can still look wrong if the original data was in another encoding, was compressed or was encrypted. Hex is only a way of writing bytes; it does not say what the bytes mean. Check what produced the hex before relying on the decoded text."] }
+    ],
+    faqs: [
+      { question: "How do I convert hex to text?", answer: "Paste the hex as byte pairs separated by spaces, for example 48 65 6c 6c 6f, into the Hex to Text tool and run it. This example returns Hello." },
+      { question: "Can I paste hex without spaces?", answer: "Not in this tool. It needs each byte as a separate two-digit group, so split 48656c6c6f into 48 65 6c 6c 6f first." },
+      { question: "Does the tool accept 0x prefixes?", answer: "No. Remove the 0x prefix from each byte, so write 48 rather than 0x48." },
+      { question: "What does 48 65 6c 6c 6f mean?", answer: "It is the five bytes of the word Hello: 48 is H, 65 is e, 6c is l, 6c is l and 6f is o." },
+      { question: "Why do I get an error for some bytes?", answer: "The tool decodes UTF-8. A group that is not two hex digits, or bytes that do not form valid UTF-8 such as a lone ff, cause an error." }
+    ],
+    toolLinks: [{ label: "Hex to Text", href: "/tools/hex-to-text" }, { label: "Text to Hex", href: "/tools/text-to-hex" }, { label: "Binary to Text", href: "/tools/binary-to-text" }],
+    sources: [{ label: "RFC 3629: UTF-8, a transformation format of ISO 10646", url: "https://www.rfc-editor.org/rfc/rfc3629" }]
+  },
+  {
     slug: "url-extractor-guide",
     title: "How to Extract URLs from Text or a Document",
     description: "Pull every http and https link out of pasted text, remove duplicates and avoid trailing-punctuation mistakes. Includes examples and limits.",

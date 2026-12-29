@@ -24,7 +24,7 @@ const { getNepaliPdfFieldText } = pdfToolFields;
 const { nepaliLocalizedBlogPosts } = localizedBlogModule;
 
 test("every curated Nepali blog article is a localized indexable route with reciprocal hreflang", () => {
-  assert.equal(nepaliLocalizedBlogPosts.length, 42);
+  assert.equal(nepaliLocalizedBlogPosts.length, 43);
   for (const post of nepaliLocalizedBlogPosts) {
     const localizedPath = "/blog/" + post.slug;
     assert.equal(routing.hasLocalizedPage(localizedPath, "ne"), true, "Missing localized route: " + localizedPath);
@@ -173,7 +173,7 @@ test("shared navigation preserves unavailable Nepali destinations", () => {
   assert.equal(routing.hasIndexableLocalizedPage("/nepali-guna-milan", "ne"), true);
   assert.equal(routing.hasIndexableLocalizedPage("/nepali-guna-milan", "en"), false);
   assert.equal(routing.hreflangMap("/nepali-guna-milan"), undefined, "Nepali-only tools must not claim an English alternate");
-  assert.equal(routing.nepaliLocalizedRoutePaths.size, 229, "All localized routes must be represented in the route registry");
+  assert.equal(routing.nepaliLocalizedRoutePaths.size, 230, "All localized routes must be represented in the route registry");
   for (const slug of ["email-signature-generator", "timezone-meeting-planner", "image-dpi-calculator", "video-bitrate-calculator", "markdown-table-generator"]) {
     assert.equal(routing.localizedOrFallbackPath(`/tools/${slug}`, "ne"), `/ne/tools/${slug}`);
     assert.equal(routing.hasIndexableLocalizedPage(`/tools/${slug}`, "ne"), true, `${slug} has a dedicated Nepali workspace and should be indexable`);
@@ -322,7 +322,7 @@ test("Nepali blog routes contain complete translated article content", () => {
   for (const phrase of ["नेपाली मिति कन्भर्टर", "नेपालमा १३% VAT", "रोपनी, आना, पैसा र दाम", "बारम्बार सोधिने प्रश्न"]) {
     assert.ok(source.includes(phrase) || page.includes(phrase), `Nepali blog content must include: ${phrase}`);
   }
-  assert.equal((source.match(/slug: "/g) ?? []).length, 42);
+  assert.equal((source.match(/slug: "/g) ?? []).length, 43);
   assert.ok(page.includes("inLanguage: localeInfo[locale].htmlLang"));
   assert.ok(page.includes('const root = `/${locale}`'));
   assert.ok(page.includes("getNepaliLocalizedBlogPost"));

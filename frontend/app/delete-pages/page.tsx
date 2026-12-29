@@ -150,11 +150,38 @@ export default function Page() {
           </p>
 
           <h2 className="mt-10 text-2xl font-black">
-            Is Pdora Delete Pages free?
+            Page number examples
+          </h2>
+
+          <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-7 text-slate-600">
+            <li><strong>3</strong> removes only page 3.</li>
+            <li><strong>2,4,6-8</strong> removes pages 2, 4, 6, 7 and 8.</li>
+            <li><strong>1-3</strong> removes the first three pages, for example a cover and two blank scans.</li>
+            <li>Commas, spaces and semicolons all work as separators. Nepali and Hindi digits such as ३ are converted to normal digits.</li>
+          </ul>
+
+          <h2 className="mt-10 text-2xl font-black">
+            Why a page deletion is rejected
           </h2>
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
-            After deleting pages, use Split PDF to create separate files from selected page ranges, Extract Pages to keep only chosen pages, or Reorder PDF if the remaining pages need a different sequence.
+            The tool stops with a message instead of producing a wrong file when a page number is zero or larger than the page count, when a range is written backwards (8-6), when an entry is not a number, or when your list would remove every page. A PDF must keep at least one page. Page numbers follow the position in the PDF viewer, starting at 1, not the numbers printed on the pages.
+          </p>
+
+          <h2 className="mt-10 text-2xl font-black">
+            File size and privacy
+          </h2>
+
+          <p className="mt-4 text-sm leading-7 text-slate-600">
+            This tool runs in your browser and the file is not sent to Pdora&apos;s processing server. A single job accepts up to 50 MB and 500 pages, and a password-protected PDF may be rejected, so unlock it first if you know the password. Download the new PDF and open it to confirm the right pages are gone before you share it. Your original file is not changed, so keep it private if it holds sensitive pages.
+          </p>
+
+          <h2 className="mt-10 text-2xl font-black">
+            After deleting pages
+          </h2>
+
+          <p className="mt-4 text-sm leading-7 text-slate-600">
+            Use Split PDF to create separate files from selected page ranges, Extract Pages to keep only chosen pages, or Reorder PDF if the remaining pages need a different sequence.
           </p>
         </div>
       </section>
@@ -222,6 +249,24 @@ export default function Page() {
               </summary>
               <p className="mt-3 text-sm leading-6 text-slate-600">
                 Yes. You can enter multiple page numbers, such as 2,4,6, to remove several unwanted pages from the same PDF.
+              </p>
+            </details>
+
+            <details className="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+              <summary className="cursor-pointer font-black">
+                Why does the tool say a page is out of range?
+              </summary>
+              <p className="mt-3 text-sm leading-6 text-slate-600">
+                Page numbers start at 1 and cannot be larger than the number of pages in the PDF. Check the page count in your PDF viewer, and note that a range such as 8-6 must be written 6-8.
+              </p>
+            </details>
+
+            <details className="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+              <summary className="cursor-pointer font-black">
+                Can I delete every page of a PDF?
+              </summary>
+              <p className="mt-3 text-sm leading-6 text-slate-600">
+                No. At least one page must remain, so the tool rejects a list that would remove all pages.
               </p>
             </details>
 
